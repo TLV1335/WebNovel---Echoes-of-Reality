@@ -120,4 +120,4 @@ Ngay trên góc tường đổ nát sát lưng ông, một bóng đen to lớn �
 
 Dưới vòm đá tối tăm, một cái đầu quái vật thò ra, áp sát đến mức hơi thở tanh tưởi lạnh toát phả thẳng vào gáy ông. Hàm răng trắng nhờ, nhọn hoắt như hàng chục mũi chông cắm chéo ken đặc lấy nhau, dãi đen sền sệt rỉ từng giọt xuống bờ vai áo giáp của Kaelen.
 
-Hai tròng mắt đục ngầu không mí, trắng dã không có con ngươi, đang mở to trừng trừng nhìn thẳng vào mặt ông.
+Hai tròng mắt đục ngầu, trắng dã không có con ngươi, đang mở to trừng trừng nhìn thẳng vào mặt ông.
