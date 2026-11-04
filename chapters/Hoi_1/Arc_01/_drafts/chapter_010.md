@@ -12,7 +12,7 @@ Cú vồ trượt giáng thẳng vào phiến đá tảng chắn cửa hầm, d�
 
 "Rút ra ngoài! Sập hầm bây giờ!" Kaelen quát lớn, giọng đanh thép xé toạc màn bụi mù.
 
-Marko và Edor lập tức chộp lấy tay cầm xe thồ, gồng mình đẩy mạnh về phía lối thoát. Rita kéo xốc cô gái gầy gò đang hoảng loạn nép ở góc tường đứng dậy.
+Marko và Edor lập tức chộp lấy tay cầm xe thồ, gồng mình đẩy mạnh về phía lối thoát. Rita kéo xốc cô gái gầy gò nép ở góc tường đứng dậy.
 
 Trường Sinh vừa quay người định lao theo thì một khối đá hộc từ trần hầm rơi thẳng xuống trước mặt. Cậu vội giật lùi nửa bước, gót chân vấp phải thanh xà gỗ mục, ngã chúi người sang một bên.
 
@@ -56,11 +56,11 @@ Trường Sinh chạy tới bên cạnh Edor, hai bàn tay siết chặt. Nhìn 
 
 Không chần chừ, Edor thò tay vào thắt lưng da rộng bản, giật phăng đôi bao tay bọc thép dày cộp ném thẳng vào ngực Trường Sinh:
 
-"Cầm lấy! Nắm đấm thịt của cậu không chọi nổi hàm răng của nó đâu!"
+"Cầm lấy! Tay cậu không đủ nhét kẻ răng nó đâu!"
 
 Trường Sinh chộp lấy đôi bao tay. Chất da thuộc dày dặn bên trong lót nỉ êm, mặt ngoài mu bàn tay và các khớp ngón được gia cố bằng những thanh thép nguội rèn thủ công, đen bóng và chắc nịch.
 
-Cậu xỏ vội hai bàn tay vào. Ngàm sắt ôm khít lấy các khớp ngón sưng tấy. Một cảm giác vững chãi lạnh toát truyền thẳng vào da thịt. Có lớp thép giảm chấn này, cậu sẽ có điểm tựa bảo vệ xương khớp khi bung lực bộc kình.
+Cậu xỏ vội hai bàn tay vào. Ngàm sắt ôm khít lấy các khớp ngón sưng tấy. Một cảm giác vững chãi lạnh toát truyền thẳng vào da thịt. Có lớp thép giảm chấn này, cậu sẽ có điểm tựa bảo vệ xương khớp khi đánh với con quái vật.
 
 ---
 
@@ -68,9 +68,9 @@ Cậu xỏ vội hai bàn tay vào. Ngàm sắt ôm khít lấy các khớp ngó
 
 Con quái vật chồm lên đống đổ nát, phóng thẳng vào con hẻm.
 
-Cả đội hình rơi vào thế hiểm nghèo. Marko chỉ có nỏ thường, búa tạ của Edor quá nặng để đánh liên hoàn, Rita và cô gái gầy gò hoàn toàn không có sức chiến đấu. Kaelen cầm đoản kiếm che chắn bên sườn xe thồ, đôi mắt sâu hoắm của ông vẫn ghìm chặt, không hề để lộ luồng áp lực nào. Ông đang giấu kín thực lực trước mặt người lạ.
+Cả đội hình rơi vào thế hiểm nghèo. Marko chỉ có nỏ thường, búa tạ của Edor quá nặng để đánh liên hoàn, Rita và cô gái gầy gò hoàn toàn không có sức chiến đấu. Kaelen cầm đoản kiếm che chắn bên sườn xe thồ, đôi mắt sâu hoắm của ông vẫn ghìm chặt vào con quái vật
 
-Trong cả đội, chỉ có một mình Trường Sinh sở hữu loại năng lượng nội thể đủ sức phá vỡ lớp giáp cứng của con quái vật.
+Trong cả đội, chỉ có một mình Trường Sinh sở hữu mana có thể đủ sức phá vỡ lớp giáp cứng của con quái vật.
 
 Nhưng cậu cần thời gian.
 
@@ -86,11 +86,11 @@ Cùng lúc đó, Edor dậm mạnh chân, chiếc búa tạ quai một đường
 
 Con quái vật chao đảo, mất đà khuỵu một gối xuống nền đá.
 
-Trường Sinh lập tức nhắm nghiền mắt lại. Không nhìn, không nghe những tiếng gào rú đinh tai xung quanh. Cậu dồn toàn bộ tâm trí vào hốc rỗng sâu thẳm sau xương ức.
+Trường Sinh lập tức nhắm nghiền mắt lại. Không nhìn, không nghe những tiếng gào rú đinh tai xung quanh. Cậu dồn toàn bộ tâm trí vào nắm tay.
 
 *Hít vào ba nhịp, nén chặt hai nhịp.*
 
-Bài thở Dầu Tiếng vận hành quen thuộc. Đốm sáng Hirra nơi hõm cổ run rẩy, truyền đi một luồng nhiệt năng tinh khiết. Dòng mana không màu từ buồng tim cuồn cuộn chảy dọc theo kinh mạch cẳng tay, tràn vào các khớp ngón tay bọc thép. Mặt ngoài đôi bao tay sắt khẽ rung lên, một lớp sương mờ trong suốt bao bọc lấy từng đốt ngón.
+Bài thở vận hành quen thuộc. Đốm sáng nơi hõm cổ run rẩy, truyền đi một luồng nhiệt năng tinh khiết. Dòng mana không màu từ buồng tim cuồn cuộn chảy dọc theo kinh mạch cẳng tay, tràn vào các khớp ngón tay bọc thép. Mặt ngoài đôi bao tay sắt khẽ rung lên, một lớp sương mờ trong suốt bao bọc lấy từng đốt ngón.
 
 ---
 
@@ -104,7 +104,7 @@ Con quái vật chồm tới, hai chân trước giương móng chuẩn bị đ�
 
 Dưới rãnh cống ngập bùn đen, một âm thanh rin rít ken két rộ lên từng hồi. Tiếng móng vuốt cào rách bê tông, tiếng răng gặm nhấm xương vụn quen thuộc từng bám đuổi cậu suốt những ngày đầu trốn chạy dưới lòng đất Silva.
 
-Đàn chuột cống ma tinh.
+Đàn chuột cống.
 
 Một đàn chuột đột biến đông nghẹt đang rình rập dưới rãnh nước đen, chực chờ mùi máu tươi.
 
@@ -144,11 +144,11 @@ Khoảng cách chỉ còn nửa trượng. Hàm răng nhọn hoắt của quái 
 
 Đúng lúc đó, một bóng người lảo đảo lao tới.
 
-Bụng đói cào ruột, chân tay rã rời sau chuỗi ngày chui rúc hầm tối, Trường Sinh không thể chạy nhanh. Cậu cắm đầu lao đi bằng ý chí giữ mạng trần trụi, bước chân lảo đảo trên bùn trơn, mượn đà chúi người lao thẳng vào mạn sườn quái vật.
+Chân Trường Sinh trượt dài trên lớp rêu nhớt. Cậu không hãm lại mà gập người, mượn đà ngã lao thẳng vào mạn sườn quái vật.
 
 Đến sát nút, bàn tay phải bọc thép của cậu siết chặt. Luồng mana trong lồng ngực bị nén đến giới hạn đột ngột bung tỏa quanh đôi bao tay sắt.
 
-Một tiếng va đập trầm đục dội lên dưới quai hàm quái thú. Cú đấm móc bọc mana của Trường Sinh thúc mạnh vào mạn hàm dưới của nó, bẻ gãy vụn ba chiếc răng nanh nhọn hoắt, dãi đen bắn tung tóe. Thể trạng của một thiếu niên mười bảy tuổi không thể hất văng nổi cái đầu khổng lồ nặng hàng tấn, nhưng lực bộc kình nén sát nút đã làm cú đớp của quái vật chệch hướng cắm phập vào phiến đá sa thạch phía sau lưng Kaelen, đá vụn bắn rát rạt. Sự đau đớn đột ngột khiến con quái vật giật nảy mình, khựng lại một nhịp thở.
+Một tiếng va đập trầm đục dội lên dưới quai hàm quái thú. Cú đấm móc bọc mana của Trường Sinh thúc mạnh vào mạn hàm dưới của nó, bẻ gãy vụn ba chiếc răng nanh nhọn hoắt, dãi đen bắn tung tóe. Lượng mana được nén sát nút đã làm cú đớp của quái vật chệch hướng cắm phập vào phiến đá sa thạch phía sau lưng Kaelen, đá vụn bắn rát rạt. Con quái vật bị choáng váng, thân thể chao đảo, khựng lại một nhịp thở.
 
 Khoảng trống góc chết mở ra.
 
@@ -160,7 +160,7 @@ Nhưng con quái vật không sụp đổ dễ dàng như thế.
 
 Cơn đau buốt từ hàm răng gãy càng kích động bản năng hung tợn tột cùng của loài dã thú. Nó gầm rú điên loạn, xoay phắt thân hình dài hai trượng quẫy đạp dữ dội.
 
-Chiếc nỏ của Marko rít lên một tiếng khô khốc. Mũi tên sắt xé gió găm thẳng vào mắt trái trắng dã của nó, máu đen phụt xối xả. Bị mù một bên mắt, con quái vật càng phát cuồng mất kiểm soát. Chiếc đuôi gai to bản quất ngang như một cây thiết bổng khổng lồ, quét một đường vòng cung xé gió đập nát vụn nửa tấm khiên gỗ viền đồng của Kaelen, hất văng ông dội mạnh vào vách đá sa thạch, giáp sắt móp méo, khóe miệng rớm máu tươi.
+Chiếc nỏ của Marko rít lên một tiếng khô khốc. Mũi tên sắt bắn tới găm thẳng vào mắt trái trắng dã của nó, máu đen phụt xối xả. Bị mù một bên mắt, con quái vật càng phát cuồng mất kiểm soát. Chiếc đuôi gai to bản quất ngang như một cây thiết bổng khổng lồ, quét một đường vòng cung xé gió đập nát vụn nửa tấm khiên gỗ viền đồng của Kaelen, hất văng ông dội mạnh vào vách đá sa thạch, giáp sắt móp méo, khóe miệng rớm máu tươi.
 
 Edor Vance lao vào cứu viện, chiếc búa tạ quai một đòn đập rạn khớp chân sau của nó. Tiếng xương rạn nứt vang lên giòn khô, nhưng chiếc móng vuốt trước của con quái vật quào ngược lại cào toạc bờ vai áo da của người lùn, máu đỏ túa ra ướt đẫm; cả thân hình vạm vỡ của Edor bị hất trượt dài trên nền đá dăm. Trên gờ tường cao, chấn động dữ dội làm sụp một mảng gạch vôi, Marko mất đà ngã nhào xuống đống xà bần, cây nỏ văng ra xa kẹt dưới rãnh nước.
 
@@ -176,7 +176,7 @@ Mùi thịt thối và hơi thở lạnh toát phả thẳng vào mặt. Trong t
 
 Cậu nghiến chặt hai hàm răng đến bật máu môi. Hai bàn tay bọc thép của cậu ôm ghì chặt lấy cổ họng và quai hàm đầy dãi đen nhớp nháp của con quái vật, gồng hai cánh tay cứng đờ chống đỡ không cho hàm răng nhọn hoắt cắn xuống mặt mình.
 
-Đốm sáng Hirra nơi hõm cổ run rẩy dữ dội, truyền đi luồng nhiệt năng cuối cùng. Trong hốc rỗng sau xương ức, bài thở điều tức ba hít hai nén bị ép vỡ nhịp nhưng được cậu gồng sức nén lại thành một điểm tựa duy nhất. Toàn bộ lượng mana ít ỏi còn sót lại trong cơ thể được cậu dồn hết vào đôi bao tay thép, nổ tung ngay cự ly sát nút thẳng vào cuống họng và hàm dưới của nó.
+Hirra run bần bật nơi hõm cổ, phả vào ngực cậu một luồng nhiệt nóng rát. Lồng ngực bị sức nặng đè xẹp lép không thể lấy hơi, nhưng chính khoảng rỗng câm bặt sau xương ức—nơi từng hành hạ cậu suốt bốn năm trời—bỗng thắt chặt lại như một buồng nén rỗng. Chút hơi ấm cuối cùng bị vắt kiệt, xộc thẳng qua hai cánh tay, nổ bục ra từ các khớp thép của đôi bao tay đang ghì chặt cuống họng con thú.
 
 Một tiếng nổ dội ngầm trong lòng thịt da. Khối xương hàm dưới của quái vật vỡ vụn từ bên trong. Chấn động phản lực dội ngược làm hai cánh tay Trường Sinh tê dại, mất hết cảm giác.
 

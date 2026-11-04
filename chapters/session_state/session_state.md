@@ -7,20 +7,20 @@
 
 ## 📌 1. ĐIỀU PHỐI ARC & TIMELINE
 * **Hồi & Arc hiện tại:** [[canon/places/primordia/ruined_metropolis_arc_1|Hồi 1 — Arc 01: Siêu Đô Thị Silva (Vương Quốc Grimoire)]]
-* **Tiến độ phân cảnh:** Đã hoàn thành bản draft Chương 010 (`_drafts/chapter_010.md`) / Tiêu diệt quái vật phá hầm, Kaelen nhận Trường Sinh vào team, cả nhóm kéo xe hàng rút vào hào ngầm hướng về trạm gác tiếp theo
+* **Tiến độ phân cảnh:** Đã xuất bản Chương 10 chính thức (`chuong_010.md` - 3.281 từ) / Tiêu diệt quái vật phá hầm, Kaelen hạ nhát kiếm quyết định, Trường Sinh bộc kình vỡ hàm quái thú, Kaelen chính thức nhận Trường Sinh đi cùng đội rút vào hào ngầm hướng về Nhà Ga Trung Tâm.
 * **Mốc Timeline:** [[00_Index/Timeline#1-hồi-1-khởi-nguyên-vết-thương--lựa-chọn-đầu-tiên-chương-1--85|Hè Lớp 11 lên 12 (Giai đoạn đầu lưu lạc Primordia)]]
 
 ---
 
 ## 👥 2. LIÊN KẾT NHÂN VẬT TRONG ARC / PHÂN CẢNH
 * **[[canon/characters/main_actors/tieu_truong_sinh|Tiêu Trường Sinh (Nam chính)]]**
-  * *Tình trạng:* Cuối Chương 8 — Vừa giải cứu Caelia và dẫn cả đội nhặt rác tháo chạy vào căn hầm tháp đá cũ; cùng Edor đẩy sập phiến đá chốt chặn bầy Tử Linh; đang cầm bật lửa Zippo thắp sáng giữa căn hầm tối.
+  * *Tình trạng:* Cuối Chương 10 — Đánh vỡ hàm quái vật bằng đòn nén mana liều mạng ở cự ly không; hai cánh tay tê dại, sườn non trầy xước vì móng vuốt; mất thanh kiếm gãy trong hầm sập nhưng được Edor tặng đôi bao tay bọc thép; kiệt sức nhưng được Kaelen thu nạp đi cùng đội.
 * **[[canon/characters/main_actors/hirra|Hirra (Linh vật đồng hành)]]**
-  * *Tình trạng:* Ẩn nấp an toàn bên trong cổ áo/hõm cổ Trường Sinh; giữ im lặng cảnh giác khi có người lạ.
+  * *Tình trạng:* Rút cạn giọt nhiệt lượng hỗ trợ đòn đấm bộc kình cuối cùng, đang lịm đi hồi sức nơi hõm cổ Trường Sinh.
 * **[[canon/characters/main_actors/caelia_solavane|Caelia Solavane (Nữ chính 1)]]**
-  * *Tình trạng:* Vừa được Trường Sinh kéo dậy cứu thoát khỏi vuốt Tử Linh; ngã quỵ bên bao tải hàng trong góc hầm, môi cắn rỉ máu, kiệt sức nhưng an toàn.
+  * *Tình trạng:* Được Rita dìu đi theo xe thồ; an toàn nhưng vẫn im lặng kiệt sức.
 * **Đội Nhặt Rác (Kaelen Voss, Marko Thorne, Edor Vance, Rita Vance)**
-  * *Tình trạng:* Đang thở dốc trong hầm; Kaelen hạ khiên nhìn xoáy vào Trường Sinh và ngọn lửa Zippo, bắt đầu tra hỏi lai lịch căn hầm.
+  * *Tình trạng:* Kaelen vỡ nửa khiên, dập giáp sắt, khóe miệng rớm máu; Edor rách toạc vai áo da tóe máu; Marko rách toạc áo gối trầy xước; Rita kiệt sức. Cả nhóm gom xe phế liệu rút sâu vào lòng cống ngầm Silva.
 
 ---
 
