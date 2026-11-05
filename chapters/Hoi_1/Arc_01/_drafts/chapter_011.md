@@ -14,31 +14,55 @@ Rita mở chiếc hộp cứu thương bằng tôn móp méo, lấy ra chai th�
 
 "Ái... nhẹ tay chút, con bé này!" Edor nghiến răng càu nhàu, chòm râu bạc rung bần bật khi dòng cồn cay nồng xối thẳng vào miệng vết thương.
 
+"Cháu mà nhẹ tay thì dãi độc của nó ăn thối hết bắp thịt ông rồi," Rita nói nhỏ nhưng giọng đanh gọn, không chớp mắt xối thêm một vạt cồn. "Ngồi yên đi, cắn mẩu gỗ vào."
+
 Một mảng bầm tím đen sẫm to bằng bàn tay hằn sâu trên bờ vai của người lùn, da thịt trầy xước rách toạc do cú quất đuôi gai lúc ông lăn xả vào ghìm chân quái vật ở miệng cống, máu đỏ rỉ từng vệt bết vào thớ vải. Edor chỉ co giật bờ vai một nhịp rồi cắn chặt một mẩu gỗ mục, hai bàn tay thô kệch gồng cứng bấu chặt lấy đầu gối. Rita thoăn thoắt quấn từng vòng vải xô, siết chặt miệng vết thương bằng một nút thắt dứt khoát.
 
-Cách đó vài bước chân, Kaelen ngồi tựa lưng vào đường ống hơi nước cũ. Ông tháo tấm giáp ngực bằng sắt đã bị chiếc đuôi gai của quái vật quất móp méo một mảng lớn. Đặt tấm giáp lên một phiến đá phẳng, người đội trưởng rút chiếc búa con bên hông gõ từng nhát cộc cằn: *Cắc. Cắc. Cắc.* Từng nhát búa nắn lại lá thép cong vênh, tiếng kim loại nện chát chúa giữa vòm cống tĩnh mịch.
+Marko ngồi bệt dưới gầm xe thồ, lúi húi nhặt từng mũi tên sắt rơi rớt trong rãnh cống, chùi vào vạt áo rồi cất giọng trêu chọc:
 
-Marko ngồi bệt dưới gầm xe thồ, lúi húi nhặt từng mũi tên sắt rơi rớt trong rãnh thoát nước, chùi vào vạt áo rồi cẩn thận tra lại vào bao tên sau lưng. Hắn ngẩng lên nhìn sang Trường Sinh đang ngồi co ro ở góc vách đá đối diện.
+"Ông già, lần sau có vác búa thì né cái đuôi nó ra nhé. Để con bé Rita nó dội cồn như thế, người ta tưởng ông bị nướng sống dưới cống đấy."
 
-Hai cánh tay Trường Sinh lúc này run lên bần bật. Cậu vừa tháo đôi bao tay bọc thép của Edor đặt xuống đùi. Toàn bộ các khớp ngón tay và cổ tay của cậu tê buốt như bị kim châm, da thịt đỏ ửng và sưng vù. Dư chấn từ cú nén mana bộc phát ở cự ly sát nút lúc bị con thú đè nghiến dưới bùn cống đang dội ngược lại từng thớ cơ bắp. Cậu dùng một mảnh giẻ khô lau từng vệt máu đen sền sệt bết trên những thanh thép rèn thủ công của đôi găng, lòng bàn tay rát bỏng.
+Edor trừng mắt qua chiếc kính lúp quang học gắn trên sống mũi gãy:
 
-Một chiếc bầu nước bằng da thuộc chìa ra trước mặt cậu.
+"Liệu cái mồm mày đấy, thằng ranh bắn nỏ hụt mắt nó!"
 
-"Uống đi," Marko cất giọng, vẻ tò mò lộ rõ trong mắt. "Nước ngầm sạch đấy, lọc qua than củi rồi. Tay run như người già thế kia, lát nữa kéo xe làm sao nổi?"
+"Trúng mắt trái rõ ràng, do xương sọ nó quái thai thôi!" Marko nhún vai cãi lại, tra nốt mũi tên vào bao sau lưng.
 
-Trường Sinh ngẩng đầu lên, đón lấy bầu nước bằng hai bàn tay còn run rẩy. Cậu ngửa cổ uống một ngụm lớn. Dòng nước mát lạnh chảy qua cuống họng rát buốt, xoa dịu cơn khát cào ruột trong lồng ngực. Cậu thở hắt ra một hơi, đưa mu bàn tay áo lau miệng:
+Rita thu dọn chai cồn, bước ngang qua chỗ Trường Sinh đang ngồi co ro bên vách đá đối diện. Cậu vừa tháo đôi bao tay bọc thép của Edor đặt xuống đùi, hai cánh tay run lên bần bật. Toàn bộ các khớp ngón tay và cổ tay của cậu tê buốt như bị kim châm, da thịt đỏ ửng và sưng vù sau cú bộc kình nén sát nút dưới bùn cống.
 
-"Cảm ơn."
+Rita dừng chân nửa nhịp, đôi mắt đen to tròn liếc nhìn đôi bàn tay run rẩy của Trường Sinh. Không nói một lời thừa thãi, cô thò tay vào chiếc túi vải bên hông, quẳng cho cậu một nhánh rễ cây sấy khô màu xám tro:
 
-Marko ngồi xổm xuống trước mặt cậu, hai tay chống lên đầu gối, ánh mắt săm soi từ đầu đến chân Trường Sinh:
+"Nhai đi. Rễ cỏ lạnh dưới chân tường đá sa thạch. Đắng, nhưng tan máu bầm. Không nhai, sáng mai các khớp ngón tay cậu sẽ cứng đơ như đá, đừng hòng co lại được."
 
-"Nói thật đi, cậu nhóc. Cậu từ đâu chui ra vậy? Nhìn bộ đồ trên người cậu xem... vải dệt mịn màng, đường chỉ may đều tăm tắp, lại còn có khóa kéo kim loại nhỏ xíu thế kia. Silva này trước khi sụp đổ năm năm cũng chưa từng thấy thứ vải kỳ quặc như thế. Cả cái bật lửa kim loại sáng bóng bật tách một cái là lên lửa của cậu nữa."
+Trường Sinh đón lấy nhánh rễ xù xì, hơi ngẩn người:
 
-Gã trinh sát trẻ ghé sát lại, hạ giọng:
+"Cảm ơn..."
 
-"Hơn nữa... cú đấm ban nãy của cậu là thế nào? Bước chân thì lảo đảo như sắp ngất, thế mà vừa chạm hàm con thú thì nổ tung một phát bẻ gãy cả răng nó. Cậu học trò của lão pháp sư nào giấu trong hầm à?"
+Rita không quay đầu lại, bước thẳng tới góc tối phía sau xe thồ, ngồi xổm xuống trước mặt cô gái gầy gò đang ngồi co ro ôm đầu gối:
 
-Trường Sinh siết nhẹ bầu nước trong tay, nhìn vết bùn khô bám trên mũi giày thể thao rách mép. Cậu nhớ lại những ánh mắt ngờ vực của Kaelen và Edor từ lúc ở căn hầm đá. Cậu biết rõ, giữa một nơi đầy rẫy chết chóc này, việc nói mình đến từ bờ bên kia thực tại là điều hoang đường, thậm chí sẽ biến cậu thành một kẻ nguy hiểm cần tiêu diệt.
+"Đưa chân đây xem rách đến đâu."
+
+Lúc này Marko mới lững thững bước tới, chìa chiếc bầu nước bằng da thuộc ra trước mặt Trường Sinh:
+
+"Uống đi. Nước ngầm sạch đấy, lọc qua than củi rồi. Nhìn tay cậu run như người già thế kia, lát nữa kéo xe làm sao nổi?"
+
+Trường Sinh ngửa cổ uống một ngụm lớn. Dòng nước mát lạnh chảy qua cuống họng rát buốt, xoa dịu cơn khát cào ruột trong lồng ngực. Cậu thở hắt ra một hơi, đưa mu bàn tay áo lau miệng:
+
+"Cảm ơn anh."
+
+Marko ngồi xổm xuống trước mặt cậu, hai tay chống lên đầu gối, ngón tay săm soi chạm thử vào lớp vải áo khoác đồng phục của Trường Sinh:
+
+"Nói thật đi, cậu nhóc. Cậu từ đâu chui ra vậy? Nhìn bộ đồ trên người cậu xem... vải dệt mịn màng, đường chỉ may đều tăm tắp, lại còn có khóa kéo kim loại nhỏ xíu thế kia. Silva này trước khi sụp đổ năm năm cũng chưa từng thấy thứ vải kỳ quặc như thế. Nếu không nhớ nhà ở đâu thì bán lại cái áo này cho tôi nhé? Về Nhà Ga Trung Tâm đổi được ít nhất ba ngày lương khô đấy."
+
+Từ góc tối sau xe thồ, tiếng Rita vang lên lạnh ngắt:
+
+"Anh bớt giở thói nhặt xác đi, Marko. Người ta còn đang sống sờ sờ."
+
+Marko gãi đầu cười hì hì:
+
+"Thì tôi hỏi trước phòng xa thôi mà..." Rồi hắn ghé sát lại gần Trường Sinh, hạ giọng tò mò: "Hơn nữa, cú đấm ban nãy của cậu là thế nào? Bước chân thì lảo đảo như sắp ngất, thế mà vừa chạm hàm con thú thì nổ tung một phát bẻ gãy cả răng nó. Cậu học trò của lão pháp sư nào giấu trong hầm à?"
+
+Trường Sinh siết nhẹ bầu nước trong tay, nhìn vết bùn khô bám trên mũi giày thể thao rách mép. Cậu nhớ lại những ánh mắt ngờ vực từ lúc ở căn hầm đá. Cậu biết rõ, giữa một nơi đầy rẫy chết chóc này, việc nói mình đến từ bờ bên kia thực tại là điều hoang đường, thậm chí sẽ biến cậu thành một kẻ nguy hiểm cần tiêu diệt.
 
 Cậu đưa tay xoa bả vai ê ẩm, cất giọng khàn khàn, vẻ mặt bối rối tự nhiên của một kẻ vừa thoát chết:
 
@@ -48,7 +72,7 @@ Cậu ngước nhìn Marko, rồi nhìn sang Kaelen và Edor, hỏi nhỏ:
 
 "Nơi này... thực chất là nơi nào? Tên của thành phố này là gì?"
 
-Edor vừa cắn răng để Rita quấn xong nút băng vải, liền chống tay lên cán búa tạ nặng trịch, lê bước chân nặng nề tiến lại gần. Ông nhổ một bãi nước bọt lẫn bụi đá xuống rãnh nước cống, đôi mắt nheo lại sau chiếc kính lúp quang học gắn trên sống mũi gãy:
+Edor vừa xoa xoa khớp vai đã được bó chặt, liền chống tay lên cán búa tạ nặng trịch, lê bước chân nặng nề tiến lại gần. Ông nhổ một bãi nước bọt lẫn bụi đá xuống rãnh nước cống:
 
 "Tên nó là Silva. Chỗ quỷ tha ma bắt này trước khi sập hầm năm năm từng là thành phố tháp đá của Vương quốc Grimoire. Giờ thì thành bãi tha ma rồi."
 
@@ -56,7 +80,19 @@ Trường Sinh nhìn vòm cống đá hoa cương dày cộp phía trên đầu,
 
 "Nếu từng là thành phố của vương quốc... thì tại sao lại biến thành địa ngục như bây giờ? Và bầu trời bên ngoài kia... tại sao lúc nào cũng đỏ quạch như máu, suốt mấy ngày liền tôi không hề nhìn thấy mặt trời?"
 
-Trong ngách cống, tiếng búa nện giáp của Kaelen đột ngột dừng lại.
+Rita bỗng đứng bật dậy khỏi góc tối, giơ ngón tay trỏ lên môi:
+
+"Suỵt. Im nào."
+
+Cả nhóm lập tức nín thở. Tiếng búa nện giáp của Kaelen dừng bặt giữa chừng.
+
+Cô gái nhỏ áp tai vào vòm đá sa thạch lạnh ngắt, đôi mắt to tròn mở lớn đầy cảnh giác. Vài nhịp thở trôi qua trong im lặng tuyệt đối. Cuối cùng, Rita khẽ thở hắt ra, hạ tay xuống:
+
+"Đàn chuột đang rút sâu xuống cống nhánh phía nam. Không có tiếng thở của thứ khác."
+
+Kaelen khẽ gật đầu:
+
+"Tốt."
 
 Người cựu binh đặt chiếc búa con xuống mặt đá sa thạch. Ông cầm tấm giáp ngực đã được nắn phẳng lại, từ từ đứng dậy, bước lại gần ngọn đèn bão. Đôi mắt sâu hoắm, trũng sâu sau những đêm dài mất ngủ của người đội trưởng nhìn xoáy vào Trường Sinh:
 
@@ -90,13 +126,13 @@ Hắn nhổ toẹt một bãi nước bọt xuống nền đá:
 
 Marko siết chặt cây nỏ trong tay, giọng run lên vì phẫn uất:
 
-"Họ rút sạch pháp sư, niêm phong toàn bộ đường tiếp tế bên ngoài chân núi. Không còn một bao bột mì, không còn một mũi tên chi viện, không còn bất kỳ tin tức nào gửi vào nữa. Họ coi hàng ngàn con người còn thoi thóp thở trong cái thành phố đổ nát này như những kẻ đã chết chôn chung một nấm mồ. Một năm qua, chúng tôi phải tự đi bới từng đống xà bần, nhặt từng mẩu sắt vụn, giành giật từng ngụm nước ngầm với lũ quái vật để giữ cái mạng tàn."
+"Lũ quý tộc trên nội thành thì đóng chặt cổng sắt tháp đôi, mặc xác dân tị nạn bên dưới. Còn bọn vương quốc bên ngoài chân núi thì rút sạch pháp sư, niêm phong toàn bộ đường tiếp tế. Không còn một bao bột mì, không còn một mũi tên chi viện nào nữa. Chúng coi hàng ngàn con người còn thoi thóp thở trong cái thành phố đổ nát này như những kẻ đã chết chôn chung một nấm mồ. Một năm qua, chúng tôi phải tự đi bới từng đống xà bần, nhặt từng mẩu sắt vụn, giành giật từng ngụm nước ngầm với lũ quái vật để giữ cái mạng tàn."
 
 Không khí trong ngách cống chìm vào một khoảng lặng nặng nề. Tiếng nước nhỏ giọt từ vòm đá sa thạch rơi xuống nghe rõ mồn một.
 
-Trường Sinh siết chặt đôi bao tay thép trong lòng bàn tay. Lồng ngực cậu khẽ nhói lên. Đốm sáng Hirra nơi hõm cổ như cảm nhận được nỗi bàng hoàng của vật chủ, khẽ cựa mình tỏa ra một luồng hơi ấm dịu nhẹ len lỏi vào buồng phổi, giúp nhịp thở của cậu dần bình ổn trở lại.
+Trường Sinh đưa nhánh rễ cây sấy khô vào miệng cắn nhẹ. Vị đắng ngắt lập tức xộc thẳng lên cuống họng, đắng đến tê dại đầu lưỡi, nhưng chỉ sau vài nhịp thở, một làn khí mát lạnh bắt đầu thấm dần xuống các khớp ngón tay đang đau buốt. Đốm sáng Hirra nơi hõm cổ như cảm nhận được nỗi bàng hoàng của vật chủ, khẽ cựa mình tỏa ra một luồng hơi ấm dịu nhẹ len lỏi vào buồng phổi, giúp nhịp thở của cậu dần bình ổn trở lại.
 
-Ở góc tối phía sau đuôi xe thồ, cô gái gầy gò nãy giờ vẫn ngồi bó gối im lìm. Mái tóc nâu bết bụi xõa xuống che khuất nửa khuôn mặt. Những ngón tay gầy guộc của cô bấu chặt lấy mép váy rách nát đến mức khớp ngón tái nhợt. Khi nghe Kaelen và Marko nhắc đến cái tên Lich và sự bỏ rơi tàn nhẫn của thế giới bên ngoài, hàng mi dài của cô khẽ run rẩy một nhịp. Cô khẽ ngẩng đầu, đôi mắt màu hổ phách trong veo như than hồng ấm áp lóe lên một tia bất an cùng cực rồi vội vã cụp xuống, giấu kín gương mặt vào bóng tối của vách đá.
+Ở góc tối phía sau đuôi xe thồ, cô gái gầy gò nãy giờ vẫn ngồi bó gối im lìm để Rita buộc lại dải vải rách ở gối. Mái tóc nâu bết bụi xõa xuống che khuất nửa khuôn mặt. Những ngón tay gầy guộc của cô bấu chặt lấy mép váy rách nát đến mức khớp ngón tái nhợt. Khi nghe Kaelen và Marko nhắc đến cái tên Lich và sự bỏ rơi tàn nhẫn của thế giới bên ngoài, hàng mi dài của cô khẽ run rẩy một nhịp. Cô khẽ ngẩng đầu, đôi mắt màu hổ phách trong veo như than hồng ấm áp lóe lên một tia bất an cùng cực rồi vội vã cụp xuống, giấu kín gương mặt vào bóng tối của vách đá.
 
 Trường Sinh liếc nhìn thấy khoảnh khắc đó. Cậu không nói gì, chỉ lặng lẽ ghi nhận sự cô độc và nỗi giằng xé thầm lặng toát ra từ dáng hình nhỏ bé ấy.
 
@@ -106,7 +142,7 @@ Kaelen khoác lại tấm giáp sắt lên người, cài chặt khóa da sau l�
 
 Edor chống búa đứng dậy, bả vai quấn băng vải thô vẫn hơi giật nhẹ nhưng bước chân đã vững vàng hơn. Marko lẹ làng xốc lại bao tên nỏ, đẩy nhẹ tay cầm xe thồ. Rita đỡ cô gái gầy gò đứng dậy, chậm rãi bước theo sau xe hàng.
 
-Trường Sinh xỏ lại đôi bao tay bọc thép của Edor vào tay. Lớp nỉ êm bên trong ôm lấy những khớp ngón tay còn sưng tấy của cậu, những thanh thép nguội đen bóng mang lại một cảm giác chắc chắn lạ kỳ. Cậu bước tới bên cạnh xe thồ, cùng Marko đặt tay lên khung gỗ, gồng mình đẩy về phía trước.
+Trường Sinh xỏ lại đôi bao tay bọc thép của Edor vào tay. Lớp nỉ êm bên trong ôm lấy những khớp ngón tay đã bớt nhức buốt nhờ rễ cỏ lạnh, những thanh thép nguội đen bóng mang lại một cảm giác chắc chắn lạ kỳ. Cậu bước tới bên cạnh xe thồ, cùng Marko đặt tay lên khung gỗ, gồng mình đẩy về phía trước.
 
 Chiếc xe bánh gỗ lăn chầm chậm trên nền đá cống ngầm. *Lạch cạch. Lạch cạch.*
 

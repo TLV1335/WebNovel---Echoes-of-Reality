@@ -7,7 +7,7 @@
 
 ## 📌 1. ĐIỀU PHỐI ARC & TIMELINE
 * **Hồi & Arc hiện tại:** [[canon/places/primordia/ruined_metropolis_arc_1|Hồi 1 — Arc 01: Siêu Đô Thị Silva (Vương Quốc Grimoire)]]
-* **Tiến độ phân cảnh:** Đang hoàn thiện bản thảo Chương 011 (`_drafts/chapter_011.md` - 2.499 từ) / Nhóm dừng chân sơ cứu trong cống ngầm đá hoa cương, Edor và Kaelen giải thích ngắn gọn về tên thành phố Silva và bi kịch trận pháp phong tỏa 5 năm (1 năm bị bỏ rơi hoàn toàn); cả đội đẩy xe thồ tiếp cận trạm kiểm soát lối vào Khu Ổn Định (Nhà Ga Trung Tâm).
+* **Tiến độ phân cảnh:** Đang hoàn thiện bản thảo Chương 011 (`_drafts/chapter_011.md` - 2.787 từ) / Nhóm dừng chân sơ cứu trong cống ngầm đá hoa cương, tăng tương tác tự nhiên giữa Rita, Marko, Edor và Trường Sinh; Edor và Kaelen giải thích ngắn gọn về tên thành phố Silva và bi kịch trận pháp phong tỏa 5 năm (1 năm bị bỏ rơi hoàn toàn); cả đội đẩy xe thồ tiếp cận trạm kiểm soát lối vào Khu Ổn Định (Nhà Ga Trung Tâm).
 * **Mốc Timeline:** [[00_Index/Timeline#1-hồi-1-khởi-nguyên-vết-thương--lựa-chọn-đầu-tiên-chương-1--85|Hè Lớp 11 lên 12 (Giai đoạn đầu lưu lạc Primordia)]]
 
 ---
