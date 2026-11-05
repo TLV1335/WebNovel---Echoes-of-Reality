@@ -41,37 +41,48 @@
 
 ---
 
-## 3. BỐN PHONG CÁCH DÙNG MANA TẠI PRIMORDIA & ĐỊNH KIẾN XÃ HỘI
+## 3. CƠ CHẾ SỨC MẠNH PRIMORDIA: KHÁI NIỆM "DÒNG CHẢY" (THE FLOW) & BA PHÂN TẦNG
 
-Hệ thống phong cách ma pháp tại Primordia mang tính phân bố khu vực văn hóa, linh hoạt và không cứng nhắc:
-1. **Thánh quốc Aurelius — Niệm phép có cấu trúc:** Nghi lễ tôn giáo trang nghiêm, niệm chú bằng công thức cổ ngữ cố định theo kinh thánh.
-2. **Vương quốc ma thuật trung cổ — Ý tưởng tự do:** Tự do sáng tạo cá nhân, mỗi pháp sư tự biến tấu phong cách thi triển theo tư duy của mình.
-3. **Cổ tộc Solavane — Vũ đạo thiêng:** Mana hòa nhịp theo giai điệu; điệu múa là ngôn ngữ giao tiếp trực tiếp để xoa dịu và dẫn dắt Nguyên Mana.
-4. **Liên bang pháo đài di động — Niệm (Phong cách HxH):** Đặt ra các luật lệ, điều kiện và ràng buộc cá nhân; điều kiện càng ngặt nghèo thì mana bộc phát càng khủng khiếp.
+Tại đại lục Primordia, bản chất vận hành của Nguyên Mana được xem như một **"Dòng Chảy" (Flow)** tự nhiên. Xã hội Primordia phát triển hai nhánh ứng dụng dòng chảy chính và một tầng đỉnh cao:
 
-### Ba Tầng Lớp Sức Mạnh & Định Kiến Xã Hội Primordia
-1. **Mana Thuần (Pháp Sư / Quý Tộc Thượng Tầng):**
-   * Sử dụng 4 hệ nguyên tố hoặc các năng lực biến thể (băng, xương, thao túng, nguyền rủa...) dội bom diện rộng. Cần khoảng cách và thời gian niệm chú. Coi thường cận chiến.
-2. **Aura (Đấu Sĩ / Kẻ Vô Năng — Cận Chiến Đỉnh Cao):**
-   * Không thể niệm phép. Bộc phát khi **Ý chí và Niềm tin đạt ngưỡng cực hạn**, ngưng tụ thành sức mạnh tinh thần thép 1v1 cực mạnh. Bị xã hội pháp sư khinh miệt là hạ đẳng vì quá trình tôi luyện gian khổ và khó thành thạo.
-   * **5 đặc tính cốt tử:**
-     - *A. Sát thương vật lý tuyệt đối:* Phá vỡ trực tiếp kết giới phép thuật, sát thương xuyên giáp (Armor Penetration) và phá hủy ma pháp (Spell Break) cực cao.
-     - *B. Tốc độ và Phản xạ:* Không cần niệm chú, đẩy hệ thần kinh lên giới hạn, đọc chuyển động như phim quay chậm, áp sát cắt cổ pháp sư, 1v1 nắm thượng phong tuyệt đối.
-     - *C. Kháng phép cực cao:* Lớp giáp sinh học cản trở dòng chảy mana từ bên ngoài, suy giảm sát thương phép diện rộng, chạy xuyên biển lửa để áp sát.
-     - *D. Sự ổn định tuyệt đối:* Là nội lực nằm trong máu thịt, chiến đấu bền bỉ vô hạn trong chân không mana, cống ngầm ô nhiễm hay trận địa nhiễm độc.
-     - *E. Áp lực (Aura Pressure):* Tạo áp lực tinh thần vô hình đè nặng không gian, khiến kẻ yếu tim hoặc pháp sư tinh thần yếu bị tê liệt, run rẩy không thể niệm chú.
-3. **Mana + Aura (Đẳng Cấp Huyền Thoại):**
-   * Cá thể dị biệt ngàn năm có một: vừa có lớp giáp Aura ý chí kiên cố bất hoại, vừa thao túng Nguyên Mana diện rộng (hoặc truyền Mana cường hóa vũ khí ma pháp). Sức mạnh ngang một quân đoàn hoặc một quốc gia. (Điển hình: Ma Kiếm Sĩ thức tỉnh Aura như Aegon Vance cuối Arc 1).
+### 1. Pháp Sư (Mage / Thuật Sĩ / Pháp Sư Trưởng — Tùy biến theo vùng):
+* **Bản chất:** Thao túng dòng chảy Nguyên Mana **bên ngoài cơ thể (External Flow)** trong khí quyển.
+* Dùng ấn chú, cổ ngữ (Grimoire), nghi thức hoặc vòng trận pháp để bẻ cong dòng chảy mana trời đất, gom tụ năng lượng tạo thành các đòn ma pháp tầm xa, diện rộng hủy diệt.
+* *Nhược điểm:* Cần khoảng cách, phụ thuộc vào nồng độ mana môi trường, thời gian ngâm vịnh niệm chú lâu và rất dễ bị gián đoạn nếu bị cận chiến áp sát.
 
-### Thang Đo Thảm Họa Quái Vật Primordia
-* **Bậc Thú (Beast Class):** Thú hoang nhiễm mana đột biến. Dân quân/thợ săn phối hợp hạ được.
-* **Bậc Lãnh Thú (Lord Class):** Có trí tuệ, cai trị lãnh thổ, da bọc tinh thể/vảy cứng. Cần tổ đội chiến thuật (Đấu sĩ + Pháp sư).
-* **Bậc Vương Thú (King Class):** Thảm họa di động làm méo mó hệ sinh thái. Cần hạm đội Pháo đài Bánh xích hoặc 1 Huyền thoại.
-* **Bậc Thần Thú (Calamity / Divine Class):** Hiện thân tự nhiên bất tử. Không thể giết, chỉ có thể phong ấn, xoa dịu hoặc chạy trốn.
+### 2. Đấu Sĩ (Fighter / Đấu Sĩ Cận Chiến / Giác Đấu Sĩ — Tùy biến theo vùng):
+* **Bản chất:** Sử dụng mana theo **dòng chảy bên trong cơ thể (Internal Flow)**, luân chuyển và **chảy chung với dòng máu** trong hệ tuần hoàn sinh học.
+* **Cơ chế cường hóa thể chất dựa trên tốc độ và sự tập trung của dòng chảy trong máu:**
+  * *Tăng tốc độ & Bứt phá:* Dồn dòng chảy mana trong máu cuồn cuộn đổ về bắp chân, cơ đùi và gân gót, tạo lực bật tức thời.
+  * *Tăng phản xạ thần kinh:* Đẩy dòng chảy dồn về tủy sống và não bộ, kích thích các synapse thần kinh truyền xung động cực nhanh, biến giác quan thành phản xạ vô điều kiện.
+  * *Tăng sức bền & Chịu đòn:* Duy trì dòng chảy mana tuần hoàn liên tục dưới màng xương và các bó cơ để hấp thụ và tiêu tán chấn động vật lý.
+* *Ưu điểm:* Vận hành khép kín trong cơ thể nên **cực kỳ tiết kiệm năng lượng, bền bỉ, ổn định lâu dài**, không bị thất thoát ra ngoài.
+* *Nhược điểm:* Sức mạnh bị giới hạn bởi độ bền sinh học của xương thịt (nếu ép dòng chảy vượt ngưỡng, mạch máu sẽ vỡ tung).
+
+### 3. Aura (Khí Tràng Ý Chí — Đẳng Cấp Cận Chiến Tối Thượng):
+* **Bản chất:** **Lớp bọc bảo hộ bên ngoài ngưng tụ từ Ý chí, Niềm tin và Ranh giới sinh tử cực hạn**. Tuyệt đối không phải là ma pháp.
+* **5 đặc tính cốt tử:**
+  * *A. Sát thương vật lý tuyệt đối:* Phá vỡ trực tiếp kết giới ma pháp, sát thương xuyên giáp (Armor Penetration) và phá hủy lõi chú thuật.
+  * *B. Tốc độ và Phản xạ đỉnh cao:* Đẩy hệ thần kinh vượt qua giới hạn sinh học thông thường.
+  * *C. Kháng phép tuyệt đối:* Lớp bọc ý chí ngăn chặn mọi dòng chảy mana từ bên ngoài xâm nhập.
+  * *D. Sự ổn định vô song:* Hoạt động hoàn toàn độc lập với môi trường, không sợ vùng chân không mana hay kết giới cấm ma thuật.
+  * *E. Áp lực (Aura Pressure):* Đè nặng tâm trí đối thủ, làm tê liệt ý chí của kẻ yếu thế.
+* *Cá thể huyền thoại (Mana + Aura):* Người vừa sở hữu dòng chảy ma pháp cường đại, vừa tôi luyện được lớp bọc Aura ý chí bất hoại (như các Đại Kiếm Sĩ mang Thánh Kiếm).
 
 ---
 
 ## 4. VỊ THẾ NHÂN VẬT CHÍNH: TIÊU TRƯỜNG SINH
+
+### A. Sự Khác Biệt Cốt Lõi: Đòn "Bọc Sát Nút" vs "Dòng Chảy Bên Trong"
+* **Đấu sĩ Primordia:** Sử dụng dòng chảy bên trong (chảy chung với máu) để cường hóa từ từ, bền bỉ.
+* **Tiêu Trường Sinh:** Cậu không có hệ kinh mạch mana bản địa của Primordia; cậu tích tụ năng lượng trong "khoang rỗng" sau xương ức và sử dụng phương thức hoàn toàn dị biệt: **BỌC RA NGOÀI (External Mana Shroud)**:
+  * *Điểm yếu của việc Bọc:* Cực kỳ dễ hao hụt (mana bộc lộ ra ngoài bị khí quyển xói mòn và tản mác rất nhanh), khó kiểm soát, đòi hỏi sự tập trung cực hạn và quá trình rèn luyện gian khổ.
+  * *Điểm mạnh của việc Bọc:* Uy lực phá hủy và phòng hộ cơ giới to lớn hơn nhiều lần so với chỉ cường hóa cơ bắp bên trong (lớp mana bọc ngoài hoạt động như một lớp giáp năng lượng cứng hơn thép, không phụ thuộc vào độ cứng xương thịt).
+  * *Kỹ thuật "Kích Hoạt Sát Nút" (Just-In-Time Compression):*
+    * Do trữ lượng mana ban đầu của Trường Sinh rất ít ỏi, cậu **không thể duy trì lớp bọc bên ngoài liên tục** (sẽ bốc hơi cạn sạch trong vài giây).
+    * Cậu buộc phải dùng bài thở điều tức Dầu Tiếng nén mana sẵn trong buồng rỗng ngực, chỉ bung lực bọc ra ngoài bao tay **ngay tại thời điểm sát nút (cách mục tiêu vài milimet trước va chạm)**.
+    * *Hệ quả:* **Tốc độ bộc phát tức thời cực cao + Lực nén cực đại** $\rightarrow$ Tạo ra sát thương bộc kình chấn động xuyên phá khủng khiếp (đập vỡ răng nanh, nứt xương hàm quái vật nặng hàng tấn).
+    * *Rủi ro & Cái giá:* Đánh đổi bằng sự an toàn (căn trật một phần trăm giây sẽ bị đối thủ đớp trúng), phản chấn dội ngược làm tê liệt khớp cơ, và kiệt sức nhanh chóng chỉ sau 1–2 đòn.
 
 ### A. Bản Chất "Lỗ Hổng" 1 / 8 Tỷ (Điểm Neo Không Gian)
 * **Không phải anh hùng được định mệnh chọn:** Cậu là **kẻ xui xẻo nhất hành tinh**.

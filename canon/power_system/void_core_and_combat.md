@@ -46,10 +46,21 @@
 
 ---
 
-## 4. HỆ THỐNG CHIẾN ĐẤU: NẮM ĐẤM HAKI VŨ TRANG
-> **LÝ DO KHÔNG DÙNG VŨ KHÍ:** Không có vũ khí kim loại thông thường nào chịu nổi sự ăn mòn và áp chế của Nguyên Mana. Nắm đấm trần bọc giáp mana là vũ khí duy nhất.
+## 4. HỆ THỐNG CHIẾN ĐẤU: ĐÒN "BỌC SÁT NÚT" VS "DÒNG CHẢY BÊN TRONG"
+> **LÝ DO KHÔNG DÙNG VŨ KHÍ:** Không có vũ khí kim loại thông thường nào chịu nổi sự ăn mòn và áp chế của Nguyên Mana. Nắm đấm bọc giáp mana nén là vũ khí trực tiếp duy nhất.
 
-### Bộ Kỹ Thuật Chính:
+### A. Sự Khác Biệt Giữa Đấu Sĩ Primordia và Tiêu Trường Sinh:
+* **Đấu sĩ Primordia (Vận hành Dòng Chảy Bên Trong):**
+  * Mana chảy tuần hoàn **chung với dòng máu** trong hệ mạch máu và kinh mạch.
+  * Cường hóa tốc độ (dồn máu-mana xuống chân), phản xạ (dồn lên não/tủy sống), sức bền (luân chuyển màng xương).
+  * *Đặc tính:* Cực kỳ bền bỉ, tiết kiệm năng lượng, duy trì nhịp độ chiến đấu dài hơi, nhưng sức bộc phá bị giới hạn bởi độ chịu lực của xương thịt sinh học.
+* **Tiêu Trường Sinh (Vận hành Đòn Bọc Ra Ngoài Sát Nút):**
+  * Tích tụ mana trong khoang rỗng ngực nhờ bài thở dưỡng thân Dầu Tiếng, sau đó phóng xuất **BỌC RA NGOÀI (External Mana Shroud)** bao quanh nắm đấm/bao tay thép.
+  * **Điểm yếu:** Cực kỳ dễ hao hụt (mana bộc lộ ra ngoài bị không khí xói mòn và phân rã rất nhanh), cực khó kiểm soát dòng năng lượng nén, đòi hỏi thời gian rèn luyện lâu dài và độ tập trung cao độ.
+  * **Điểm mạnh:** Sức mạnh công phá và phòng ngự trực diện **lớn hơn rất nhiều** so với chỉ cường hóa nội thể (lớp mana bọc ngoài đóng vai trò như một lớp giáp ngoại lực siêu cứng, không bị trói buộc bởi độ bền của da thịt).
+  * **Kỹ thuật nén sát nút (Point-Blank Impact):** Vì mana ít ỏi, cậu không thể duy trì lớp bọc liên tục. Cậu chỉ bung nén ngay tại khoảnh khắc cách mục tiêu vài milimet trước va chạm $\rightarrow$ **Tốc độ bộc phát cực nhanh + Lực nén tối đa tại điểm chết** tạo ra sát thương bộc kình chấn động nội tạng kinh hoàng. Điểm trừ là rủi ro cực lớn (căn trật nhịp là chết) và phản lực dội ngược làm rách cơ nứt khớp.
+
+### B. Bộ Kỹ Thuật Chính:
 1. **Cường Hóa Nắm Đấm:** Dẫn mana nén vào nắm đấm phá nát kết cấu vật chất.
 2. **Găng Tay Mana:** Ngưng tụ mana thành lớp găng tay bảo hộ dày đặc, tăng lực sát thương và đỡ đòn tầm gần.
 3. **Nén Mana — Chưởng Nổ:** Nén mana cực đại vào lòng bàn tay rồi đẩy bộc phát thành sóng xung kích chưởng nổ diện rộng.
