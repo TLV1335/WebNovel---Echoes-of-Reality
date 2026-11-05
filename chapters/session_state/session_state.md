@@ -7,20 +7,20 @@
 
 ## 📌 1. ĐIỀU PHỐI ARC & TIMELINE
 * **Hồi & Arc hiện tại:** [[canon/places/primordia/ruined_metropolis_arc_1|Hồi 1 — Arc 01: Siêu Đô Thị Silva (Vương Quốc Grimoire)]]
-* **Tiến độ phân cảnh:** Đã xuất bản Chương 10 chính thức (`chuong_010.md` - 3.281 từ) / Tiêu diệt quái vật phá hầm, Kaelen hạ nhát kiếm quyết định, Trường Sinh bộc kình vỡ hàm quái thú, Kaelen chính thức nhận Trường Sinh đi cùng đội rút vào hào ngầm hướng về Nhà Ga Trung Tâm.
+* **Tiến độ phân cảnh:** Đang hoàn thiện bản thảo Chương 011 (`_drafts/chapter_011.md` - 3.213 từ) / Nhóm dừng chân sơ cứu trong cống ngầm đá hoa cương, Edor và Kaelen giải thích về cội nguồn cái tên Silva và bi kịch trận pháp phong tỏa 5 năm (1 năm bị bỏ rơi hoàn toàn); cả đội đẩy xe thồ tiếp cận trạm kiểm soát lối vào Khu Ổn Định (Nhà Ga Trung Tâm).
 * **Mốc Timeline:** [[00_Index/Timeline#1-hồi-1-khởi-nguyên-vết-thương--lựa-chọn-đầu-tiên-chương-1--85|Hè Lớp 11 lên 12 (Giai đoạn đầu lưu lạc Primordia)]]
 
 ---
 
 ## 👥 2. LIÊN KẾT NHÂN VẬT TRONG ARC / PHÂN CẢNH
 * **[[canon/characters/main_actors/tieu_truong_sinh|Tiêu Trường Sinh (Nam chính)]]**
-  * *Tình trạng:* Cuối Chương 10 — Đánh vỡ hàm quái vật bằng đòn nén mana liều mạng ở cự ly không; hai cánh tay tê dại, sườn non trầy xước vì móng vuốt; mất thanh kiếm gãy trong hầm sập nhưng được Edor tặng đôi bao tay bọc thép; kiệt sức nhưng được Kaelen thu nạp đi cùng đội.
+  * *Tình trạng:* Cuối Chương 11 — Hai cánh tay và các khớp ngón tay tê buốt sưng tấy sau đòn nén mana cự ly sát nút; hiểu rõ về thành phố Silva và trận pháp phong tỏa một chiều; cùng Marko đẩy xe thồ tiến vào Nhà Ga Trung Tâm.
 * **[[canon/characters/main_actors/hirra|Hirra (Linh vật đồng hành)]]**
-  * *Tình trạng:* Rút cạn giọt nhiệt lượng hỗ trợ đòn đấm bộc kình cuối cùng, đang lịm đi hồi sức nơi hõm cổ Trường Sinh.
+  * *Tình trạng:* Ẩn mình nơi hõm cổ, tỏa hơi ấm dịu nhẹ xoa dịu buồng phổi và tâm lý hoang mang của Trường Sinh.
 * **[[canon/characters/main_actors/caelia_solavane|Caelia Solavane (Nữ chính 1)]]**
-  * *Tình trạng:* Được Rita dìu đi theo xe thồ; an toàn nhưng vẫn im lặng kiệt sức.
+  * *Tình trạng:* Co ro ôm gối sau xe thồ, ngón tay bấu chặt mép váy rách; mắt hổ phách lay động thoáng bất an khi nghe nhắc đến Lich và sự bỏ rơi; tiếp tục im lặng theo sau đoàn.
 * **Đội Nhặt Rác (Kaelen Voss, Marko Thorne, Edor Vance, Rita Vance)**
-  * *Tình trạng:* Kaelen vỡ nửa khiên, dập giáp sắt, khóe miệng rớm máu; Edor rách toạc vai áo da tóe máu; Marko rách toạc áo gối trầy xước; Rita kiệt sức. Cả nhóm gom xe phế liệu rút sâu vào lòng cống ngầm Silva.
+  * *Tình trạng:* Edor được Rita rửa cồn và quấn băng vai; Kaelen nắn lại giáp sắt móp méo; Marko tra lại tên nỏ; cả nhóm đẩy xe thồ tiếp cận ánh đuốc trạm gác Nhà Ga Trung Tâm.
 
 ---
 
