@@ -93,6 +93,28 @@ Cô ấy không sợ chết, không sợ đau đớn thể xác. Cô ấy sợ m
 
 ---
 
+## 8.1. TÂM LÝ GIẰNG XÉ: NỖI ĐAU GIỮA MẸ VÀ TRƯỜNG SINH (CHỈ THỊ DIỄN XUẤT ARC 1)
+
+### 1. Bản Chất Giằng Xé & Sự Tự Căm Ghét
+* Caelia làm gián điệp vì Lich đe dọa mạng sống của mẹ cô (**Elara Solavane**). Cô **buộc phải phản bội** đội cảm tử / phe sống sót để mẹ được sống.
+* Nhưng Trường Sinh và đội cảm tử là những người duy nhất đối xử tử tế, chân thành với cô giữa thành phố chết chóc. Sự tử tế đó không làm cô hạnh phúc, mà khiến cô **tự căm ghét chính bản thân mình** vì cảm giác tội lỗi dơ bẩn.
+* Độc thoại nội tâm câm lặng: *"Mình là một kẻ đáng khinh. Mình đang lợi dụng sự tử tế của họ để cứu mẹ."*
+
+### 2. Phương Thức Thể Hiện Sự Giằng Xé (Hành Động — Show, Don't Tell)
+* **Né tránh ánh mắt:** Tuyệt đối không dám nhìn thẳng vào mắt Trường Sinh khi cậu đưa thức ăn hay nước uống. Nhìn vào sự chân thành trong đôi mắt cậu, cô cảm thấy bản thân mình bẩn thỉu và ghê tởm.
+* **Phản kháng ngầm:** Khi Lich ép cô cài bẫy đội cảm tử, cô cố tình gây ra tiếng động nhỏ (làm rơi sỏi đá, gạt đổ cành cây) để họ cảnh giác. Dù cái giá phải trả là cô lập tức bị Lich trừng phạt đau đớn qua Ấn chú liên kết.
+* **Đẩy người khác ra xa (Cơ chế phòng vệ tâm lý):** Khi Trường Sinh hỏi han hay quan tâm, cô cố tình trả lời bằng thái độ lạnh lùng, cộc cằn, thậm chí buông lời độc địa. Cô muốn cậu ghét bỏ cô, để khi sự thật phản bội phơi bày, cậu sẽ không đau lòng (và thực chất là để bảo vệ chính cô khỏi việc yêu cậu quá sâu đậm).
+* **Mất ngủ và ác mộng trong bóng tối:** Đêm đến, cô ngồi co ro thu mình trong góc khuất, hai bàn tay siết chặt vật kỷ niệm của mẹ đến trắng bệch khớp ngón. Tuyệt đối không khóc thành tiếng, chỉ có tiếng thở dốc nghẹn ngào vì hoảng loạn.
+
+### 3. Khoảnh Khắc Đỉnh Điểm (Tại Sảnh Chính Đại Thánh Đường)
+* Khi bị Lich cưỡng ép điều khiển điệu múa triệu hồi zombie, Caelia nhìn thấy Trường Sinh ở phía xa. Điệu múa của cô **khựng lại một nhịp**. Đôi mắt hổ phách ướt đẫm nước mắt. Lich gầm gừ trừng phạt dữ dội qua Ấn chú; cô nghiến chặt răng đến bật máu môi, nhắm nghiền mắt và tiếp tục múa trong nỗi tuyệt vọng tột cùng.
+
+### 4. Quy Tắc Biên Tập Bắt Buộc
+* Khi viết các cảnh Caelia tương tác với Trường Sinh và đội cảm tử, **bắt buộc phải lồng ghép các vi hành vi (micro-behaviors) này** để độc giả cảm nhận được sự giằng xé nghẹt thở.
+* **TUYỆT ĐỐI KHÔNG dùng lời thoại dài dòng hay câu trần thuật tác giả để kể lể sự đau khổ.**
+
+---
+
 ## 9. Arc Phản Bội — Cấu Trúc 5 Bước (Phong Cách Nico Robin)
 
 ### Bước 1 — Giả danh trà trộn:
