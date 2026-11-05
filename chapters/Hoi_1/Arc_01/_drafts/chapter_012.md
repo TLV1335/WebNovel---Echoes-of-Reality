@@ -18,33 +18,27 @@ Một gã đàn ông vạm vỡ mặc áo giáp da đính đinh tán sắt bư�
 
 Kaelen hạ tay, giọng đanh gọn:
 
-"Đụng độ một con săn mồi câm lặng ở miệng cống. Có hai người mới."
+"Đụng độ một con săn mồi câm lặng ở miệng cống. Có người mới."
 
-Bardon nheo mắt. Ánh lửa bập bùng soi rõ hai gương mặt lạ lẫm đứng cạnh chiếc xe thồ: một thiếu niên mặc bộ đồ vải dệt kỳ quặc đang đeo đôi găng sắt của Edor, và một cô gái gầy gò rách rưới đang nép mình phía sau xe.
+Bardon nheo mắt. Ánh lửa bập bùng soi rõ thiếu niên lạ lẫm mặc bộ đồ vải dệt kỳ quặc đang đứng tì tay lên khung xe thồ, trên tay vẫn đeo đôi găng sắt của Edor. Ánh mắt gã lính gác quét qua người Caelia đang nép mình sau thùng xe, buông một tiếng thở hắt khinh khỉnh:
 
-"Người mới?" Bardon hừ một tiếng qua kẽ răng. "Lâu lắm rồi tao không thấy kẻ nào còn thở chui từ bãi xà bần vào đây. Mang chậu đồng ra!"
+"Con bé câm vác sọt vẫn còn sống cơ à? Tao tưởng đợt này quái vật xơi tái nó ngoài bãi tha ma rồi chứ."
 
-Gã lính gác đứng bên cạnh vội cúi người nhấc một chiếc bàn con kê trên hòm đạn gỗ, đặt lên đó một chiếc bát bằng đồng thau xỉn màu. Bên trong bát chứa thứ dung dịch màu xám bạc sóng sánh, tỏa ra mùi hương thoang thoảng của cỏ thạch lam và bột đá thanh tẩy.
+Gã quay sang nhìn chằm chằm vào Trường Sinh, tay siết chặt cán kích ngắn:
 
-Bardon chỉ mũi kích về phía trước:
+"Còn thằng nhóc này... Người mới à? Lâu lắm rồi tao không thấy kẻ nào còn thở chui từ đống xà bần vào đây. Nhìn bộ đồ vải dệt mịn màng kia xem, công tử bột Tháp Trắng ngã lầu rớt xuống à? Mang chậu đồng ra!"
 
-"Luật cũ của Nhà Ga Trung Tâm. Nhúng ngón tay hoặc nhỏ một giọt máu vào bát. Kẻ nào nhiễm tử khí làm nước đổi màu đen thì lùi lại ba bước cho súng hỏa mai bắn, đừng để mầm độc lọt qua cổng."
+Gã lính gác đứng bên cạnh vội cúi người nhấc chiếc bàn con kê trên hòm đạn gỗ, đặt lên đó một chiếc bát bằng đồng thau xỉn màu. Bên trong bát chứa thứ dung dịch màu xám bạc sóng sánh, tỏa ra mùi hương thoang thoảng của cỏ thạch lam và bột đá thanh tẩy.
 
-Caelia đứng sau xe thồ khẽ run rẩy một nhịp. Rita vỗ nhẹ vào bả vai con bé, đẩy nhẹ về phía trước:
+Bardon chỉ mũi kích vào Trường Sinh:
 
-"Lên đi. Đừng sợ."
+"Luật cũ của Nhà Ga Trung Tâm. Nhỏ một giọt máu vào bát đồng. Kẻ nào nhiễm tử khí làm nước sủi bọt đen thì tự giác lùi lại ba bước cho súng hỏa mai bắn, đừng để mầm độc lọt qua cổng."
 
-Cô gái gầy gò bước từng bước ngập ngừng lại gần chiếc bàn gỗ. Dưới ánh đuốc le lói, những ngón tay khẳng khiu rụt rè vươn ra, nhúng nhẹ đầu ngón trỏ vào bát đồng. Dung dịch màu xám bạc chỉ gợn sóng lăn tăn, mặt nước phẳng lặng giữ nguyên độ trong trẻo, không hề sủi bọt hay bốc khói đen.
+Caelia nép sau đuôi xe thồ, hai bàn tay gầy gò bấu chặt lấy quai sọt rách nát. Đôi mắt màu hổ phách trong veo của cô gái khẽ mở lớn, lặng lẽ dõi theo từng bước chân của Trường Sinh dưới ánh đuốc bập bùng.
 
-Bardon liếc mắt nhìn mặt bát đồng, hất cằm về phía mép tường:
+Marko huých nhẹ cùi chỏ vào sườn cậu, cộc lốc:
 
-"Sạch. Không nhiễm tử khí. Qua góc trái đứng đợi."
-
-Caelia vội rút ngón tay về, lùi nhanh vào bóng tối cạnh vách đá, cúi gằm mặt xuống đất.
-
-Marko đứng cạnh xe thồ, huých nhẹ cùi chỏ vào sườn Trường Sinh:
-
-"Đến lượt cậu đấy, Lucien. Máu đỏ thì sống, máu đen sủi bọt thì ăn đạn chì vào ngực. Đừng có run chân."
+"Bước lên đi, Lucien. Máu đỏ thì sống, máu đen sủi bọt thì ăn đạn chì vào ngực. Đừng có run chân."
 
 Trường Sinh không đáp. Cậu tháo chiếc găng sắt bên tay phải đặt lên mép xe thồ, bước lại gần chiếc bàn con. Những khớp ngón tay cậu vẫn còn ửng đỏ và nhức buốt sau cú nén mana đấm gãy hàm quái vật, các mao mạch vỡ tạo thành những chấm đỏ li ti bầm tím dưới lớp da mu bàn tay.
 
