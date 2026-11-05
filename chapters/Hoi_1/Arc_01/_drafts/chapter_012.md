@@ -14,57 +14,87 @@ Kaelen giơ cao bàn tay trái không cầm vũ khí, chân dậm đều từng 
 
 Một gã đàn ông vạm vỡ mặc áo giáp da đính đinh tán sắt bước ra từ sau chướng ngại kẽm gai. Gã tựa khuỷu tay lên ụ bao cát, tay kia nắm hờ cây kích ngắn đã mòn vẹt mũi thép. Vệt sẹo dài chạy chéo từ đuôi mắt trái xuống tận quai hàm giật nhẹ khi gã quét mắt qua chiếc xe thồ chất đầy phế liệu:
 
-"Kaelen à? Về muộn đấy. Tao tưởng lũ chuột cống dưới ngách nam rỉa sạch thịt các người rồi."
+"Kaelen à? Về muộn đấy. Tưởng lũ chuột cống dưới ngách nam rỉa sạch thịt các người rồi."
 
 Kaelen hạ tay, giọng đanh gọn:
 
 "Đụng độ một con săn mồi câm lặng ở miệng cống. Có người mới."
 
-Bardon nheo mắt. Ánh lửa bập bùng soi rõ thiếu niên lạ lẫm mặc bộ đồ vải dệt kỳ quặc đang đứng tì tay lên khung xe thồ, trên tay vẫn đeo đôi găng sắt của Edor. Ánh mắt gã lính gác quét qua người Caelia đang nép mình sau thùng xe, buông một tiếng thở hắt khinh khỉnh:
+Hai chữ "người mới" vừa thốt ra, không khí quanh trạm gác lập tức chùng xuống, căng như dây đàn.
 
-"Con bé câm vác sọt vẫn còn sống cơ à? Tao tưởng đợt này quái vật xơi tái nó ngoài bãi tha ma rồi chứ."
+Bardon giật phắt cây kích ngắn, lùi lại nửa bước. Hai họng súng hỏa mai phía sau bao cát xoay nòng nghe *rắc rắc*, khóa chặt góc bắn vào giữa ngực Trường Sinh. Hai gã lính gác áp tải lập tức tuốt đoản đao rỉ sét khỏi bao da, bước tản sang hai cánh tạo thành thế gọng kìm.
 
-Gã quay sang nhìn chằm chằm vào Trường Sinh, tay siết chặt cán kích ngắn:
+Ánh mắt Bardon nheo lại, lạnh buốt như lưỡi dao cạo:
 
-"Còn thằng nhóc này... Người mới à? Lâu lắm rồi tao không thấy kẻ nào còn thở chui từ đống xà bần vào đây. Nhìn bộ đồ vải dệt mịn màng kia xem, công tử bột Tháp Trắng ngã lầu rớt xuống à? Mang chậu đồng ra!"
+"Người mới? Silva bị vương quốc niêm phong tròn một năm nay rồi. Kẻ còn mò được vào cái thành phố chết này qua đường cống ngầm, nếu không phải lũ tử tù bị triều đình tống xuống đây chịu án đày ải thế mạng, thì cũng là phường lưu vong giết người cướp của trốn nã. Chẳng có đứa tử tế nào chui từ ngoài bãi xà bần vào đây cả!"
 
-Gã lính gác đứng bên cạnh vội cúi người nhấc chiếc bàn con kê trên hòm đạn gỗ, đặt lên đó một chiếc bát bằng đồng thau xỉn màu. Bên trong bát chứa thứ dung dịch màu xám bạc sóng sánh, tỏa ra mùi hương thoang thoảng của cỏ thạch lam và bột đá thanh tẩy.
+Gã chỉ thẳng mũi kích vào ngực Trường Sinh, gằn giọng:
 
-Bardon chỉ mũi kích vào Trường Sinh:
+"Bỏ hết đồ trên tay xuống! Giơ hai tay lên đầu! Nhúc nhích một bước là súng hỏa mai bắn nát gáo!"
 
-"Luật cũ của Nhà Ga Trung Tâm. Nhỏ một giọt máu vào bát đồng. Kẻ nào nhiễm tử khí làm nước sủi bọt đen thì tự giác lùi lại ba bước cho súng hỏa mai bắn, đừng để mầm độc lọt qua cổng."
+Caelia nép chặt sau thùng xe thồ, ngón tay khẳng khiu bấu chặt lấy quai sọt rách nát, đôi mắt hổ phách mở to run rẩy nhìn những họng súng đen ngòm.
 
-Caelia nép sau đuôi xe thồ, hai bàn tay gầy gò bấu chặt lấy quai sọt rách nát. Đôi mắt màu hổ phách trong veo của cô gái khẽ mở lớn, lặng lẽ dõi theo từng bước chân của Trường Sinh dưới ánh đuốc bập bùng.
+Trường Sinh không phản kháng. Cậu tháo chiếc găng sắt bên tay phải đặt lên mép xe thồ, từ từ giơ hai bàn tay không lên ngang đầu.
 
-Marko huých nhẹ cùi chỏ vào sườn cậu, cộc lốc:
+Một gã lính gác vạm vỡ cầm dùi sắt xông tới. Gã thô bạo vỗ mạnh khắp người Trường Sinh từ bắp chân, đầu gối, đùi, đến dọc thắt lưng để tìm vũ khí giấu kín. Khi bàn tay gã thọc vào túi quần Trường Sinh, gã lôi ra một cây kéo cắt giấy học sinh cán vàng và chùm chìa khóa cổng sắt cũ kỹ, quẳng loảng xoảng xuống nền đá:
 
-"Bước lên đi, Lucien. Máu đỏ thì sống, máu đen sủi bọt thì ăn đạn chì vào ngực. Đừng có run chân."
+"Không có dao găm. Chỉ có kéo cắt giấy với chùm chìa khóa lạ."
 
-Trường Sinh không đáp. Cậu tháo chiếc găng sắt bên tay phải đặt lên mép xe thồ, bước lại gần chiếc bàn con. Những khớp ngón tay cậu vẫn còn ửng đỏ và nhức buốt sau cú nén mana đấm gãy hàm quái vật, các mao mạch vỡ tạo thành những chấm đỏ li ti bầm tím dưới lớp da mu bàn tay.
+Gã lính tiếp tục vỗ vào ngực áo khoác đồng phục. Nơi túi áo trong ngực trái cộm lên một khối cứng — cụm linh kiện bánh răng và pha lê tím chữ `P.` của Arthur Pendelton. Bàn tay gã lính miết qua lớp vải dày cộp, nhưng thấy góc cạnh kim loại bèn tưởng là mẩu sắt vụn nhặt nhạnh nên bỏ qua, quay sang gật đầu với Bardon:
 
-Bardon cầm một mũi dùi sắt nhọn hoắt rút từ thắt lưng. Gã túm lấy đầu ngón trỏ của Trường Sinh, chọc nhẹ một nhát dứt khoát.
+"Không giấu ám khí."
+
+Bardon bước tới gần, dùng sống kích giật mạnh cổ áo khoác của Trường Sinh sang hai bên. Gã dí sát ngọn đèn bão vào gáy, lật cổ tay và soi kỹ hai bên xương bả vai của cậu:
+
+"Kỳ lạ... Không có dấu sắt nung của ngục thất vương quốc. Cổ tay không có vết sẹo cùm xích ma pháp."
+
+Gã lính gác nheo mắt nhìn vạt áo khoác đồng phục của Trường Sinh. Đường chỉ may đều tăm tắp, chất vải dệt mịn màng và hàng răng khóa kim loại sáng bóng khác hẳn những thứ vải thô gai rách rưới ở Silva:
+
+"Vải dệt mịn thế này, thợ may tháp trên thời chưa loạn cũng chẳng có. Cậu từ cái xó nào chui ra?"
+
+Marko đứng cạnh xe thồ chêm vào:
+
+"Dân trôi dạt. Ngã từ tháp đá cao xuống đập đầu vào đá sa thạch, nhớ nhớ quên quên, đến tên thành phố còn chẳng nhớ."
+
+Bardon hừ lạnh một tiếng:
+
+"Đập đầu hay giả điên thì tí nữa nước thánh cũng lột sạch mặt nạ ra hết. Mang chậu đồng ra!"
+
+Gã lính gác vội cúi người nhấc chiếc bàn con kê trên hòm đạn gỗ, đặt lên đó một chiếc bát bằng đồng thau xỉn màu. Bên trong bát chứa thứ dung dịch màu xám bạc sóng sánh, tỏa ra mùi hương thoang thoảng của cỏ thạch lam và bột đá thanh tẩy.
+
+Bardon chỉ mũi dùi sắt vào mặt bát:
+
+"Luật sắt của Nhà Ga Trung Tâm. Nhỏ một giọt máu vào bát đồng. Kẻ nào nhiễm tử khí làm nước sủi bọt đen bốc khói thì tự giác lùi lại ba bước cho súng hỏa mai bắn, đừng để mầm độc lọt qua cổng."
+
+Trường Sinh bước lại gần chiếc bàn con. Những khớp ngón tay cậu vẫn còn ửng đỏ và nhức buốt sau cú nén mana đấm gãy hàm quái vật, các mao mạch vỡ tạo thành những chấm đỏ li ti bầm tím dưới lớp da mu bàn tay.
+
+Bardon túm lấy đầu ngón trỏ của cậu, chọc mạnh mũi dùi sắt.
 
 *Nhói.*
 
-Một giọt máu đỏ tươi ứa ra từ đầu ngón tay. Bardon bóp nhẹ, giọt máu rơi thẳng vào giữa lòng bát đồng.
+Một giọt máu đỏ tươi ứa ra. Bardon bóp nhẹ, giọt máu rơi thẳng vào giữa lòng bát đồng.
 
 *Tõm.*
 
-Giọt máu đỏ chìm xuống, loang dần thành từng quầng mỏng giữa dung dịch màu xám bạc. Cả trạm gác chìm vào im lặng buốt giá. Những họng súng hỏa mai phía sau bao cát vẫn giữ nguyên góc ngắm thẳng vào lồng ngực Trường Sinh.
+Giọt máu đỏ chìm xuống, loang dần thành từng quầng mỏng giữa dung dịch màu xám bạc. Cả trạm gác chìm vào im lặng buốt giá. Những nòng súng hỏa mai phía sau bao cát vẫn khóa chặt vào lồng ngực Trường Sinh.
 
-Vài nhịp thở trôi qua. Dung dịch màu bạc phẳng lặng, không một gợn sóng. Không có khói đen hôi thối, không có bọt khí sủi lên. Nhưng khi giọt máu vừa chìm xuống, lớp ánh sáng bạc mờ ảo trong lòng bát bỗng lắng xuống đáy, mặt nước trở nên trong suốt lạ thường, tựa như mọi tạp chất ma pháp trong dung dịch vừa bị một khoảng trống vô hình hút cạn.
+Vài nhịp thở trôi qua. Dung dịch màu bạc phẳng lặng, không một gợn sóng. Không có khói đen hôi thối, không có bọt khí sủi lên. Nhưng khi giọt máu vừa chìm xuống đáy, lớp ánh sáng bạc mờ ảo bỗng lắng xuống, mặt nước trở nên trong suốt lạ thường, tựa như mọi tạp chất ma pháp trong dung dịch vừa bị một khoảng trống vô hình hút cạn.
 
-Bardon cau mày. Gã cầm chiếc que thủy tinh khuấy mạnh một vòng quanh lòng bát, nhìn chằm chằm vào mặt nước trong veo:
+Bardon cau mày. Gã cầm chiếc que thủy tinh khuấy mạnh một vòng quanh lòng bát, nhìn chằm chằm vào mặt nước trong veo, rồi đột ngột dí thẳng mũi kích ngắn vào yết hầu Trường Sinh:
 
-"Kỳ lạ thật. Máu đỏ tươi, không có lấy một tia tử khí. Nhưng... Hạch Mana của thằng nhóc này rỗng tuếch à? Sao không có một chút dao động nguyên tố nào thế này?"
+"Máu đỏ tươi không nhiễm độc. Nhưng... Hạch Mana của thằng nhóc này rỗng tuếch? Không có lấy một chút dao động nguyên tố nào? Pháp sư tà đạo ém kinh mạch che giấu thực lực à?"
 
-Edor đứng bên cạnh xe thồ khạc một bãi đờm khô xuống chân tường, càu nhàu:
+Kaelen bước lên nửa bước, dùng sống đoản kiếm gạt nhẹ mũi kích của Bardon sang một bên:
 
-"Nó ngã từ tháp đá cao xuống, đập đầu vào khối sa thạch làm chấn thương kinh mạch, cạn sạch mana rồi. Dưới cống nhánh ban nãy nó dùng tay trần đấm gãy cả xương hàm con săn mồi, mười ngón tay còn đang sưng vù ra kia kìa. Ngươi nhìn xem trên người nó có chỗ nào giống lũ xác sống không?"
+"Bớt lên gân đi, Bardon. Nó cứu mạng tôi dưới cống nhánh. Nó ngã đập đầu vào khối đá sa thạch, chấn thương vỡ kinh mạch nên cạn sạch mana rồi. Nhìn mười khớp ngón tay nó dùng tay trần đấm gãy hàm con săn mồi còn đang sưng bầm tím tái ra kia kìa. Nó mà là tà đạo thì dưới cống tôi đã là cái xác rồi."
 
-Bardon nhìn đôi bàn tay phù nề đầy vết bầm tím của Trường Sinh, rồi nhìn vạt áo khoác đồng phục rách bươm bám đầy bùn cống của cậu. Gã nhún vai, rút chiếc que thủy tinh cắm ngược vào ống gỗ:
+Kaelen nhìn thẳng vào mắt Bardon, gằn từng từ đanh thép:
 
-"Được rồi. Máu sạch thì qua."
+"Tôi lấy danh nghĩa của đội trinh sát số bốn bảo lãnh cho nó. Nếu nó có vấn đề gì, tôi chịu trách nhiệm trước đội tuần tra."
+
+Bardon nhìn Kaelen vài nhịp thở. Thấy ánh mắt sắt đá không nhượng bộ của người cựu binh già, gã mới từ từ thu mũi kích lại, khạc một bãi đờm khô xuống chân tường:
+
+"Kaelen, bảo lãnh cho một thằng lai lịch bất minh thì liệu mà giữ lấy cái mạng già của ông."
 
 Gã ngồi thụp xuống mép hòm đạn, kéo cuốn sổ da ố vàng nhòe nhoẹt mực lại gần, nhấc bút lông ngỗng chấm vào lọ mực đen:
 
@@ -80,7 +110,7 @@ Trường Sinh đáp dứt khoát:
 
 Bardon cúi đầu ngoáy vài nét chữ cẩu thả vào trang sổ da, rồi thò tay nhấc một mẩu gỗ sồi hình chữ nhật dài bằng ngón tay đã vát phẳng các góc cạnh. Hắn rút con dao găm bên hông, khắc rèn rẹt mấy nét chữ số và cái tên `LUCIEN` lên mặt gỗ. Đoạn, gã gắp một thanh sắt nung đỏ rực từ trong lò than củi bên cạnh, dập mạnh vào mặt sau mẩu gỗ.
 
-Một tiếng *xèo* đanh gọn vang lên. Làn khói trắng bốc lên sực nùi nhựa gỗ cháy khét, để lại một vết cháy đen in hằn dòng chữ: `KHU C - LAO DỊCH TẠP VỤ`.
+Một tiếng *xèo* đanh gọn vang lên. Làn khói trắng bốc lên sực mùi nhựa gỗ cháy khét, để lại một vết cháy đen in hằn dòng chữ: `KHU C - LAO DỊCH TẠP VỤ`.
 
 Bardon quẳng mẩu thẻ gỗ sang tay Trường Sinh:
 
@@ -106,19 +136,19 @@ Vừa bước qua khúc ngoặt cuối cùng của đường hào ngầm, một 
 
 Một không gian khổng lồ mở toang ra trước mắt cậu.
 
-Đó là một mái vòm trần đồ sộ đan xen bởi hàng ngàn thanh dầm thép cong vút, cao sừng sững như vòm trần của một đại thánh đường cổ. Những mảng kính màu hoen ố và vỡ vụn trên trần nhà được chắp vá tạm bợ bằng những tấm tôn thiếc và bạt rách. Trên các trụ thép khổng lồ, hàng chục ngọn đuốc dầu thông và đèn măng-sông cháy rực rỡ, rọi ánh sáng vàng ấm áp xuống khắp lòng đại sảnh.
+Mái vòm trần đan bằng dầm thép khổng lồ vút cao như vòm trần đại thánh đường cổ. Kính màu trên trần vỡ nát, chắp vá tạm bợ bằng tôn thiếc và bạt rách. Đuốc dầu thông và đèn măng-sông trên các trụ thép rọi ánh sáng vàng đục xuống khắp lòng đại sảnh.
 
-Trước kia, nơi này từng là Nhà Ga Trung Tâm sầm uất bậc nhất của Vương quốc Grimoire, nơi những đoàn tàu hơi nước khổng lồ chạy bằng tinh thể mana nối liền Silva với các đô thị ngoài ranh giới. Giờ đây, các đường ray rỉ sét dưới mặt đất đã bị biến thành một khu dân cư ngầm rộng lớn và đông đúc.
+Trước thảm họa, nơi này từng là Nhà Ga Trung Tâm sầm uất chạy tàu hơi nước nối liền Silva với vương quốc. Giờ đây, các đường ray rỉ sét dưới mặt đất biến thành khu tị nạn ngầm đông đúc.
 
 Những toa tàu chở khách bằng gỗ sồi và sắt đen được tháo dỡ bánh xe, kê lên những hàng gạch xỉ để biến thành từng dãy nhà ở san sát nhau. Dây phơi quần áo vá chằng chịt giăng ngang giữa các cột thép. Mùi khói than đá nồng nặc quyện với mùi mồ hôi, mùi dầu máy và mùi thức ăn sôi sục từ những căn bếp dã chiến bốc lên nghi ngút.
 
 Tiếng búa thợ rèn đập kim loại chan chát vang lên từ góc nhà xưởng sửa chữa. Tiếng trẻ con gầy gò mặc áo vải thô cười đùa rượt đuổi nhau quanh những thùng phuy rỗng. Tiếng phụ nữ ngồi giặt giũ bên máng nước rỉ rả trò chuyện. 
 
-Sau năm năm bị giam cầm trong lồng sắt đỏ tía, và tròn một năm bị vương quốc bên ngoài niêm phong tiếp tế, nơi này trông bần hàn, chắp vá và tàn tạ, nhưng lại mang một sức sống mãnh liệt đến kỳ lạ. Đó là hơi ấm sinh tồn của những con người kiên cường nhất, những kẻ từ chối đầu hàng trước lưỡi hái tử thần của Đại pháp sư Lich.
+Năm năm bị nhốt trong lồng đỏ, tròn một năm bị vương quốc cắt đứt tiếp tế. Nơi này chắp vá, tàn tạ và nồng nặc mùi bần hàn, nhưng không có mùi của xác chết. Những con người dưới này vẫn đang bám lấy từng hơi thở để sống sót.
 
 Kaelen dẫn chiếc xe thồ rẽ vào một đường ray phụ dẫn tới Trạm Tiếp Nhận Phế Liệu. Một người lùn già lưng còng mang kính bảo hộ dày cộp bước ra, cầm cân treo móc vào từng kiện sắt vụn và quặng mana hạ phẩm:
 
-"Kaelen đấy à? Lại nhặt được thêm đồng thau với ống hơi nước à? Để đấy tao cân."
+"Kaelen đấy à? Lại nhặt được thêm đồng thau với ống hơi nước à? Để đấy tôi cân."
 
 Edor và Marko lập tức xắn tay áo, phụ giúp dỡ đống phế liệu kim loại xuống bục đá để tính định mức lương thực đổi được.
 
@@ -164,7 +194,7 @@ Cô gái không hề ngẩng đầu lên cãi lại một lời. Cô câm lặng
 
 Gã thợ rèn vỗ mạnh chiếc kìm sắt vào vạt tạp dề da, trừng mắt quát:
 
-"Thứ vô tích sự chỉ biết ăn bám! Đụng đâu hỏng đấy! Lần sau còn vác cái xô gỉ này cản đường tao thì liệu hồn!"
+"Thứ vô tích sự chỉ biết ăn bám! Đụng đâu hỏng đấy! Lần sau còn vác cái xô gỉ này cản đường thì liệu hồn!"
 
 Gã giộng gót ủng nặng nề quay lưng bỏ đi vào xưởng rèn.
 
@@ -192,13 +222,13 @@ Cô gái khựng lại.
 
 Lần đầu tiên, hai ánh mắt chạm nhau trực diện dưới ánh sáng vàng đục của ngọn đèn măng-sông.
 
-Dưới lọn tóc nâu rủ xuống trán, một gương mặt nhỏ nhắn thanh tú lộ ra, dù lấm lem tro bụi nhưng không giấu nổi những đường nét kiêu kỳ khác lạ. Đôi mắt màu hổ phách trong veo như than hồng ấm áp của cô mở to trừng trừng nhìn vào gương mặt Trường Sinh. Trong đôi mắt ấy, sự kinh ngạc và bàng hoàng trỗi dậy mãnh liệt, tựa như cô vừa nhìn thấy một thứ gì đó chưa từng thuộc về thế giới tàn khốc này.
+Dưới lọn tóc nâu rủ xuống trán lộ ra gương mặt thanh tú lấm lem tro bụi. Đôi mắt màu hổ phách mở to nhìn trừng trừng vào Trường Sinh. Trong đáy mắt ấy là vẻ bàng hoàng như vừa nhìn thấy một thứ chưa từng thuộc về vùng đất chết này.
 
 Ánh mắt cô trượt xuống đôi găng thép trên tay cậu, rồi dừng lại ở vết trầy xước rỉ máu trên trán Trường Sinh. Bờ môi khô nứt của Caelia khẽ mấp máy, cổ họng nghẹn ứ không thốt nên lời. 
 
 Dưới cổ tay áo rách rưới đang run rẩy của cô, một vết sẹo mờ hình hoa văn dây leo cổ xưa khẽ lộ ra trong gang tấc.
 
-Ẩn sâu dưới đáy mắt màu hổ phách trong veo ấy, một tia rung động bàng hoàng vừa lóe lên đã lập tức bị một gợn sóng tội lỗi dữ dội nhấn chìm. Cô gái nắm chặt mẩu bánh mì đen trong tay, nhìn chằm chằm vào người thiếu niên xa lạ đang đứng trước mặt mình. Giữa một nơi mà mạng người rẻ hơn mẩu sắt vụn, sự tử tế bình dị của cậu như một mũi dao nhọn hoắt đâm thẳng vào tâm can kẻ đang mang trên mình một bí mật chết người.
+Nhưng chỉ thoáng chốc, sự bàng hoàng ấy bị một gợn sóng tội lỗi dập tắt. Cô gái nắm chặt mẩu bánh mì đen, ngón tay run rẩy trước người thiếu niên xa lạ. Giữa nơi mạng người rẻ hơn mẩu sắt vụn, sự tử tế của cậu như mũi kim chích thẳng vào tâm can kẻ đang mang trên mình một bí mật chết người.
 
 *Tuuuu... Tuuuu...!*
 
