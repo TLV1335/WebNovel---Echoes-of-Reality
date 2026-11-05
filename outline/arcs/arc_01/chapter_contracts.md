@@ -128,24 +128,28 @@
 
 ---
 
-### CHƯƠNG 11: NỒI SÚP GIỮA NGÀY TẬN THẾ
-* **Mục tiêu chương:** Khắc họa sự ấm áp đời thường của Khu Ổn Định (tone 70% tươi sáng); giới thiệu Thủ Lĩnh Kháng Chiến mang Thánh Kiếm đối trọng với Lich.
-* **POV & Bối cảnh:** Tiêu Trường Sinh; Quán ăn dã chiến trong sân đại thánh đường Khu Ổn Định.
+### CHƯƠNG 11: BẦU TRỜI MÀU TRẬN PHÁP VÀ BÓNG TỐI DƯỚI LÒNG ĐẤT
+* **Mục tiêu chương:** Nhịp nghỉ ngơi, sơ cứu vết thương và phân định ranh giới sinh tồn trong đường cống ngầm; Rita dội cồn thô cho Edor; Marko chia nước và săm soi khóa kéo áo khoác của Trường Sinh; Trường Sinh thiết lập bí danh "Lucien Varetti"; Kaelen và Edor giải thích chân tướng trận pháp phong tỏa đỏ tía và bi kịch 1 năm bị vương quốc bỏ rơi; Caelia co ro ôm nỗi giằng xé thân phận; cả đội đẩy xe thồ tiếp cận trạm kiểm soát tiền đồn Nhà Ga Trung Tâm.
+* **POV & Bối cảnh:** Ngôi 3 giới hạn (Tiêu Trường Sinh); Khúc ngoặt khô ráo trong cống ngầm đá hoa cương Silva.
 * **Các nhịp diễn biến (Beats):**
-  1. Trường Sinh được phát một bát súp củ nóng hổi; ngồi cạnh những người thợ máy và người dân; nghe họ trò chuyện dí dỏm về những hy vọng nhỏ nhoi ngày mai dù bị giam cầm 5 năm (và 1 năm qua bị cắt đứt hoàn toàn viện trợ).
-  2. Bất ngờ quảng trường xôn xao: **Thủ Lĩnh Kháng Chiến** bước vào sau chuyến tuần tra tiền tuyến; khí chất hào sảng, khoác áo choàng đỏ thêu gia huy, bên hông đeo một thanh **Thánh Kiếm cổ truyền** tỏa ánh hào quang thánh khiết.
-  3. Mọi người kính cẩn chào đón thủ lĩnh; người dân bàn tán rằng thanh Thánh Kiếm này là thứ duy nhất ngăn cản Đại pháp sư Lich tràn vào san bằng khu định cư suốt nhiều năm qua.
-  4. Trường Sinh quan sát thanh Thánh Kiếm, cảm nhận được uy lực áp chế tử linh khủng bố từ thanh kiếm, ngầm ghi nhớ trong lòng.
-* **Hook kết chương:** Trong lúc bưng bát súp đi tìm chỗ ngồi, một tiếng quát thô lỗ vang lên ở góc giếng nước: một gã đàn ông lực lưỡng đang đạp đổ xô nước và mắng chửi thậm tệ một cô gái mảnh mai đang quỳ gối nhặt mẩu bánh mì rơi.
+  1. Đóng then cống ngầm: Then đồng trượt rãnh đá dầu mỡ khựng lại tiếng *khực*; ngăn cách tiếng quái vật và chuột cống xâu xé xác ngoài hẻm; mùi xú uế át đi mùi máu tươi.
+  2. Sơ cứu và tương tác: Rita dội cồn thô rịt vết bầm đuôi gai cho Edor (*"Muốn giữ tay thì ngậm gỗ vào"*); Marko đếm mũi tên sắt, trêu chọc Edor; Rita ném nhánh rễ cỏ chân tường cứu mười khớp ngón tay sưng buốt của Trường Sinh.
+  3. Thăm dò và Danh xưng: Marko cho nước ngầm lọc than củi, đòi đổi áo khoác lấy 3 ngày lương khô (Rita gạt phắt: *"Nó chưa chết. Cút ra"*); Marko hỏi về cú đấm gãy hàm quái vật; Marko hỏi tên $\rightarrow$ Trường Sinh thiết lập bí danh ngụy trang: **Lucien Varetti** (Lucien).
+  4. Nghi hoặc mất trí & Giải đáp về Silva: Trường Sinh hỏi tên thành phố và bầu trời đỏ $\rightarrow$ Nhóm nghi hoặc thằng nhóc đập đầu vào đá vỡ sọ mất trí nhớ; Rita áp tai bắt động tĩnh đàn chuột rút đi; Kaelen gõ búa lên giáp giải thích trận pháp phong tỏa một chiều (vào được không ra được); Marko cay nghiệt kể chuyện 1 năm vương quốc niêm phong tiếp tế, bỏ mặc dân tị nạn tự sinh tự diệt.
+  5. Caelia giằng xé & Hơi ấm Hirra: Trường Sinh nhai rễ cỏ đắng ngắt, Hirra tỏa hơi ấm; Caelia run rẩy bấu rách mép váy khi nghe nhắc tới Lich; Rita vỗ bắp chân nhắc nhở; Trường Sinh ghi nhận nỗi cô độc câm lặng ấy.
+  6. Tiếp cận trạm gác: Kaelen nắn xong giáp ra lệnh lên đường; Trường Sinh xỏ găng sắt cùng Marko gồng mình đẩy xe thồ lên dốc hoa cương; mùi bùn loãng dần nhường chỗ cho mùi khói thông và mùi đồ ăn; ánh đuốc vàng và chướng ngại kẽm gai, bao cát, hai khẩu hỏa mai nặng của trạm kiểm soát Khu Ổn Định hiện ra.
+* **Hook kết chương:** Hai khẩu hỏa mai hạng nặng chĩa thẳng nòng đen ngòm xuống lòng cống; tiếng búa rèn kim loại và tiếng ồn ào báo hiệu cánh cổng trạm kiểm soát Khu Ổn Định đang ở ngay trước mắt họ.
 
 ---
 
-### CHƯƠNG 12: ĐÔI MẮT HỔ PHÁCH VÀ CHIẾC XÔ GỈ
-* **Mục tiêu chương:** Cuộc gặp gỡ định mệnh đầu tiên giữa Tiêu Trường Sinh và Caelia Solavane; sự tử tế bình dị gieo mầm cho tình yêu và sự cứu rỗi sau này.
-* **POV & Bối cảnh:** Tiêu Trường Sinh & Caelia Solavane; Góc giếng nước sau đại thánh đường.
+### CHƯƠNG 12: THẺ GỖ LƯU DÂN VÀ ĐÔI MẮT HỔ PHÁCH
+* **Mục tiêu chương:** Quy trình kiểm dịch ma tinh căng thẳng tại trạm gác tiền đồn; bí ẩn Hạch Mana "Lỗ Hổng" (vô mana) vượt qua thử thách nước thánh; nhận thẻ gỗ lưu dân tạm trú `LUCIEN`; bước vào đại sảnh Nhà Ga Trung Tâm (bức tranh đời thường sinh tồn bần hàn nhưng kiên cường); thưởng thức bát cháo củ gai mỡ muối nóng hổi; cuộc gặp gỡ định mệnh đầu tiên giữa Lucien và Caelia tại góc giếng nước (chiếc xô sắt méo mó và mẩu bánh mì bùn).
+* **POV & Bối cảnh:** Ngôi 3 giới hạn (Tiêu Trường Sinh / Lucien Varetti); Trạm kiểm soát tiền đồn & Đại sảnh Nhà Ga Trung Tâm (Khu Ổn Định).
 * **Các nhịp diễn biến (Beats):**
-  1. Cô gái quỳ trên mặt đất, mái tóc nâu hạt dẻ ánh đỏ cam che khuất nửa khuôn mặt; cô cam chịu nhặt chiếc xô sắt móp méo mà không hề cãi lại một lời trước sự bắt nạt của đám người hung hăng.
-  2. Đám đông xung quanh dửng dưng coi thường vì cô là "kẻ yếu đuối vô dụng chỉ biết ăn bám và làm chân sai vặt".
-  3. Trường Sinh bước tới, không nói to tát, chỉ lặng lẽ cúi xuống nhặt chiếc xô giúp cô, đưa cho cô một nửa củ khoai nóng còn lại trong túi của mình: *"Cầm lấy đi, đừng để bụng đói."*
-  4. Cô gái ngẩng đầu lên: Lần đầu tiên hai ánh mắt chạm nhau. Đôi mắt màu hổ phách trong veo như than hồng ấm áp của **Caelia** mở to ngỡ ngàng; trên cổ tay gầy guộc của cô lộ ra một vết sẹo mờ.
-* **Hook kết chương:** Caelia nhìn chằm chằm vào bàn tay đưa củ khoai của Trường Sinh, đôi môi run rẩy mấp máy không thốt nên lời; trong thâm tâm cô gái mang nhiệm vụ làm gián điệp cho Lich, một gợn sóng tội lỗi dữ dội bắt đầu trỗi dậy.
+  1. Họng súng hỏa mai & Sự trở về của đội nhặt rác: Kaelen dẫn nhóm tiếp cận ụ bao cát và rào kẽm gai; lính gác mặt sẹo chĩa kích ngắn tra hỏi; Kaelen báo cáo chuyến đi và khai báo có 2 người mới (Lucien và Caelia).
+  2. Khâu kiểm dịch ma tinh (Thử nước thánh): Lính gác mang bát đồng đựng dung dịch phản ứng tử linh thử máu/chạm ngón; Caelia vượt qua trước; đến lượt Lucien: mũi dùi chích đầu ngón tay trỏ, giọt máu đỏ rơi vào dung dịch màu bạc hoàn toàn đứng yên, thậm chí trong trẻo hơn; lính gác kinh ngạc trước Hạch Mana rỗng tuếch không chút tạp chất mana; Edor bao biện do chấn thương đập đầu cạn mana; thông qua kiểm dịch.
+  3. Cấp Thẻ gỗ lưu dân: Lính gác khắc dao nguệch ngoạc tên `LUCIEN`, đóng dấu sắt nung khói bốc mùi gỗ cháy khét `Khu C - Lao dịch`; ném thẻ gỗ kèm lời răn đe lạnh tanh về giờ giới nghiêm và lệnh bắn bỏ nếu lảng vảng ngoài hành lang.
+  4. Đại sảnh Nhà Ga Trung Tâm (Hơi ấm đời thường giữa tận thế): Cổng kẽm gai mở ra; vòm trần thép và kính vỡ khổng lồ của nhà ga hơi nước cũ; toa tàu rỉ sét làm nhà ở, dây phơi quần áo, khói than đá, mùi cháo củ sôi ùng ục, tiếng búa thợ rèn rộn rã; bức tranh bần hàn nhưng ấm áp tình người sau 5 năm cô lập.
+  5. Bát cháo củ gai mỡ muối & Vụ ức hiếp ở góc giếng nước: Rita mang tới bát cháo nóng bằng tôn móp méo; Lucien húp từng ngụm nóng bỏng làm dịu dạ dày cào xé; bước ra góc giếng nước ngầm thì chứng kiến gã thợ rèn vạm vỡ đá văng xô nước, mắng chửi cô gái yếu đuối; Caelia câm lặng quỳ gom chiếc xô méo mó và mẩu bánh mì dính bùn cống trong ánh nhìn dửng dưng của đám đông.
+  6. Cử chỉ sẻ chia & Khoảnh khắc chạm mắt: Lucien bước tới, lặng lẽ nhặt chiếc xô sắt móp méo đưa cho cô, chìa tay đỡ cô dậy và đưa mẩu lương khô sạch: *"Cầm lấy đi."*; Caelia ngẩng đầu lên: lần đầu tiên hai ánh mắt chạm nhau trực diện; đôi mắt màu hổ phách trong veo như than hồng ấm áp mở to ngỡ ngàng nhìn đôi găng sắt của cậu; vết sẹo mờ trên cổ tay gầy guộc lộ ra.
+* **Hook kết chương:** Caelia nhìn chằm chằm vào bàn tay Lucien, đôi môi khô nứt khẽ run lên nhưng không nói nên lời; trong thâm tâm cô gái mang nhiệm vụ gián điệp cho Lich, một gợn sóng tội lỗi dữ dội bắt đầu trỗi dậy khi tiếng còi hơi nước nhà ga rít lên báo hiệu ca trực đêm.
