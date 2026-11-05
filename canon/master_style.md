@@ -48,3 +48,4 @@
 | **Thoại thăm dò** | *"Nói thật đi cậu nhóc, cậu từ đâu chui ra vậy? Nhìn bộ đồ vải dệt mịn màng..."* | Gã thò tay cấu vào vạt áo Trường Sinh, miết ngón tay dính bùn lên răng khóa: <br>*"Đồ đâu ra? Vải này tháp trên cũng chẳng có."* |
 | **Tả nỗi sợ/đau đớn** | *"Nỗi sợ hãi tột cùng dâng trào trong lồng ngực khiến cậu run rẩy..."* | Hai bàn tay run lẩy bẩy không cầm nổi bát nước. Cậu cắn chặt môi đến bật máu, nuốt trọn vị tanh lợm vào họng. |
 | **Giải thích âm mưu** | Nhân vật phụ hoặc tác giả đứng từ trên cao kể vanh vách âm mưu 5 năm. | Đưa ra mẩu vé xe cũ, lá thư nhòe mực, hoặc vết nứt trên tường; người trong cuộc chỉ thấy một góc nhỏ và hoang mang tột độ. |
+

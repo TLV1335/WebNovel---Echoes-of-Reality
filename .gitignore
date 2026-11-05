@@ -8,3 +8,5 @@ skills-lock.json
 
 # Ignore Smart Environment folder
 .smart-env
+# Large reference archives
+99_Archive/References/
