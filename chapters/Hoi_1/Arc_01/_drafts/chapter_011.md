@@ -16,7 +16,7 @@ Rita mở chiếc hộp cứu thương bằng tôn móp méo, lấy ra chai th�
 
 Con bé dội thêm một vạt cồn, mặt không đổi sắc:
 
-"Muốn giữ tay thì ngậm gỗ vào."
+"Cháu mà nhẹ tay thì tay ông không còn đâu. Ông cắn cái mẫu gỗ đi."
 
 Một mảng bầm tím đen sẫm to bằng bàn tay hằn sâu trên bờ vai người lùn, da thịt trầy xước rách toạc do cú quất đuôi gai lúc ông lăn xả vào ghìm chân quái vật ở miệng cống, máu đỏ rỉ từng vệt bết vào thớ vải thô. Edor co giật bả vai một nhịp, vơ lấy mẩu gỗ mục bên gờ đá nhét chặt vào mồm, hai bàn tay thô kệch gồng cứng bấu chặt lấy đầu gối. Rita thoăn thoắt quấn từng vòng vải xô, siết chặt miệng vết thương bằng một nút thắt dứt khoát.
 
@@ -26,11 +26,11 @@ Bó xong, con bé thò tay ấn mạnh lên khớp vai lão một cái khiến l
 
 Edor nhổ mẩu gỗ dính đầy nước bọt xuống rãnh nước, thở phì phò qua kẽ răng vàng khè. Lão thò tay vơ lấy chiếc búa tạ đặt dưới chân, rút trong túi áo ra một mẩu giẻ rách tẩm dầu cọ đen ngòm, tỉ mẩn lau từng vệt máu đen sền sệt bám trên rãnh khắc cổ tự của đầu búa:
 
-"Máu con súc sinh này có tính ăn mòn. Không lau kỹ, mai rỉ nát cả thép."
+"Máu con quái vật này có tính ăn mòn. Không lau kỹ, mai rỉ nát cả thép."
 
 Marko ngồi bệt dưới gầm xe thồ, lúi húi nhặt từng mũi tên sắt rơi rớt trong rãnh bùn. Gã rút kìm con từ thắt lưng, kẹp lấy một mũi tên bị cong đầu thép do bắn trúng vảy đá của con quái vật, dùng sức bẻ cho thẳng lại, rồi cọ mũi thép vào vạt áo:
 
-"Lần sau có vác búa thì né cái đuôi nó ra. Để con bé dội cồn thế kia, ngửi như thịt nướng cháy."
+"Lần sau có vác búa thì né cái đuôi nó ra. Cái tay ông bị dội còn chả khác nào miếng thịt cháy."
 
 Edor trừng mắt qua chiếc kính lúp quang học gắn trên sống mũi gãy:
 
@@ -48,7 +48,7 @@ Con bé dừng chân, đôi mắt đen to tròn liếc nhìn đôi bàn tay run 
 
 Trường Sinh đón lấy nhánh rễ xù xì:
 
-"Cảm ơn."
+"Cảm ơn...."
 
 Rita không quay đầu lại, bước thẳng tới góc tối phía sau xe thồ, ngồi xổm xuống trước mặt cô gái gầy gò đang ngồi co ro ôm đầu gối:
 
@@ -80,7 +80,29 @@ Trường Sinh siết nhẹ chiếc bầu da trong tay, nhìn vệt bùn khô b�
 
 "Chẳng ai cả. Kaelen trượt ngã thì lao vào húc lệch nó đi. Lúc bị đè dưới bùn nghẹt thở quá, nín hơi tống đại một đấm."
 
-Marko nheo mắt nhìn cậu chằm chằm vài nhịp thở. Không moi thêm được gì, gã nhổ toẹt một bãi nước bọt xuống rãnh nước cống.
+Marko nheo mắt nhìn cậu chằm chằm vài nhịp thở. Gã hỏi:
+
+"Tên gì?"
+
+Trường Sinh khựng lại một nhịp. Chiếc bầu nước bằng da trong tay cậu hơi chùng xuống.
+
+Cái tên "Tiêu Trường Sinh" ở chốn này nghe như thứ tiếng dị tộc rơi từ cõi lạ. Khai cái tên ấy ra giữa một thành phố tháp đá ngập mùi tử khí và đa nghi chẳng khác nào tự rước lấy tai họa.
+
+Cậu nuốt khan, đáp gãy gọn:
+
+"Lucien."
+
+Dừng một nhịp thở, cậu bồi thêm:
+
+"Lucien Varetti."
+
+Marko nhẩm lại cái tên trong miệng, ngón tay gõ cộc cộc lên đầu gối:
+
+"Lucien... Nghe như tên đám công tử bột khu Tháp Trắng thời chưa loạn. Nhưng nhìn bộ dạng này thì chắc chỉ là dân trôi dạt."
+
+Gã nhổ toẹt một bãi nước bọt xuống rãnh bùn:
+
+"Vào trạm gác Nhà Ga Trung Tâm thì nhớ cái mồm mà khai cho đúng tên đó. Bọn lính gác cần một cái tên để quẹt vào thẻ lưu trú, còn cậu từ đống xà bần nào chui lên chúng nó chẳng thèm bận tâm."
 
 Trường Sinh ngước nhìn sang Edor, hỏi ngắn:
 
