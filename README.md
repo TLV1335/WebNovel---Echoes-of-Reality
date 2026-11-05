@@ -10,7 +10,7 @@
 * **Thể loại:** Khoa học Ma pháp (Science-Fantasy) • Steampunk Kỳ ảo • Đô thị Dị năng ngầm • Phiêu lưu Sinh tồn
 * **Bối cảnh chính:** Trái Đất hiện đại (Việt Nam) $\longleftrightarrow$ Đại lục Khởi nguyên (Primordia)
 * **Nhân vật chính:** Tiêu Trường Sinh / Lucien Varetti
-* **Hình thức sáng tác:** Tiểu thuyết tiếng Việt nguyên bản, xây dựng hệ thống thế giới chi tiết (hard world-building), tuyệt đối **KHÔNG Hệ Thống / Game hóa**.
+* **Hình thức sáng tác:** Tiểu thuyết tiếng Việt nguyên bản, xây dựng hệ thống thế giới chi tiết.
 
 ---
 
