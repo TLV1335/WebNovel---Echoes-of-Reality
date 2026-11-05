@@ -102,13 +102,13 @@ Marko nhẩm lại cái tên trong miệng, ngón tay gõ cộc cộc lên đầ
 
 "Lucien... Nghe như tên đám công tử bột khu Tháp Trắng thời chưa loạn. Nhưng nhìn bộ dạng này thì chắc chỉ là dân trôi dạt."
 
-Gã nhổ toẹt một bãi nước bọt xuống rãnh bùn:
+Gã gảy ngón tay vào sợi dây nỏ, phát ra một tiếng *bật* đanh gọn:
 
 "Vào trạm gác Nhà Ga Trung Tâm thì nhớ cái mồm mà khai cho đúng tên đó. Bọn lính gác cần một cái tên để ghi vào thẻ lưu trú, còn cậu từ đống xà bần nào chui lên chúng nó chẳng thèm bận tâm."
 
 Trường Sinh ngước nhìn sang Edor, hỏi ngắn:
 
-"Thành phố này tên gì?"
+"Thành phố này tên gì vậy?"
 
 Cả ngách cống ngầm bỗng khựng lại một nhịp.
 
@@ -122,9 +122,9 @@ Marko đang lúi húi nhét mũi tên sắt vào bao da, cũng phải ngẩng ph
 
 Kaelen ngồi bên cạnh ngọn đèn bão không lên tiếng châm chọc. Đôi mắt trũng sâu sau những đêm dài mất ngủ của người cựu binh quét chậm rãi qua vết trầy xước rỉ máu trên trán Trường Sinh, rồi nhìn xuống đôi bàn tay đang run rẩy đặt trên đùi cậu. Ánh mắt người đội trưởng chứa đầy sự ngờ vực cẩn trọng, nhưng khi nhìn vẻ mặt ngơ ngác không hề đóng kịch của Trường Sinh, ông khẽ lắc đầu.
 
-Edor nhổ toẹt một bãi nước bọt lẫn mạt than xuống rãnh nước cống, rồi lấy cán búa chỉ về phía đường ống đồng hoen gỉ chạy dọc chân tường:
+Edor lấy cán búa chỉ về phía đường ống đồng hoen gỉ chạy dọc chân tường:
 
-"Silva. Trước khi sập hầm là thành phố tháp đá của Vương quốc Grimoire. Đường ống kia ngày xưa dẫn nước ngọt từ hồ trên núi xuống cho dân cư khu hạ tầng đấy. Giờ thì thành bãi tha ma, nước ngầm nhiễm độc hết cả."
+"Silva. Trước khi sập hầm là thành phố đá của Vương quốc Grimoire. Đường ống kia ngày xưa dẫn nước ngọt từ hồ trên núi xuống cho dân cư khu hạ tầng đấy. Giờ thì thành bãi rác, nước ngầm nhiễm độc hết cả."
 
 Trường Sinh ngước mắt nhìn vòm cống đá hoa cương dày cộp phía trên đầu, hỏi tiếp:
 
@@ -132,11 +132,11 @@ Trường Sinh ngước mắt nhìn vòm cống đá hoa cương dày cộp phí
 
 Marko trố mắt nhìn cậu, ngón tay đang bẻ thẳng mũi tên sắt khựng lại:
 
-"Đến cả cái lồng trên đầu mà cũng quên sạch à? Cậu chui từ kẽ nứt đáy mồ nào lên thật đấy à Lucien?"
+"Tên này thật sự mất trí rồi hả?"
 
 Edor lẩm bẩm trong chòm râu bạc cáu bẩn, giọng làu bàu:
 
-"Lú lẫn thật rồi. Cái giống công tử bột Tháp Trắng có ngã từ lầu cao xuống cũng chẳng thể mất trí đến mức này."
+"Lú lẫn thật rồi. Cái giống công tử bột có ngã từ lầu cao xuống cũng chẳng thể mất trí đến mức này."
 
 Từ góc tối sau xe thồ, Rita bỗng đứng bật dậy, giơ ngón tay trỏ lên môi:
 
@@ -146,7 +146,7 @@ Cả nhóm lập tức nín thở. Lời càu nhàu của Edor nghẹn lại tro
 
 Con bé áp tai vào vòm đá sa thạch lạnh ngắt, đôi mắt to tròn mở lớn đầy cảnh giác. Vài nhịp thở trôi qua trong im lặng buốt gáy. Tiếng nước rỉ từ trần đá rơi xuống vũng bùn nghe rõ từng tiếng *tõm, tõm*. Dưới chân tường, đàn cuốn chiếu cống ngầm rào rào bò qua khe nứt mục rữa. Cuối cùng, Rita khẽ thở hắt ra, hạ tay xuống:
 
-"Đàn chuột rút xuống cống nhánh phía nam rồi. Hết tiếng thở."
+"Đàn chuột rút xuống cống nhánh phía nam rồi! Tôi không còn nghe thấy tiếng bọn chúng nữa."
 
 Kaelen gật đầu, đặt chiếc búa con xuống mặt sa thạch. Ông cầm tấm giáp ngực bằng sắt đã được nắn phẳng lại vết móp, từ từ đứng dậy, bước lại gần ngọn đèn bão. Trên tấm giáp ngực của người cựu binh, hình khắc huy hiệu sư tử gãy cánh của đội cận vệ Silva năm xưa đã bị mài mòn nham nhở bằng đá mài, chỉ còn lại những vệt xước lạnh lùng.
 
@@ -160,21 +160,21 @@ Trường Sinh nhìn thẳng vào người đội trưởng:
 
 Kaelen siết chặt chuôi đoản kiếm rỉ bên hông, giọng trầm đục:
 
-"Năm năm trước, Đại pháp sư Lich lật kèo. Cả thành phố nhiễm tử khí, người sống phát điên cắn xé lẫn nhau. Để ngăn độc tràn ra bờ cõi, vương quốc kích hoạt một kết giới trận pháp một chiều khổng lồ, chụp trọn lấy đỉnh các ngọn tháp đá, nhốt cả Silva lại bên trong."
+"Năm năm trước, Lich xuất hiện. Hắn khiển cả thành phố chìm trong tử khí, người sống phát điên cắn xé lẫn nhau. Vương quốc đã nhiều lần đưa quân đến nhưng chả có tác dụng gì. Xác chồng xác. Để ngăn độc tràn ra ngoài, vương quốc kích hoạt một kết giới trận pháp một chiều khổng lồ, chụp trọn lấy đỉnh các ngọn tháp đá, cô lập cả thành phố."
 
 Người đội trưởng nhìn xoáy vào mắt cậu, nhấn từng từ:
 
-"Quy tắc trận pháp: Vào được. Không ra được. Bất kỳ sinh vật sống hay luồng mana nào chạm vào màng đỏ tía đều hóa tro bụi ngay tại chỗ."
+"Quy tắc trận pháp: Vào được. Không ra được. Bất kỳ sinh vật sống hay luồng mana nào chạm vào ranh giới đều hóa tro bụi ngay tại chỗ."
 
-Trường Sinh siết chặt hai bàn tay đang sưng tấy. Hóa ra cái khe nứt không gian của cỗ máy nổ tung không chỉ kéo cậu sang thế giới khác, mà còn quẳng cậu thẳng vào một cái lồng giam tử địa kín mít không lối thoát.
+Trường Sinh siết chặt hai bàn tay đang sưng tấy. Cậu nhận ra mình không chỉ bị kéo sang thế giới khác, mà còn bị quẳng thẳng vào một tử địa không lối thoát.
 
-"Bên ngoài vương quốc không phá lồng để cứu à?" Trường Sinh hỏi.
+"Nhưng tại sao vương quốc lại làm vậy, có khác nào đang giết chính những con dân của mình?" Trường Sinh hỏi.
 
-Nghe câu hỏi ngây ngô đó, Marko lắc đầu chán nản. Gã miết đầu mũi tên sắt xuống nền sa thạch, rít lên từng hồi chói tai:
+Nghe câu hỏi ngây ngô đó, Marko lắc đầu chán nản. Gã miết đầu mũi tên sắt xuống nền đá, rít lên từng hồi chói tai:
 
-"Đúng là đầu óc hỏng hẳn rồi mới hỏi câu đó. Cứu? Nằm mơ đi."
+"Đúng là đầu óc hỏng hẳn rồi mới hỏi câu đó! Người thực sự không biết sao?"
 
-Gã nhổ thêm một bãi bọt xuống rãnh bùn:
+Gã giộng gót ủng xuống gờ đá, gạt phắt tảng bùn cống bết dính:
 
 "Bốn năm đầu còn thả vài thùng lương khô với thuốc men qua màng kết giới làm màu. Một năm nay thì cắt sạch."
 

@@ -49,6 +49,7 @@ Mỗi nhân vật phải có một giọng riêng biệt, thoại phục vụ th
 ## 4. HÀNH ĐỘNG XEN KẼ & ĐẠO CỤ THỰC TẾ
 - Chỉ chèn hành động khi mang **thông tin mới** (vị trí, vũ khí đang cầm, ý đồ ngầm) hoặc để bẻ gãy nhịp nói. 
 - Cấm chèn hành động sáo rỗng: *thở dốc, siết chặt nắm đấm, mồ hôi lạnh toát ra, nuốt nước bọt ực một cái*.
+- **Hạn chế tối đa hành động "nhổ nước bọt / nhổ toẹt / nhổ bãi bọt":** Tuyệt đối không lạm dụng để tạo vẻ phong trần, giang hồ hay bất cần. Tối đa 1 lần/arc (tốt nhất tránh hẳn). Luôn thay thế bằng tương tác cơ học với đạo cụ, vũ khí hoặc địa hình cụ thể (gảy dây nỏ, giộng gót ủng gạt bùn, miết lưỡi thép, gõ chuôi kiếm).
 - Được phép đảo: Hành động đi trước lời nói, hoặc một cái hất hàm/gật đầu thay thế hoàn toàn một câu thoại.
 - Không lặp khuôn *"lời + động từ nói + hành động"* quá 2 lần liên tiếp.
 

@@ -36,6 +36,7 @@
 * **Thanh trừng sáo ngữ:** Triệt tiêu hoàn toàn các hư từ tâm lý: *bỗng chốc, dường như, tựa hồ, dội lên trong lòng, dâng trào, không kìm được...*
 * **Cấm tính từ trừu tượng:** Nỗi đau, sự tuyệt vọng hay cô độc không bao giờ được miêu tả bằng tính từ (*đau khổ tột cùng, tuyệt vọng vô hạn*).
 * **Neo cảm xúc vào động tác thể xác:** Nỗi đau được thể hiện qua hành động cơ bắp cụ thể (gõ búa nắn lại giáp ngực móp méo, dội gáo cồn cay nồng xối thịt da, cắn chặt mẩu gỗ mục, chùi vết máu đen trên thanh thép nguội).
+* **Chống lặp hành động sáo mòn (Physical Tick Purge):** Hạn chế tối đa hành động "nhổ nước bọt / nhổ toẹt / nhổ bãi bọt". Tuyệt đối không dùng làm phản xạ mỗi khi nhân vật muốn tỏ vẻ phong trần, giang hồ hay khinh miệt. Thay bằng các cử chỉ cơ học với đạo cụ: gảy dây nỏ, giộng gót ủng gạt bùn, miết mũi tên sắt, siết khóa da áo giáp.
 
 ---
 
