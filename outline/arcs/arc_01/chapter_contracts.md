@@ -17,11 +17,11 @@
 ---
 
 ### CHƯƠNG 2: BẦU TRỜI MÀU TRO TÀN
-* **Mục tiêu chương:** Thiết lập thế giới Primordia: Siêu đô thị đổ nát, bầu không khí xám xịt, siêu trận pháp giam hãm trên bầu trời; tạo cảm giác cô độc và ngạt thở ban đầu.
+* **Mục tiêu chương:** Thiết lập thế giới Primordia: Siêu đô thị đổ nát, bầu không khí xám xịt, trận pháp giam hãm trên bầu trời; tạo cảm giác cô độc và ngạt thở ban đầu.
 * **POV & Bối cảnh:** Tiêu Trường Sinh; Quảng trường gạch vỡ nát giữa một siêu đô thị hoang tàn ngập tràn sương xám tại Primordia.
 * **Các nhịp diễn biến (Beats):**
   1. Trường Sinh tỉnh dậy giữa đống gạch vụn, khắp người ê ẩm; phát hiện quần áo học sinh rách tả tơi.
-  2. Cậu ngước nhìn lên bầu trời: Không có mây trắng hay ánh mặt trời Trái Đất, mà là một mái vòm năng lượng khổng lồ màu đỏ tía (siêu trận pháp một chiều) bao bọc toàn bộ thành phố.
+  2. Cậu ngước nhìn lên bầu trời: Không có mây trắng hay ánh mặt trời Trái Đất, mà là một mái vòm năng lượng khổng lồ màu đỏ tía (trận pháp một chiều) bao bọc toàn bộ thành phố.
   3. Kiểm tra tình trạng cơ thể sau cú ngã; cảm nhận cơn đau và sự cựa quậy sống động của Hirra; trong túi quần rách chỉ còn chiếc bật lửa kim loại của ông nội.
   4. Đi qua những tòa nhà kiến trúc gothic cổ kính bị dây leo và rêu phong bao phủ; phát hiện dấu vết máu khô và những bộ xương khô rải rác suốt 5 năm.
 * **Hook kết chương:** Từ bên trong một tòa cao ốc sụp đổ phía trước, vang lên tiếng rên rỉ ghê rợn kèm theo tiếng lê bước kéo lê kim loại trên mặt đường.

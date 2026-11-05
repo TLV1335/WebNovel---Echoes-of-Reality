@@ -9,7 +9,7 @@
 ### GIAI ĐOẠN 1: LẠC LỐI, CẮN XÉ & SỰ THỨC TỈNH CỦA "VÔ" (Chương 1 – 10)
 * **Chương 1 – 3: Thực tại chập chờn, Cú nổ từ Primordia & Địa ngục nơi đất khách**
   * Tiêu Trường Sinh (17 tuổi, 1m70 skinny fat, học sinh cuối lớp 11 tại Dầu Tiếng, Bình Dương) trải qua hiện tượng không gian nhấp nháy chồng lấn hai thế giới; cỗ máy của Arthur Pendelton bên Primordia phát nổ xé rách vách ngăn kéo cậu sang.
-  * Tỉnh dậy giữa siêu đô thị hoang tàn ngập tràn zombie bị cô lập bởi siêu trận pháp một chiều (vào được không ra được).
+  * Tỉnh dậy giữa siêu đô thị hoang tàn ngập tràn zombie bị cô lập bởi trận pháp một chiều (vào được không ra được).
 * **Chương 4 – 7: Nỗi đau bài trừ, Khoảng trống "Vô" & Linh Vật thức tỉnh**
   * Bị zombie truy đuổi; hít thở mana Primordia khiến kinh mạch bị cắn xé dữ dội do không có nguyên tố tương thích.
   * Phát hiện "khoảng trống vô tận" (thuộc tính Vô) trong cơ thể; Linh Vật sơ sinh ban đầu nhút nhát nhưng chứng kiến sự kiên cường của Trường Sinh đã dũng cảm bộc phát hỗ trợ.
@@ -57,7 +57,7 @@
 * **Chương 34 – 36: Đại chiến 3 bước & Phá vỡ rào chắn:**
   * **Bước 1 — Lãnh chúa Valerius Đệ Nhị tự bạo:** Lãnh chúa phe Thượng tầng hy sinh bi tráng, kích nổ tự bạo toàn thân phá tan lớp hộ thể phòng thủ tuyệt đối của Lich.
   * **Bước 2 — Trưởng Phe Kháng Chiến thức tỉnh Aura đòn trực diện:** Thừa thế xông lên, Trưởng Phe Kháng Chiến thức tỉnh cảnh giới Aura cao nhất, tung cú chém trực diện kinh hoàng tiêu diệt sinh mệnh đầu tiên của Lich.
-  * **Bước 3 — Lich hồi sinh thể quái vật nhỏ & Vụ nổ Linh Hồn phá vỡ rào chắn:** Lich còn quân bài tẩy bí mật, sống lại trong hình hài một con quái vật nhỏ thó nhưng bị **đứt gãy hoàn toàn liên kết khống chế** với bầy thây ma, quái vật và linh hồn. Nỗi giận dữ, uất hận của hàng vạn linh hồn bị kìm nén suốt 5 năm quay lại cắn xé Lich điên cuồng. Vụ cắn xé cộng hưởng tạo nên một **vụ nổ linh hồn chấn động trời đất**, giáng đòn chí mạng phá toang siêu kết giới giam cầm của thành phố Silva.
+  * **Bước 3 — Lich hồi sinh thể quái vật nhỏ & Vụ nổ Linh Hồn phá vỡ rào chắn:** Lich còn quân bài tẩy bí mật, sống lại trong hình hài một con quái vật nhỏ thó nhưng bị **đứt gãy hoàn toàn liên kết khống chế** với bầy thây ma, quái vật và linh hồn. Nỗi giận dữ, uất hận của hàng vạn linh hồn bị kìm nén suốt 5 năm quay lại cắn xé Lich điên cuồng. Vụ cắn xé cộng hưởng tạo nên một **vụ nổ linh hồn chấn động trời đất**, giáng đòn chí mạng phá toang kết giới giam cầm của thành phố Silva.
 * **Chương 37 – 38: Nhát kiếm tráo đổi mạng sống & Lời trăng trối**
   * Trong cơn giãy giụa cuối cùng, tàn dư ma thuật của Lich bắn ra tia nguyền rủa tử vong nhắm thẳng vào tim Trường Sinh.
   * Caelia lao mình ra chắn phía trước, đỡ trọn đòn đánh. Thân thể cô lạnh dần trong vòng tay Trường Sinh.
