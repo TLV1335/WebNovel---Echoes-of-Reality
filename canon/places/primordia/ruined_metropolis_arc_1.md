@@ -5,7 +5,7 @@
 ## 1. TỔNG QUAN & NGUỒN GỐC
 * **Tên thành phố:** **Silva** (Siêu đô thị tháp đá phế tích).
   * *Ý nghĩa:* "Ngôi làng trong rừng".
-  * *Nguồn gốc hình thành:* Ban đầu chỉ là một điểm dừng chân lý tưởng của những lữ khách trên hành trình dài tìm kiếm đường tới thủ đô. Dần dần theo dòng lịch sử, từ một trạm nghỉ chân ven rừng, nơi này phát triển vượt bậc thành một siêu đô thị sầm uất.
+  * *Nguồn gốc hình thành:* Ban đầu chỉ là một điểm dừng chân lý tưởng của những lữ khách và thương đoàn trên chặng đường dài tìm kiếm đường tới thủ đô của Vương quốc Grimoire. Dần dần theo dòng lịch sử, từ một trạm nghỉ chân ven rừng, nơi này phát triển vượt bậc thành một siêu đô thị sầm uất và lấy tên là **Silva**.
 * **Quốc gia trực thuộc:** **Vương quốc Phép thuật Grimoire** (Quốc gia phép thuật — trung cổ).
 * **Vị trí địa lý:** Nằm cách không xa sau một ngọn núi [BỔ SUNG SAU].
 * **Thời gian xuất hiện:** Toàn bộ bối cảnh Arc 1 (Chương 1 – Chương 40).
@@ -13,7 +13,8 @@
 ---
 
 ## 2. KẾT GIỚI & BI KỊCH 5 NĂM (4 NĂM VIỆN TRỢ, 1 NĂM BỊ BỎ RƠI)
-* **Cơ chế phong tỏa:** Kết giới siêu trận pháp một chiều (do Đại pháp sư Lich giăng ra) bao trùm thành phố: **Vào được nhưng tuyệt đối không ra được**, cắt đứt hoàn toàn liên lạc ma pháp ra bên ngoài.
+* **Bầu trời đỏ tía đặc trưng:** Màu đỏ tía rực rỡ bao trùm bầu trời suốt 5 năm không phải ánh hoàng hôn, mà là **màu sắc của siêu trận pháp phong tỏa phản chiếu lại** từ mái vòm năng lượng trên đỉnh các ngọn tháp cao xuống mặt đất.
+* **Cơ chế phong tỏa:** Kết giới siêu trận pháp một chiều (do tập hợp các Đại pháp sư giăng ra, về sau bị Lich kiểm soát) bao trùm thành phố: **Vào được nhưng tuyệt đối không ra được**, cắt đứt hoàn toàn liên lạc ma pháp và đường bộ ra bên ngoài.
 * **Tiến trình viện trợ & Bị bỏ rơi:**
   * *Giai đoạn đầu (4 năm đầu):* Các quốc gia bên ngoài từng nỗ lực gửi hàng tiếp tế, chi viện nhân lực và cử các đội ngũ pháp sư nghiên cứu cách công phá, dỡ bỏ kết giới.
   * *Giai đoạn 1 năm gần đây:* Toàn bộ các quốc gia bên ngoài đã **hoàn toàn bỏ rơi Silva**. Không còn bất kỳ gói viện trợ, tiếp tế hay phái đoàn cứu viện nào được gửi đến nữa.
@@ -87,3 +88,17 @@
   * Trong toàn bộ giai đoạn đầu (từ Chương 1 đến khi tiếp xúc với cư dân Khu Ổn Định), Tiêu Trường Sinh hoàn toàn không biết tên thành phố là Silva hay thuộc quốc gia Grimoire.
   * Cậu chỉ nhìn thấy bằng mắt thường: "thành phố tháp đá kỳ lạ", "vùng đất chết tối tăm", "rừng tháp ngột ngạt che kín trời".
   * Các tên gọi lịch sử chỉ được tiết lộ tự nhiên thông qua giao tiếp với người sống sót bản địa.
+
+
+---
+
+## 7. CƠ CHẾ PHÁ VỠ SIÊU KẾT GIỚI (TRẬN ĐẠI CHIẾN CUỐI ARC 1 - CHƯƠNG 38–40)
+Quá trình phá vỡ siêu trận pháp một chiều diễn ra qua 3 nhịp bước ngoặt liên hoàn trong trận đại chiến quyết định đánh bại Lich:
+
+1. **Lãnh chúa Valerius Đệ Nhị tự bạo một lần:**  
+   Lãnh chúa Valerius Đệ Nhị (phe Thượng tầng) chấp nhận hy sinh bi tráng, kích nổ tự bạo toàn bộ năng lượng của bản thân nhằm phá nát lớp hộ thể phòng thủ tuyệt đối của Lich, chuộc lại những tội lỗi và sự khắc nghiệt mà ông đã gánh mang suốt 5 năm để bảo toàn mạng sống cư dân.
+2. **Trưởng phe Kháng chiến bộc phát Aura chém đòn trực diện:**  
+   Thừa thắng xông lên trong thời khắc sinh tử, Trưởng phe Kháng chiến (chủ nhân Thánh Kiếm) thức tỉnh cảnh giới Aura cao nhất, tung ra một cú đánh trực diện hủy diệt tiêu diệt sinh mệnh đầu tiên của Lich.
+3. **Lich hồi sinh dạng quái vật nhỏ & Vụ nổ Linh Hồn phá vỡ rào chắn:**  
+   Lich chết đi một lần nhưng vẫn còn con bài tẩy sống lại: hắn hồi sinh trong hình hài một con quái vật nhỏ thó, yếu ớt. Tuy nhiên, việc giáng cấp thể xác đột ngột khiến Lich **mất hoàn toàn liên kết ma pháp khống chế** với bầy thây ma, quái vật và hàng vạn linh hồn bị giam cầm suốt 5 năm qua.  
+   Nỗi tức giận, căm hận và tiếng gào thét bị đè nén của hàng vạn sinh linh lập tức phản phệ, quay lại cắn xé Lich điên cuồng. Sự phẫn nộ dồn nén của hàng vạn linh hồn tạo nên một **vụ nổ linh hồn chấn động trời đất**, chính vụ nổ này giáng đòn chí mạng phá tan tành siêu kết giới phong tỏa, giải phóng thành phố Silva sau 5 năm tăm tối.

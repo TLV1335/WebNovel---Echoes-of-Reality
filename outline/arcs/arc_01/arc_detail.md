@@ -50,18 +50,18 @@
 
 ---
 
-### GIAI ĐOẠN 4: HỖN CHIẾN TỬ THẦN, THÁNH KIẾM & LINH HỒN BẤT DIỆT (Chương 31 – 40)
+### GIAI ĐOẠN 4: HỖN CHIẾN TỬ THẦN, THÁNH KIẾM & PHÁ VỠ SIÊU KẾT GIỚI (Chương 31 – 40)
 * **Chương 31 – 33: Cuộc chạm trán của hai đỉnh cao**
-  * Thủ Lĩnh Kháng Chiến vung Thánh Kiếm quyết chiến long trời lở đất với Đại pháp sư Lich ở quảng trường trung tâm. Ma pháp tử linh và thánh quang va chạm dữ dội, san phẳng cả dãy phố.
+  * Thủ Lĩnh Kháng Chiến (chủ nhân Thánh Kiếm) vung kiếm quyết chiến long trời lở đất với Đại pháp sư Lich ở quảng trường trung tâm. Ma pháp tử linh và thánh quang va chạm dữ dội, san phẳng cả dãy phố.
   * Trường Sinh dẫn Caelia tháo chạy men theo lối ngầm, nhưng biến cố bất ngờ khiến lối thoát sụp đổ, đẩy hai người rơi thẳng vào rìa vùng hỗn chiến giữa hai đại thế lực.
-* **Chương 34 – 36: Đòn đâm định mệnh — Nhát kiếm của kẻ yếu**
-  * Thủ Lĩnh Kháng Chiến kiệt sức ngã gục, Thánh Kiếm văng ra cắm trên mặt đất; Lich trọng thương nhưng vẫn ngạo nghễ chuẩn bị tung đòn hủy diệt toàn bộ thành phố.
-  * **Khoảnh khắc quyết định:** Lich hoàn toàn phớt lờ Trường Sinh (vì cậu quá yếu, *"như con hổ không thèm liếc mắt nhìn con mèo"*). 
-  * Trường Sinh không hề do dự, liều mạng lao tới chộp lấy Thánh Kiếm bị rơi, dồn toàn bộ Hạch Mana "Vô" còn sót lại truyền thẳng vào thanh kiếm, găm ngập chuôi vào tim Lich từ góc mù! Năng lượng "Vô" trung hòa và phá vỡ vĩnh viễn lõi tử linh của Lich.
+* **Chương 34 – 36: Đại chiến 3 bước & Phá vỡ rào chắn:**
+  * **Bước 1 — Lãnh chúa Valerius Đệ Nhị tự bạo:** Lãnh chúa phe Thượng tầng hy sinh bi tráng, kích nổ tự bạo toàn thân phá tan lớp hộ thể phòng thủ tuyệt đối của Lich.
+  * **Bước 2 — Trưởng Phe Kháng Chiến thức tỉnh Aura đòn trực diện:** Thừa thế xông lên, Trưởng Phe Kháng Chiến thức tỉnh cảnh giới Aura cao nhất, tung cú chém trực diện kinh hoàng tiêu diệt sinh mệnh đầu tiên của Lich.
+  * **Bước 3 — Lich hồi sinh thể quái vật nhỏ & Vụ nổ Linh Hồn phá vỡ rào chắn:** Lich còn quân bài tẩy bí mật, sống lại trong hình hài một con quái vật nhỏ thó nhưng bị **đứt gãy hoàn toàn liên kết khống chế** với bầy thây ma, quái vật và linh hồn. Nỗi giận dữ, uất hận của hàng vạn linh hồn bị kìm nén suốt 5 năm quay lại cắn xé Lich điên cuồng. Vụ cắn xé cộng hưởng tạo nên một **vụ nổ linh hồn chấn động trời đất**, giáng đòn chí mạng phá toang siêu kết giới giam cầm của thành phố Silva.
 * **Chương 37 – 38: Nhát kiếm tráo đổi mạng sống & Lời trăng trối**
-  * Trong cơn giãy giụa cuối cùng, linh hồn Lich bắn ra tia nguyền rủa tử vong nhắm thẳng vào tim Trường Sinh.
+  * Trong cơn giãy giụa cuối cùng, tàn dư ma thuật của Lich bắn ra tia nguyền rủa tử vong nhắm thẳng vào tim Trường Sinh.
   * Caelia lao mình ra chắn phía trước, đỡ trọn đòn đánh. Thân thể cô lạnh dần trong vòng tay Trường Sinh.
   * Lời trăng trối khắc cốt ghi tâm: *"Anh là người duy nhất nhìn thấy tôi... Hãy nhớ về người đã từng múa..."*.
 * **Chương 39 – 40: Linh hồn xanh lá & Cổng trở về Trái Đất**
   * Trận pháp cổ xưa giữ lại linh hồn Caelia; vầng sáng xanh lá cây dịu mát ngưng tụ gắn chặt bên ngực áo Trường Sinh.
-  * Thành phố chết 5 năm được thanh tẩy, cổng không gian quá tải năng lượng mở ra. Trường Sinh mang theo linh hồn Caelia bước qua cánh cổng, trở về căn hộ Trái Đất. Khép lại Arc 1 trọn vẹn, bi tráng và giàu sức gợi!
+  * Thành phố Silva sau 5 năm tăm tối chính thức được giải phóng bầu trời. Vết nứt không gian quá tải năng lượng mở ra, Trường Sinh mang theo linh hồn Caelia bước qua cánh cổng, trở về căn hộ Trái Đất. Khép lại Arc 1 trọn vẹn, bi tráng và giàu sức gợi!

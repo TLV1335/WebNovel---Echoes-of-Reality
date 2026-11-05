@@ -13,6 +13,7 @@
   * "Kẻ Hai Mang Vĩ Đại": Bên ngoài tỏ ra nhượng bộ và dùng quyền lực đàn áp để giữ trật tự đám quý tộc mục nát, nhưng sâu bên trong là người gánh vác mọi tội lỗi dơ bẩn nhất để che chở cho tàn dư dân chúng còn sống sót.
   * Gom đám cặn bã quý tộc lại một chỗ để kiểm soát và lợi dụng tài nguyên của chúng, chấp nhận bị cả phe Kháng chiến lẫn dân tị nạn nguyền rủa như một bạo chúa.
 * **Cơ chế tư tưởng:** Mọi quyết định tàn nhẫn của ông đều được tính toán để giảm thiểu số người chết ở mức thấp nhất trong thế trận bế tắc với thế lực bóng tối của Lich.
+* **Kết cục bi tráng (Cuối Arc 1):** Trong trận quyết chiến cuối cùng chống Lich tại Đại Thánh Đường, Lãnh chúa Valerius Đệ Nhị chấp nhận kích nổ tự bạo bản thân để phá tan lớp hộ thể phòng thủ tuyệt đối của Lich, chuộc lại những cay đắng nghi kỵ suốt 5 năm và mở đường máu cho đòn tấn công quyết định của Trưởng phe Kháng chiến.
 
 ---
 
