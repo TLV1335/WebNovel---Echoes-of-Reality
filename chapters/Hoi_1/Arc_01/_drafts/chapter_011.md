@@ -180,29 +180,29 @@ Gã giộng gót ủng xuống gờ đá, gạt phắt tảng bùn cống bết 
 
 Marko tra mạnh mũi tên vào bao, giọng đanh lại:
 
-"Pháp sư ngoài núi rút hết. Đường tiếp tế niêm phong. Không một bao bột mì, không một mũi tên chi viện. Lũ quý tộc trên nội thành đóng chặt cổng sắt tháp đôi cố thủ, mặc xác người bên dưới. Còn bọn vương quốc thì coi cả cái thành phố này chết ráo rồi."
+"Pháp sư ngoài núi rút hết. Đường tiếp tế niêm phong. Không một bao bột mì, không một mũi tên. Lũ quý tộc trên nội thành đóng chặt cổng sắt cố thủ, mặc xác người bên dưới. Còn bọn vương quốc thì coi cả cái thành phố này chết ráo rồi."
 
 Gã ngước mắt nhìn bóng tối sâu hun hút của đường hầm:
 
-"Một năm qua, muốn sống thì tự bới xà bần, nhặt từng mẩu sắt vụn, giành giật nước ngầm với quái vật."
+"Một năm qua, muốn sống thì tự bới xà bần, nhặt từng mẩu sắt vụn, giành giật từng ngụm nước với lũ quái vật."
 
-Không gian cống ngầm lại chìm vào khoảng lặng buốt giá. Chỉ còn tiếng nước rỉ từ vách đá rơi xuống mặt rãnh, đều đặn và lạnh lẽo.
+Không gian lại chìm vào khoảng lặng buốt giá. Chỉ còn tiếng nước rỉ từ vách đá rơi xuống mặt rãnh, đều đặn và lạnh lẽo.
 
-Trường Sinh đưa nhánh rễ cây sấy khô vào miệng cắn nhẹ. Vị đắng ngắt lập tức xộc thẳng lên cuống họng, làm tê dại đầu lưỡi. Nhưng chỉ sau vài nhịp thở, một làn khí the mát bắt đầu thấm dần xuống các khớp ngón tay đang đau buốt, làm dịu đi cơn rát bỏng. Đốm sáng Hirra nơi hõm cổ khẽ cựa mình, tỏa ra một luồng hơi ấm dịu nhẹ len lỏi vào buồng phổi, truyền cảm giác như một viên than hồng ấm áp ép sát xương quai xanh, giúp lồng ngực cậu dần bình ổn trở lại.
+Trường Sinh đưa nhánh rễ cây sấy khô vào miệng cắn nhẹ. Vị đắng ngắt lập tức xộc thẳng lên cuống họng, làm tê dại đầu lưỡi. Nhưng chỉ sau vài nhịp thở, một làn khí the mát bắt đầu thấm dần xuống các khớp ngón tay đang đau buốt, làm dịu đi cơn rát bỏng.Hirra nơi hõm cổ khẽ cựa mình, tỏa ra một luồng hơi ấm dịu nhẹ len lỏi vào buồng phổi, truyền cảm giác như một viên than hồng ấm áp ép sát xương quai xanh, giúp lồng ngực cậu dần bình ổn trở lại.
 
 Ở góc tối phía sau đuôi xe thồ, cô gái gầy gò nãy giờ vẫn ngồi bó gối im lìm. Mái tóc nâu bết bụi xõa xuống che khuất nửa khuôn mặt. Những ngón tay gầy guộc bấu chặt vào thớ vải váy gai thô, bấu sâu đến mức móng tay lún vào da thịt, run lên từng chặp khi nghe Kaelen nhắc đến cái tên Lich và sự bỏ rơi của vương quốc.
 
 Rita đang quấn dải băng quanh vết rách ở cẳng chân con bé, thấy mép váy bị giật căng thì vỗ nhẹ mu bàn tay vào bắp chân nó:
 
-"Thả lỏng ra. Rách thêm miếng nữa là khỏi có đồ mặc."
+"Thả lỏng ra. Rách thêm miếng nữa là không có đồ  mà mặc đâu."
 
 Con bé giật mình, ngón tay từ từ buông mép vải. Đôi mắt màu hổ phách mở to nhìn chăm chăm vào ngọn đèn bão đục ngầu, không chớp, rồi lặng lẽ cụp xuống vùi mặt vào hai cánh tay.
 
-Trường Sinh liếc nhìn thấy khoảnh khắc đó. Cậu không hỏi, chỉ nhìn vạt váy gai xơ xác của cô gái rồi dời mắt đi. Giữa cái lồng sắt Silva này, ai cũng có một vết rách không muốn bị lật ra.
+Trường Sinh liếc nhìn thấy khoảnh khắc đó. Cậu không hỏi, chỉ nhìn vạt váy gai xơ xác của cô gái rồi dời mắt đi. Giữa cái lồng sắt này, ai cũng có một vết rách không muốn bị lật ra.
 
 Kaelen khoác lại tấm giáp sắt lên người, khóa da sau lưng sập lại một tiếng *tách* dứt khoát. Ông cúi người nhặt lấy chiếc khiên gỗ đã nứt nửa vành:
 
-"Nghỉ thế đủ rồi. Coi như may cho cậu đấy Lucien, đầu óc có rỗng tuếch thì lát nữa nhìn thấy lũ lính gác cũng đỡ sợ run chân. Thu dọn đồ, tới Nhà Ga Trung Tâm trước giờ trạm gác đổi ca."
+"Nghỉ thế đủ rồi. Coi như may cho cậu đấy, Lucien. Dù đầu óc có rỗng tuếch thì lát nữa nhìn thấy lũ lính gác cũng đỡ sợ mà thôi. Thu dọn đồ, tới Nhà Ga Trung Tâm trước giờ trạm gác đổi ca."
 
 Edor chống búa đứng dậy, bả vai còn thấm vệt cồn hơi giật nhẹ nhưng bước chân đã vững vàng hơn. Marko xốc lại bao tên nỏ, đẩy nhẹ tay cầm xe thồ. Rita đỡ cô gái gầy gò đứng dậy, chậm rãi bước theo sau xe hàng.
 
@@ -212,4 +212,4 @@ Chiếc xe bánh gỗ bọc sắt lăn chầm chậm trên nền đá cống ng�
 
 Men theo con dốc thoai thoải bằng đá hoa cương dẫn dần lên cao, mùi bùn cống hôi tanh bắt đầu loãng dần. Luồng không khí khô ráo mang theo mùi khói củi thông và mùi thức ăn thoang thoảng từ phía trước thổi tới.
 
-Phía cuối khúc ngoặt sâu hun hút của đường hầm, một luồng ánh sáng vàng từ những ngọn đuốc gắn trên vách đá bắt đầu rọi xuống. Phía trước con dốc, hàng rào dây kẽm gai chằng chịt và những bao cát chất cao chắn ngang hầm cống hiện ra mờ ảo. Hai khẩu hỏa mai hạng nặng đặt trên giá ba chân chĩa nòng đen ngòm xuống lòng hào ngầm, bên cạnh là những thợ săn vũ trang ngồi quanh lò than củi đỏ rực. Tiếng nói cười huyên náo, tiếng búa rèn đập kim loại từ xa vọng lại, báo hiệu cánh cổng trạm kiểm soát của Khu Ổn Định đang ở ngay trước mắt họ.
+Phía cuối khúc ngoặt sâu hun hút của đường hầm, một luồng ánh sáng vàng từ những ngọn đuốc gắn trên vách đá bắt đầu rọi xuống. Phía trước con dốc, hàng rào dây kẽm gai chằng chịt và những bao cát chất cao chắn ngang hầm cống hiện ra mờ ảo. Hai khẩu hỏa mai hạng nặng đặt trên giá ba chân chĩa nòng đen ngòm xuống lòng hào ngầm, bên cạnh là những thợ săn vũ trang ngồi quanh lò than củi đỏ rực. Tiếng nói cười huyên náo, tiếng búa rèn đập kim loại từ xa vọng lại, báo hiệu cánh cổng trạm kiểm soát của Khu An Toàn đang ở ngay trước mắt họ.

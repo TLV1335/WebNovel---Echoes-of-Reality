@@ -1,21 +1,23 @@
 # CURRENT INJURIES (VẾT THƯƠNG HIỆN TẠI)
-*Cập nhật lần cuối: Cuối Chương 7 / Chuẩn bị Chương 8*
-*Nhân vật theo dõi: Tiêu Trường Sinh*
+*Cập nhật lần cuối: Cuối Chương 11 / Chuẩn bị Chương 12*
+*Nhân vật theo dõi: Tiêu Trường Sinh (Lucien Varetti)*
 
 ---
 
 ## 1. TÌNH TRẠNG VẾT THƯƠNG THỂ XÁC
-* **Bả vai trái & Da lưng:** Vết cào cũ và vết sượt nông sau lưng đã kéo da non sau 2 ngày nghỉ ngơi dưỡng thương trong hầm tháp đá; cử động mạnh còn hơi ngứa rát nhưng không còn sưng viêm.
-* **Bàn tay & Cổ tay phải:** Khớp ngón tay đã bớt sưng tím, lấy lại khả năng cầm nắm và vung đòn; cơ bắp thích nghi tốt hơn với phản lực mana.
-* **Dạ dày & Thể lực:** Đói cào ruột do lương khô đã cạn sạch; nước ngầm vách đá ngừng chảy; thể lực khoảng 70/100, cần bổ sung thức ăn sớm.
+* **Bàn tay & Các khớp ngón tay:** Mười khớp ngón tay và cổ tay bị tê buốt, sưng ửng đỏ, vỡ các mao mạch li ti dưới da tạo thành các chấm đỏ bầm chi chít sau cú bộc kình nén mana cự ly sát nút ở Chương 10; đã được làm dịu nhờ nhai nhánh rễ cỏ lạnh sấy khô của Rita, các khớp đã co duỗi được trở lại và đeo đôi găng sắt bảo hộ của Edor.
+* **Vết trầy xước trên trán:** Vết va đập nhẹ khi ngã trong căn hầm cũ, rỉ vệt máu khô bết bụi vôi sa thạch.
+* **Bả vai & Lưng:** Vết sượt nông cũ đã lành hẳn; bắp vai ê ẩm sau cú ghìm xe thồ và vật lộn dưới bùn cống.
+* **Dạ dày & Thể lực:** Đã được xoa dịu cơn khát rát họng nhờ ngụm nước ngầm lọc than củi từ bầu da của Marko; bụng vẫn đói do chưa có thức ăn nóng; thể lực hồi phục về mức 65-70/100, đủ sức cùng Marko gồng mình đẩy xe thồ lên dốc.
 
 ---
 
 ## 2. TRẠNG THÁI NỘI THỂ
-* **Hốc rỗng & Nhịp thở điều tức:** Bài thở 4 nhịp Dầu Tiếng vận hành trơn tru; duy trì được lớp mana "Vô" bọc quanh nắm đấm ổn định trong 3 đến 5 giây trước khi hụt hơi.
-* **Hirra:** Gắn kết thần kinh nhạy bén, cảnh giới tốt, phản ứng nhạy với kim loại cổ và dao động nguy hiểm.
+* **Hạch Mana ("Lỗ Hổng"):** Trạng thái trống rỗng ổn định, không bị ô nhiễm tử khí cống ngầm nhờ lớp thanh lọc tự nhiên của cơ thể thích nghi.
+* **Hirra:** Đốm sáng ẩn mình nơi hõm cổ ép sát xương quai xanh; tỏa hơi ấm dịu nhẹ len lỏi vào buồng phổi xoa dịu nhịp thở và chấn động tâm lý của Trường Sinh khi biết sự thật về lồng giam trận pháp Silva.
 
 ---
 
 ## 3. TINH THẦN & VỊ THẾ HIỆN TẠI
-* **Tinh thần:** Tỉnh táo, thực dụng, cảnh giác cao độ; quyết định bám theo đoàn người sống sót để tìm kiếm nguồn sống.
+* **Tinh thần:** Tỉnh táo, thực dụng, cảnh giác cao độ; chấp nhận danh xưng ngụy trang "Lucien Varetti" để sinh tồn và qua mặt trạm kiểm dịch.
+* **Vị thế xã hội:** Kẻ sống sót trôi dạt được đội thợ săn Kaelen bảo lãnh đưa vào Khu Ổn Định (Nhà Ga Trung Tâm).

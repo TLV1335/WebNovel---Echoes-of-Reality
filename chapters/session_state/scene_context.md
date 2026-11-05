@@ -1,26 +1,26 @@
 # SCENE CONTEXT (NGỮ CẢNH CẢNH HIỆN TẠI)
-*Cập nhật lần cuối: Cuối Chương 7 / Chuẩn bị Chương 8*
+*Cập nhật lần cuối: Cuối Chương 11 / Chuẩn bị Chương 12*
 
 ---
 
 ## 1. MÔI TRƯỜNG & KHÔNG GIAN
-* **Thời điểm:** Chiều muộn trên mặt đất siêu đô thị Silva; màn sương xám đậm đặc dần buông xuống các tàn tích; không khí lạnh buốt và có mùi rỉ sét kim loại nồng hơn.
-* **Địa điểm:** Tuyến hẻm hẹp hiểm trở nối giữa khu phố đổ nát và hệ thống hào ngầm phòng thủ của nhóm kháng chiến; hai bên là các khối bê tông và khung thép biến dạng có thể sập đổ bất cứ lúc nào.
-* **Không khí & Mana:** Mana hoang dã ngoài trời có tính áp chế nhẹ nhưng Trường Sinh đã có thể duy trì nhịp thở điều tức để thích ứng; Hirra giữ vai trò màng lọc tự nhiên.
+* **Thời điểm:** Đêm muộn dưới lòng đất Silva; trước giờ đổi ca của lính tuần tra trạm gác tiền đồn.
+* **Địa điểm:** Cửa ngõ trạm kiểm soát của Khu Ổn Định (Nhà Ga Trung Tâm Silva); hệ thống phòng tuyến kiên cố gồm bao cát, kẽm gai, hai khẩu hỏa mai nặng đặt trên giá ba chân, đuốc dầu thông và lò than sưởi ấm.
+* **Không khí & Môi trường:** Thoát khỏi mùi bùn cống hôi tanh, bắt đầu có luồng gió ấm mang theo mùi khói thông, mùi sắt rèn và mùi cháo súp nóng.
 
 ---
 
 ## 2. QUY TẮC NHẬN THỨC CỦA NHÂN VẬT CHÍNH (POV RESTRICTION)
-* Tiêu Trường Sinh **VẪN CHƯA BIẾT** tên thật hay xuất thân Solavane của cô gái vác sọt; chỉ nhìn thấy một dáng người gầy guộc rách rưới bị đối xử tệ bạc.
-* Cậu cũng **chưa biết** tên vùng đất là Primordia hay Silva; chỉ biết đây là một cộng đồng người sống sót có tổ chức, có vũ khí và cực kỳ cảnh giác.
-* Mọi hành động của Trường Sinh phải xuất phát từ **bản năng tự vệ và sinh tồn**: muốn tìm thức ăn, nước uống và thông tin để sống sót, nhưng tuyệt đối không vội vàng phơi bày bản thân hay khoe khoang năng lực.
-* Tuân thủ nghiêm ngặt [[canon/information_reveal_rules|Information Reveal Rules]]: Tuyệt đối không để người kể chuyện giải thích hộ kịch bản.
+* Tiêu Trường Sinh **đã biết** tên thành phố là Silva, bản chất màu đỏ tía là trận pháp phong tỏa một chiều do Đại pháp sư Lich gây ra 5 năm trước, và sự thật tàn nhẫn là cả thành phố đã bị vương quốc bỏ rơi tròn 1 năm qua.
+* Tiêu Trường Sinh **đã chọn danh xưng ngụy trang** là **Lucien Varetti** (hoặc gọi ngắn là **Lucien**), đóng vai một kẻ trôi dạt bị đập đầu mất trí nhớ để hợp thức hóa việc thiếu hiểu biết thường thức.
+* Tiêu Trường Sinh **vẫn chưa biết** thân phận con gái Lich của Caelia; chỉ vừa bắt gặp phản ứng run rẩy bất thường của cô gái khi nghe nhắc đến Lich và sự bỏ rơi.
+* Tuân thủ nghiêm ngặt [[canon/information_reveal_rules|Information Reveal Rules]]: Thông tin được hé lộ qua thủ tục kiểm dịch, thẻ lưu trú và ánh nhìn nghi kỵ của lính gác.
 
 ---
 
-## 3. MỤC TIÊU PHÂN CẢNH CHO CHƯƠNG 8 (SCENE GOALS)
-1. Trường Sinh âm thầm bám theo dấu vết đoàn xe thồ qua con hẻm quanh co, giữ cự ly an toàn để không bị phát hiện.
-2. Một biến cố nhỏ xảy ra trên đường đi (người đi sau cùng bị ngã/kẹt sọt phế liệu hoặc một mối đe dọa rình rập) tạo cơ hội hoặc buộc Trường Sinh phải lộ diện.
-3. Cuộc chạm trán căng thẳng đầu tiên: Nhóm sống sót lập tức chĩa nỏ cảnh giới; Trường Sinh giơ hai tay không vũ khí, ứng biến khôn ngoan bằng lời nói dối (giả vờ bị đập đầu ngất xỉu, mất trí nhớ, chỉ nhớ tên mình).
-4. Thiết lập sự thận trọng thực tế: Bác thợ Edor và tay nỏ Marko kiểm tra sơ bộ, chấp nhận cho cậu bám theo phụ việc khuân vác để đổi lấy đường vào nơi an toàn.
+## 3. MỤC TIÊU PHÂN CẢNH CHO CHƯƠNG 12 (SCENE GOALS)
+1. Kaelen dẫn nhóm tiếp cận trạm gác, chào hỏi và làm thủ tục bàn giao phế liệu/đăng ký người mới với chỉ huy trạm tuần tra.
+2. Trường Sinh (Lucien Varetti) bước qua quy trình kiểm dịch ma tinh nghiêm ngặt: lính gác thử nước thánh ma tinh để phát hiện tử khí zombie và kiểm tra Hạch Mana. Nhờ đặc tính Hạch Mana "Lỗ Hổng" (vô mana, trống rỗng), cậu vượt qua êm thấm mà không lộ bí mật.
+3. Nhận thẻ gỗ lưu dân tạm trú, chính thức đặt chân vào Khu Tị Nạn Nhà Ga Trung Tâm; tận mắt chứng kiến đời sống sinh hoạt bần hàn, khắc nghiệt nhưng kiên cường của cư dân dưới lòng đất.
+4. Tương tác ngầm đầu tiên giữa Lucien và Caelia tại giếng nước hoặc trạm phân phát cháo súp.
 
