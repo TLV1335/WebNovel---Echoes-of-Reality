@@ -70,11 +70,13 @@ Gã ghé sát mặt lại, mắt đảo một vòng:
 
 Từ góc tối sau đuôi xe thồ, tiếng Rita đanh gọn vọng lại:
 
-"Nó chưa chết. Cút ra."
+"Hắn ta chưa chết đâu!"
 
 Marko chép miệng, rụt tay về gãi cằm. Gã liếc nhìn đôi găng thép trên đùi Trường Sinh, hạ giọng hỏi giật:
 
-"Cú ban nãy. Ai dạy? Chân lảo đảo sắp ngất mà đấm một phát bẻ gãy cả xương hàm nó."
+"Cú ban nãy. Ai dạy? Chân lảo đảo sắp ngất mà đấm một phát gãy cả xương hàm nó! Khá đấy."
+
+Hắn bật ra tiếng cười khằng khặc nghẹn lại nơi cuống họng, ngón tay cái vô thức quệt vệt máu khô trên cằm.
 
 Trường Sinh siết nhẹ chiếc bầu da trong tay, nhìn vệt bùn khô bám trên mũi giày thể thao rách mép. Cậu không ngẩng đầu, giọng khàn khàn cộc lốc:
 
@@ -82,7 +84,7 @@ Trường Sinh siết nhẹ chiếc bầu da trong tay, nhìn vệt bùn khô b�
 
 Marko nheo mắt nhìn cậu chằm chằm vài nhịp thở. Gã hỏi:
 
-"Tên gì?"
+"Ngươi tên gì?"
 
 Trường Sinh khựng lại một nhịp. Chiếc bầu nước bằng da trong tay cậu hơi chùng xuống.
 
@@ -102,53 +104,75 @@ Marko nhẩm lại cái tên trong miệng, ngón tay gõ cộc cộc lên đầ
 
 Gã nhổ toẹt một bãi nước bọt xuống rãnh bùn:
 
-"Vào trạm gác Nhà Ga Trung Tâm thì nhớ cái mồm mà khai cho đúng tên đó. Bọn lính gác cần một cái tên để quẹt vào thẻ lưu trú, còn cậu từ đống xà bần nào chui lên chúng nó chẳng thèm bận tâm."
+"Vào trạm gác Nhà Ga Trung Tâm thì nhớ cái mồm mà khai cho đúng tên đó. Bọn lính gác cần một cái tên để ghi vào thẻ lưu trú, còn cậu từ đống xà bần nào chui lên chúng nó chẳng thèm bận tâm."
 
 Trường Sinh ngước nhìn sang Edor, hỏi ngắn:
 
 "Thành phố này tên gì?"
 
-Edor vừa xoa nắn khớp vai còn quấn chặt băng thô, vừa chỉ chiếc búa tạ về phía đường ống đồng hoen gỉ chạy dọc chân tường:
+Cả ngách cống ngầm bỗng khựng lại một nhịp.
 
-"Silva. Trước khi sập hầm là thành phố tháp đá của Vương quốc Grimoire. Đường ống kia ngày xưa dẫn nước ngọt từ hồ trên núi xuống cho dân cư khu hạ tầng đấy. Giờ thì thành bãi tha ma, nước nhiễm độc hết cả."
+Edor đang miết mẩu giẻ dầu cọ lên đầu búa tạ, ngón tay bỗng dừng phắt giữa chừng. Lão ngẩng đầu lên, nheo con mắt bên tròng kính lúp gãy, nhìn xoáy vào mặt Trường Sinh như nhìn một sinh vật lạ vừa chui ra từ lòng đất:
 
-Trường Sinh ngước mắt nhìn vòm cống đá hoa cương dày cộp phía trên đầu:
+"Cậu đập đầu vào đá đến hỏng cả não rồi à? Hỏi cái câu như kẻ từ trên trời rơi xuống."
+
+Marko đang lúi húi nhét mũi tên sắt vào bao da, cũng phải ngẩng phắt lên, buông một tiếng thở hắt qua kẽ răng:
+
+"Đập đầu vào đá sa thạch có khác, rơi mất nửa bộ nhớ rồi chứ gì. Ở cái xó này, đứa con nít ba tuổi vừa dứt sữa cũng biết chân mình đang ngâm trong đống bùn nào."
+
+Kaelen ngồi bên cạnh ngọn đèn bão không lên tiếng châm chọc. Đôi mắt trũng sâu sau những đêm dài mất ngủ của người cựu binh quét chậm rãi qua vết trầy xước rỉ máu trên trán Trường Sinh, rồi nhìn xuống đôi bàn tay đang run rẩy đặt trên đùi cậu. Ánh mắt người đội trưởng chứa đầy sự ngờ vực cẩn trọng, nhưng khi nhìn vẻ mặt ngơ ngác không hề đóng kịch của Trường Sinh, ông khẽ lắc đầu.
+
+Edor nhổ toẹt một bãi nước bọt lẫn mạt than xuống rãnh nước cống, rồi lấy cán búa chỉ về phía đường ống đồng hoen gỉ chạy dọc chân tường:
+
+"Silva. Trước khi sập hầm là thành phố tháp đá của Vương quốc Grimoire. Đường ống kia ngày xưa dẫn nước ngọt từ hồ trên núi xuống cho dân cư khu hạ tầng đấy. Giờ thì thành bãi tha ma, nước ngầm nhiễm độc hết cả."
+
+Trường Sinh ngước mắt nhìn vòm cống đá hoa cương dày cộp phía trên đầu, hỏi tiếp:
 
 "Bầu trời bên ngoài... sao lúc nào cũng đỏ quạch?"
 
-Rita bỗng đứng bật dậy khỏi góc tối, giơ ngón tay trỏ lên môi:
+Marko trố mắt nhìn cậu, ngón tay đang bẻ thẳng mũi tên sắt khựng lại:
+
+"Đến cả cái lồng trên đầu mà cũng quên sạch à? Cậu chui từ kẽ nứt đáy mồ nào lên thật đấy à Lucien?"
+
+Edor lẩm bẩm trong chòm râu bạc cáu bẩn, giọng làu bàu:
+
+"Lú lẫn thật rồi. Cái giống công tử bột Tháp Trắng có ngã từ lầu cao xuống cũng chẳng thể mất trí đến mức này."
+
+Từ góc tối sau xe thồ, Rita bỗng đứng bật dậy, giơ ngón tay trỏ lên môi:
 
 "Suỵt. Im."
 
-Cả nhóm lập tức nín thở. Tiếng gõ kim loại của Kaelen dừng bặt giữa chừng.
+Cả nhóm lập tức nín thở. Lời càu nhàu của Edor nghẹn lại trong cổ họng.
 
-Con bé áp tai vào vòm đá sa thạch lạnh ngắt, đôi mắt to tròn mở lớn đầy cảnh giác. Vài nhịp thở trôi qua trong im lặng buốt gáy. Tiếng nước nhỏ giọt từ trần đá rơi xuống vũng bùn nghe rõ từng tiếng *tõm, tõm*. Dưới chân tường, đàn cuốn chiếu cống ngầm rào rào bò qua khe nứt. Cuối cùng, Rita khẽ thở hắt ra, hạ tay xuống:
+Con bé áp tai vào vòm đá sa thạch lạnh ngắt, đôi mắt to tròn mở lớn đầy cảnh giác. Vài nhịp thở trôi qua trong im lặng buốt gáy. Tiếng nước rỉ từ trần đá rơi xuống vũng bùn nghe rõ từng tiếng *tõm, tõm*. Dưới chân tường, đàn cuốn chiếu cống ngầm rào rào bò qua khe nứt mục rữa. Cuối cùng, Rita khẽ thở hắt ra, hạ tay xuống:
 
 "Đàn chuột rút xuống cống nhánh phía nam rồi. Hết tiếng thở."
 
-Kaelen khẽ gật đầu, đặt chiếc búa con xuống mặt đá sa thạch. Ông cầm tấm giáp ngực bằng sắt đã được nắn phẳng lại vết móp, từ từ đứng dậy, bước lại gần ngọn đèn bão. Trên tấm giáp ngực của người cựu binh, hình khắc huy hiệu sư tử gãy cánh của đội cận vệ Silva năm xưa đã bị mài mòn nham nhở bằng đá mài, chỉ còn lại những vệt xước lạnh lùng:
+Kaelen gật đầu, đặt chiếc búa con xuống mặt sa thạch. Ông cầm tấm giáp ngực bằng sắt đã được nắn phẳng lại vết móp, từ từ đứng dậy, bước lại gần ngọn đèn bão. Trên tấm giáp ngực của người cựu binh, hình khắc huy hiệu sư tử gãy cánh của đội cận vệ Silva năm xưa đã bị mài mòn nham nhở bằng đá mài, chỉ còn lại những vệt xước lạnh lùng.
 
-"Đỏ tía. Đó là màu của trận pháp phong tỏa."
+Nhìn vẻ mặt hoang mang của Trường Sinh, Kaelen búng đầu ngón tay chai sạn lên mép giáp sắt. Thép rền một tiếng *keng* đanh gọn trong đường hầm:
 
-Trường Sinh nhìn người đội trưởng:
+"Cậu không nhớ cũng phải. Năm năm qua, chưa từng có một tia nắng thật sự nào lọt được vào thành phố này. Màu đỏ tía mà cậu thấy mỗi khi ngẩng đầu... là màu của trận pháp phong tỏa."
+
+Trường Sinh nhìn thẳng vào người đội trưởng:
 
 "Trận pháp phong tỏa?"
 
-Kaelen búng đầu ngón tay chai sạn lên mép giáp sắt, thép rền một tiếng *keng* đanh gọn:
+Kaelen siết chặt chuôi đoản kiếm rỉ bên hông, giọng trầm đục:
 
-"Năm năm trước, Đại pháp sư Lich lật kèo. Cả thành phố nhiễm tử khí, người sống cắn xé lẫn nhau. Để ngăn độc tràn ra ngoài bờ cõi, vương quốc chụp cái kết giới trận pháp một chiều khổng lồ xuống đỉnh tháp, nhốt cả Silva lại bên trong."
+"Năm năm trước, Đại pháp sư Lich lật kèo. Cả thành phố nhiễm tử khí, người sống phát điên cắn xé lẫn nhau. Để ngăn độc tràn ra bờ cõi, vương quốc kích hoạt một kết giới trận pháp một chiều khổng lồ, chụp trọn lấy đỉnh các ngọn tháp đá, nhốt cả Silva lại bên trong."
 
-Người đội trưởng siết chặt chuôi đoản kiếm bên hông, giọng trầm đục:
+Người đội trưởng nhìn xoáy vào mắt cậu, nhấn từng từ:
 
 "Quy tắc trận pháp: Vào được. Không ra được. Bất kỳ sinh vật sống hay luồng mana nào chạm vào màng đỏ tía đều hóa tro bụi ngay tại chỗ."
 
-Trường Sinh siết chặt hai bàn tay đang sưng tấy. Hóa ra cái khe nứt không gian của cỗ máy nổ tung không chỉ kéo cậu sang thế giới khác, mà còn quẳng cậu thẳng vào một cái lồng giam kín mít không lối thoát.
+Trường Sinh siết chặt hai bàn tay đang sưng tấy. Hóa ra cái khe nứt không gian của cỗ máy nổ tung không chỉ kéo cậu sang thế giới khác, mà còn quẳng cậu thẳng vào một cái lồng giam tử địa kín mít không lối thoát.
 
 "Bên ngoài vương quốc không phá lồng để cứu à?" Trường Sinh hỏi.
 
-Marko miết đầu mũi tên sắt xuống nền sa thạch, rít lên từng hồi chói tai:
+Nghe câu hỏi ngây ngô đó, Marko lắc đầu chán nản. Gã miết đầu mũi tên sắt xuống nền sa thạch, rít lên từng hồi chói tai:
 
-"Cứu? Nằm mơ đi."
+"Đúng là đầu óc hỏng hẳn rồi mới hỏi câu đó. Cứu? Nằm mơ đi."
 
 Gã nhổ thêm một bãi bọt xuống rãnh bùn:
 
@@ -178,7 +202,7 @@ Trường Sinh liếc nhìn thấy khoảnh khắc đó. Cậu không hỏi, ch�
 
 Kaelen khoác lại tấm giáp sắt lên người, khóa da sau lưng sập lại một tiếng *tách* dứt khoát. Ông cúi người nhặt lấy chiếc khiên gỗ đã nứt nửa vành:
 
-"Nghỉ thế đủ rồi. Có bát súp nóng trong bụng rồi tính tiếp. Thu dọn đồ, tới Nhà Ga Trung Tâm trước giờ trạm gác đổi ca."
+"Nghỉ thế đủ rồi. Coi như may cho cậu đấy Lucien, đầu óc có rỗng tuếch thì lát nữa nhìn thấy lũ lính gác cũng đỡ sợ run chân. Thu dọn đồ, tới Nhà Ga Trung Tâm trước giờ trạm gác đổi ca."
 
 Edor chống búa đứng dậy, bả vai còn thấm vệt cồn hơi giật nhẹ nhưng bước chân đã vững vàng hơn. Marko xốc lại bao tên nỏ, đẩy nhẹ tay cầm xe thồ. Rita đỡ cô gái gầy gò đứng dậy, chậm rãi bước theo sau xe hàng.
 
