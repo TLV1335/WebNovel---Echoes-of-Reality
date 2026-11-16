@@ -20,7 +20,7 @@ Khi nảy ra ý tưởng về một Quirk mới, một ứng dụng của Nguyê
 
 ## 📌 DANH SÁCH Ý TƯỞNG SỨC MẠNH ĐANG ẤP Ủ
 
-*(Thêm ý tưởng sức mạnh mới của bạn vào bên dưới dòng này)*
+* [[earth_power_tiers|Earth Power Tiers: The Destruction Radius (Hệ thống phân cấp sức mạnh Trái Đất)]]
 
 ---
 

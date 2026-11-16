@@ -83,3 +83,4 @@
   * **Edor Vance** $\rightarrow$ Đồng hành đường dài cùng Trường Sinh tại Primordia.
   * **Rita Vance** (cùng tàn dư Kháng chiến & dân Silva) $\rightarrow$ Ở lại làm hậu phương tái thiết Silva sau khi thoát khỏi sự giam cầm nhờ biến động chính trị Grimoire.
   * **Marko Thorne** $\rightarrow$ Bị chính phe quý tộc vắt chanh bỏ vỏ, ở lại trong sự ghẻ lạnh của cộng đồng sống sót.
+

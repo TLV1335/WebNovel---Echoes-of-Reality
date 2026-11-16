@@ -20,7 +20,7 @@ Khi nảy ra ý tưởng về một địa điểm mới, một thế lực ng�
 
 ## 📌 DANH SÁCH Ý TƯỞNG THẾ GIỚI QUAN ĐANG ẤP Ủ
 
-*(Thêm ý tưởng thế giới quan mới của bạn vào bên dưới dòng này)*
+* [[temporal_rules_and_convergence|Temporal Rules & Convergence (Quy tắc không-thời gian & Tiến trình hợp nhất 2 thế giới)]]
 
 ---
 

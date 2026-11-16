@@ -24,10 +24,11 @@
 ```mermaid
 timeline
     title TRỤC THỜI GIAN VĨ MÔ — VỌNG ÂM THỰC TẠI
-    section HỒI 1 : KHỞI NGUYÊN (Ch. 1-85)
+    section HỒI 1 : KHỞI NGUYÊN (Ch. 1-90)
         Tháng 5 - 6 (Năm lớp 11) : Arc 1 - Siêu Đô Thị Silva (Primordia) : Thức tỉnh Vô, gặp Caelia, diệt Lich, linh hồn gắn kết
         Tháng 6 - 9 (Hè sang Lớp 12) : Arc 2 - Dầu Tiếng & Đô Thị (Trái Đất) : Trừ tà, hẹn hò cứu Linh An, vào lớp 12, mùi mana Trái Đất
-    section HỒI 2 : HÀNH TRÌNH BẢN ĐỒ (Ch. 86-195)
+        Đầu Tháng 9 (Lệch pha 30:1) : Arc 2.5 - Nhà Tù Grimoire (Primordia) : Vượt ngục 0-Mana cùng Edor Vance, đấu đá Hoàng gia, trốn sang sa mạc
+    section HỒI 2 : HÀNH TRÌNH BẢN ĐỒ (Ch. 91-195)
         Tháng 9 - 11 : Arc 3 - Sa mạc Steampunk (Primordia) : Pháo đài bánh xích, săn ma thú, lần vết P.
         Tháng 11 - 12 : Arc 3A & 3B - Đáy Biển & Đảo Người Cá : Tàu ngầm tập đoàn Trái Đất trộm mana, hé lộ lịch sử Đại Phản Bội
         Tháng 12 - 1 : Arc 4 - Trái Đất & Cổ Thành : Linh An bị truy sát, Trường Sinh kẹt Dạng 2, Lửa trại lớp 12 khiêu vũ váy đỏ
@@ -41,7 +42,7 @@ timeline
 
 ## III. TỔNG QUAN CHI TIẾT THEO TỪNG ARC
 
-### 1. HỒI 1: KHỞI NGUYÊN, VẾT THƯƠNG & SỰ LỰA CHỌN ĐẦU TIÊN (Chương 1 – 85)
+### 1. HỒI 1: KHỞI NGUYÊN, VẾT THƯƠNG & SỰ LỰA CHỌN ĐẦU TIÊN (Chương 1 – 90)
 
 #### ARC 1: SIÊU ĐÔ THỊ HOANG TÀN (Chương 1 – 40 / 40 Chương)
 * **Thời gian trong truyện:** Khoảng 25 – 30 ngày (Khởi đầu: Chiều muộn ngày bế giảng lớp 11).
@@ -57,7 +58,7 @@ timeline
   6. Mai phục diệt sát Đại Pháp sư Lich; Caelia chắn đòn chí mạng cho Trường Sinh; linh hồn xanh lá gắn kết sinh mệnh.
   7. Tích lũy đủ năng lượng xuyên không gian trở về Trái Đất.
 
-#### ARC 2: TRỞ VỀ & BỨC MÀN HIỆN ĐẠI (Chương 41 – 85 / 45 Chương)
+#### ARC 2: TRỞ VỀ & BỨC MÀN HIỆN ĐẠI (Chương 41 – 80 / 40 Chương)
 * **Thời gian trong truyện:** Khoảng 3 tháng (Tháng 6 đến đầu Tháng 9 — Trọn vẹn mùa hè trước năm lớp 12).
 * **Vị trí địa lý:** Trái Đất — Thị trấn Dầu Tiếng (Bình Dương), Bến xe miền Đông, Thành phố Thủ Dầu Một, TP. Hồ Chí Minh.
 * **Sự kiện chính:**
@@ -69,11 +70,20 @@ timeline
   6. Linh An phát hiện bí mật chấn động: Phép nguyền rủa kích hoạt được chứng minh Trái Đất đang có mana rò rỉ.
   7. Mật vụ ngầm của các tập đoàn tài phiệt bắt đầu đánh hơi dấu vết bất thường.
 
+#### ARC NHỎ 2.5: NHÀ TÙ VƯƠNG QUỐC GRIMOIRE (Chương 81 – 90 / 10 Chương)
+* **Thời gian trong truyện:** Đầu Tháng 9 (Độ lệch thời gian 30:1 — 3 tháng Trái Đất tương đương 3 ngày Primordia).
+* **Vị trí địa lý:** Primordia — Nhà Tù Cô Lập Hoàng Gia (The Royal Isolation Bastille), Vương quốc Grimoire.
+* **Sự kiện chính:**
+  1. Trường Sinh kích hoạt Hirra quay lại Primordia, rơi thẳng vào xà lim cùng **Edor Vance** (quân Grimoire vừa bắt toàn bộ dân Silva 3 ngày trước để bịt đầu mối bê bối bỏ rơi dân 1 năm).
+  2. Tuyến vượt ngục 0-Mana: Trận pháp khóa mana ngục tối vô hiệu trước Edor (0-Mana) và Trường Sinh (Mana Vô); hai thầy trò bẻ khóa phá tan xà lim.
+  3. Tuyến đấu đá Hoàng gia: Phe Hoàng tử (bịt miệng nhân chứng) vs Phe Công chúa (cần chứng cứ hạ bệ Hoàng tử). Cuộc vượt ngục làm sập pháo đài ngục tối, Công chúa hỗ trợ mở đường thoát hiểm để đổi lấy chứng cứ về Silas Voss.
+  4. Rita cùng người Silva được bảo hộ tái thiết quê hương; Marko bị ruồng bỏ; Edor và Trường Sinh lên tàu hơi nước trốn thoát sang vùng sa mạc.
+
 ---
 
-### 2. HỒI 2: HÀNH TRÌNH MỞ BẢN ĐỒ & SỰ THẬT RẠN NỨT (Chương 86 – 195)
+### 2. HỒI 2: HÀNH TRÌNH MỞ BẢN ĐỒ & SỰ THẬT RẠN NỨT (Chương 91 – 195)
 
-#### ARC 3: THIẾT GIÁP & BỤI GAI (Chương 86 – 115 / 30 Chương)
+#### ARC 3: THIẾT GIÁP & BỤI GAI (Chương 91 – 120 / 30 Chương)
 * **Thời gian trong truyện:** Tháng 9 – Tháng 11 (Mùa thu năm lớp 12).
 * **Vị trí địa lý:** Primordia — Đại bình nguyên rỉ sét & Sa mạc Gai sắt; Liên bang Pháo đài di động bánh xích Steampunk.
 * **Sự kiện chính:**

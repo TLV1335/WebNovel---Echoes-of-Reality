@@ -18,7 +18,7 @@ Tác phẩm **Vọng Âm Thực Tại** được phân chia thành **8 Arc lớn
   * Linh hồn Caelia (vầng sáng xanh lá) gắn kết sinh mệnh cùng Trường Sinh.
   * **Cài cắm dấu vết:** Nhặt được linh kiện cơ khí ma pháp khắc chữ `P.` (Arthur Pendelton); Trường Sinh cảm nhận "một thứ gì đó lạ lùng" trong không khí nhưng tạm thời bỏ qua.
 
-### ARC 2: TRỞ VỀ & BỨC MÀN HIỆN ĐẠI (Chương 41 – 85 / 45 Chương)
+### ARC 2: TRỞ VỀ & BỨC MÀN HIỆN ĐẠI (Chương 41 – 80 / 40 Chương)
 * **Bối cảnh:** Quê nhà thanh bình & Thành phố phồn hoa tại Trái Đất.
 * **Mạch truyện chính:**
   * Trường Sinh sạc đủ năng lượng, cùng linh hồn Caelia xuyên không về căn hộ Trái Đất; chuỗi ngày sinh hoạt đời thường ấm áp (nấu nướng, xem TV, khám phá văn minh hiện đại).
@@ -32,11 +32,20 @@ Tác phẩm **Vọng Âm Thực Tại** được phân chia thành **8 Arc lớn
   * **Phát hiện chấn động của Linh An:** Lời nguyền hoạt động được chứng tỏ *Trái Đất có mana?* (bỏ ngỏ bí ẩn).
   * **Plot Point 1:** Mật vụ tập đoàn Trái Đất bắt đầu đánh hơi; Trường Sinh xác lập mục tiêu kép (bảo vệ mái ấm Trái Đất & tìm kiếm kỳ tích hồi sinh Caelia).
 
+### ARC NHỎ 2.5: NHÀ TÙ VƯƠNG QUỐC GRIMOIRE (Chương 81 – 90 / 10 Chương)
+* **Bối cảnh:** Nhà Tù Cô Lập Hoàng Gia (The Royal Isolation Bastille) — Vương quốc Grimoire.
+* **Khớp nối thời-không:** Lệch pha $30:1$ (3 tháng Trái Đất = 3 ngày Primordia). Quân Grimoire vừa tràn vào Silva bắt nhốt toàn bộ người sống sót để bịt đầu mối bê bối bỏ rơi dân chúng suốt 1 năm.
+* **Mạch truyện chính (Chi tiết tại [arc_02_grimoire_prison.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/outline/arcs/arc_02_grimoire_prison.md)):**
+  * Trường Sinh dịch chuyển qua Hirra rơi thẳng vào xà lim cùng **Edor Vance**.
+  * **Tuyến vượt ngục 0-Mana:** Trận pháp khóa mana tối tân của ngục hoàng gia hoàn toàn vô hiệu trước Edor (0-Mana) và Trường Sinh (Mana Vô); hai thầy trò bẻ khóa phá tan phòng tuyến xà lim.
+  * **Tuyến đấu đá Hoàng gia:** Phe Hoàng tử (bịt miệng nhân chứng Silva) đối đầu phe Công chúa (cần bằng chứng lật đổ phe Hoàng tử). Cuộc vượt ngục làm sập pháo đài, tạo thế cờ lật ngược cho phe Công chúa.
+  * **Phân nhánh:** Rita cùng tàn dư Silva được bảo hộ để tái thiết quê hương; Marko bị ruồng bỏ; Edor và Trường Sinh lên tàu hơi nước trốn thoát sang vùng bình nguyên sa mạc.
+
 ---
 
-## HỒI 2: HÀNH TRÌNH MỞ BẢN ĐỒ & SỰ THẬT RẠN NỨT (Chương 86 – 195 / 110 Chương)
+## HỒI 2: HÀNH TRÌNH MỞ BẢN ĐỒ & SỰ THẬT RẠN NỨT (Chương 91 – 195 / 105 Chương)
 
-### ARC 3: THIẾT GIÁP & BỤI GAI (Chương 86 – 115 / 30 Chương)
+### ARC 3: THIẾT GIÁP & BỤI GAI (Chương 91 – 120 / 30 Chương)
 * **Bối cảnh:** Liên bang Pháo đài di động bánh xích Steampunk ma pháp (Primordia).
 * **Mạch truyện chính:**
   * Trường Sinh (Lucien Varetti) bước ra đại lục rộng lớn; mở bản đồ phong cách Gacha, săn ma thú sa mạc, thích nghi với văn hóa cơ khí hơi nước khổng lồ.

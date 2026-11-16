@@ -30,7 +30,9 @@
   * [[canon/References/characters/character_ideas|Character Ideas]] — Ý tưởng thô về nhân vật, vai trò, backstory, Quirk.
   * [[canon/References/story_plot/story_ideas|Story Plot Ideas]] — Ý tưởng diễn biến, plot twist, kịch bản phân cảnh, arc truyện.
   * [[canon/References/power_system/power_system_ideas|Power System Ideas]] — Ý tưởng cơ chế năng lượng, võ kỹ, vũ khí, cái giá sức mạnh.
+  * [[canon/References/power_system/earth_power_tiers|Earth Power Tiers]] — Bảng phân cấp sức mạnh Trái Đất (Tier 1 Civilian -> Tier 6 Undefined).
   * [[canon/References/world/world_ideas|World Ideas]] — Ý tưởng địa danh mới, thành phố di động, tàn tích, phe phái và lịch sử thế giới.
+  * [[canon/References/world/temporal_rules_and_convergence|Temporal Rules & Convergence]] — Quy tắc không-thời gian, tỷ lệ lệch pha 30:1 -> 1:1, lão hóa ngầm, lời tiên tri Norns.
 * [[00_Index/Timeline|Timeline]] — Biên niên sử toàn diện: Lịch sử cổ đại, tiền truyện 4 năm điều tức, dòng thời gian 3 Hồi & 8 Arc.
 
 ### 1. Hệ Thống Sức Mạnh (Power System)
@@ -100,8 +102,8 @@
   * [[outline/acts/three_acts|Three Acts Structure]] — Đại cương cấu trúc 3 Hồi (275+ chương).
 * **Lộ trình Các Arc (Arcs):**
   * [[outline/arcs/arcs_overview|Arcs Master Overview]] & [[outline/arcs/arcs_detail|Arcs Detail]] — Lộ trình chi tiết 8 Arc lớn:
-    * **Hồi 1 (Ch. 1 – 85):** Arc 1 (Siêu Đô Thị Hoang Tàn) & Arc 2 (Trở Về & Bức Màn Hiện Đại).
-    * **Hồi 2 (Ch. 86 – 195):** Arc 3 (Thiết Giáp Steampunk), Arc 3A (Thành Phố Đáy Biển), Arc 3B (Đảo Người Cá), Arc 4 (Điệu Múa Lửa Trại), Arc 5 (Vách Ngăn Sụp Đổ).
+    * **Hồi 1 (Ch. 1 – 90):** Arc 1 (Siêu Đô Thị Hoang Tàn), Arc 2 (Trở Về & Bức Màn Hiện Đại) & [[outline/arcs/arc_02_grimoire_prison|Arc 2.5: Nhà Tù Vương Quốc Grimoire]].
+    * **Hồi 2 (Ch. 91 – 195):** Arc 3 (Thiết Giáp Steampunk), Arc 3A (Thành Phố Đáy Biển), Arc 3B (Đảo Người Cá), Arc 4 (Điệu Múa Lửa Trại), Arc 5 (Vách Ngăn Sụp Đổ).
     * **Hồi 3 (Ch. 196 – 275+):** Arc 6 (Tiền Tuyến Hai Thế Giới), Arc 7 (Đại Hợp Nhất & Bình Minh Kỷ Nguyên Mới).
 * **Kế hoạch Chi tiết Arc 1:**
   * [[outline/arcs/arc_01/arc_detail|Arc 1 Detail]] — Kế hoạch 4 giai đoạn chi tiết của Arc 1 (Chương 1 – 40).

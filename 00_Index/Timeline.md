@@ -32,23 +32,26 @@
 [Đại Hợp Nhất (Hồi 3)] <--- [Hồi 2: Mở bản đồ & Đêm Lửa Trại] <--- [Năm học Lớp 12 (Học chung)]
 ```
 
-### 1. HỒI 1: KHỞI NGUYÊN, VẾT THƯƠNG & LỰA CHỌN ĐẦU TIÊN (Chương 1 – 85)
+### 1. HỒI 1: KHỞI NGUYÊN, VẾT THƯƠNG & LỰA CHỌN ĐẦU TIÊN (Chương 1 – 90)
 * **Tháng 5 — Ngày cuối cùng năm học Lớp 11 (Chương 1):**
   * Tiêu Trường Sinh tan trường sau tiếng trống bế giảng tại trường THPT Dầu Tiếng, đạp xe về nhà qua những lô cao su xã Minh Tân.
   * Hiện tượng glitch không gian chập chờn; cỗ máy Pendelton nổ tung tại Primordia, chọn trúng "Lỗ Hổng" của Trường Sinh (tỷ lệ 1/8 tỷ) làm điểm neo kéo cậu xuyên không.
 * **Mùa hè (Thời gian lưu lại Primordia — Arc 1, Chương 1 – 40):**
   * Trường Sinh thức tỉnh năng lực "Vô", thuần hóa Hirra, học cách chiến đấu bằng nắm đấm bọc Nguyên Mana.
   * Gặp gỡ và gắn kết với Caelia Solavane; bi kịch phản bội - cứu rỗi; Caelia hy sinh đỡ đòn chắn tử kiếp của Lich; linh hồn xanh lá gắn kết sinh mệnh với Trường Sinh.
-* **Kỳ nghỉ hè tại Trái Đất (Arc 2, Chương 41 – 65):**
+* **Kỳ nghỉ hè tại Trái Đất (Arc 2, Chương 41 – 80):**
   * Trường Sinh tích đủ năng lượng trở về Trái Đất cùng linh hồn Caelia.
   * Sinh hoạt đời thường ấm áp tại căn hộ; tái ngộ nhóm bạn thân trừ tà trong một vụ đụng độ ở Thủ Dầu Một / TP.HCM.
   * **Phi vụ giải nguyền 1 tuần cho Hạ Linh An:** Đóng giả người theo đuổi, một tuần hẹn hò chân thành, phá hủy 3 vật phẩm phong ấn (nhẫn, búp bê, thư); Linh An khôi phục nhan sắc.
-* **Tháng 9 — Khai giảng Năm học Lớp 12 (Arc 2 tiếp nối, Chương 66 – 85):**
-  * Hạ Linh An chuyển trường, bước vào lớp 12 học chung trường/lớp với Tiêu Trường Sinh.
+  * **Khai giảng Năm học Lớp 12:** Hạ Linh An chuyển trường, bước vào lớp 12 học chung trường/lớp với Tiêu Trường Sinh.
   * Linh An phát hiện dấu vết mana rò rỉ tại Trái Đất; mật vụ tập đoàn ngầm bắt đầu đánh hơi. Trường Sinh xác lập mục tiêu kép.
+* **Đầu Tháng 9 — Arc nhỏ 2.5: Nhà Tù Vương Quốc Grimoire (Chương 81 – 90):**
+  * Dịch chuyển qua Hirra ở cuối Arc 2 bị chệch điểm neo, rơi thẳng vào xà lim ngục tối ngầm Grimoire cùng Edor Vance (lệch pha 30:1 — 3 tháng Trái Đất = 3 ngày Primordia; quân Grimoire vừa bắt toàn bộ dân Silva 3 ngày trước để bịt đầu mối bỏ rơi dân 1 năm).
+  * **Tuyến vượt ngục 0-Mana:** Trận pháp khóa mana ngục tối vô hiệu trước Edor (0-Mana) và Trường Sinh (Mana Vô); bẻ gãy gông cùm xà lim.
+  * **Tuyến đấu đá Hoàng gia:** Phe Hoàng tử (bịt miệng nhân chứng Silva) đối đầu phe Công chúa (cần bằng chứng lật đổ Hoàng tử). Cuộc vượt ngục làm sập ngục tối; Công chúa hỗ trợ mở đường thoát hiểm để đổi lấy tài liệu chứng cứ về Silas Voss; Edor và Trường Sinh lên tàu hơi nước trốn sang sa mạc, bắt đầu Hồi 2.
 
-### 2. HỒI 2: HÀNH TRÌNH MỞ BẢN ĐỒ & SỰ THẬT RẠN NỨT (Chương 86 – 195)
-* **Giai đoạn Thu – Đông (Arc 3, 3A, 3B — Chương 86 – 155):**
+### 2. HỒI 2: HÀNH TRÌNH MỞ BẢN ĐỒ & SỰ THẬT RẠN NỨT (Chương 91 – 195)
+* **Giai đoạn Thu – Đông (Arc 3, 3A, 3B — Chương 91 – 155):**
   * Trường Sinh mở rộng bản đồ Primordia (Lucien Varetti): Pháo đài hơi nước Steampunk, thành phố đáy biển, đảo Người Cá.
   * Đối đầu 3 thế lực truy nã; phát hiện tàu ngầm tập đoàn Trái Đất lén hút mana đáy biển; giác ngộ bản chất vô tận của "Vô".
 * **Chuyến dã ngoại trường Lớp 12 (Arc 4 — Chương 156 – 175):**
