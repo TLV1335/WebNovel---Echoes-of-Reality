@@ -25,7 +25,12 @@
 
 ## 🏛️ II. THIẾT LẬP THẾ GIỚI QUAN (CANON)
 * [[canon/premise|Premise]] — Tiền đề tác phẩm: Thể loại Science-Fantasy/Steampunk, 3 trụ cột triết lý, 5 điều CẤM và 4 điều BẮT BUỘC.
-* [[canon/ideas_backlog|Ideas Backlog]] — Kho ý tưởng mở: Phi vụ hẹn hò giải nguyền 1 tuần (Hạ Linh An), đêm lửa trại khiêu vũ váy đỏ (Caelia), nút thắt phản bội & cứu rỗi Arc 1.
+* [[canon/References/story_plot/ideas_backlog|Ideas Backlog]] — Kho ý tưởng mở: Phi vụ hẹn hò giải nguyền 1 tuần (Hạ Linh An), đêm lửa trại khiêu vũ váy đỏ (Caelia), nút thắt phản bội & cứu rỗi Arc 1.
+* **Kho ý tưởng phân loại (Ideas & References):**
+  * [[canon/References/characters/character_ideas|Character Ideas]] — Ý tưởng thô về nhân vật, vai trò, backstory, Quirk.
+  * [[canon/References/story_plot/story_ideas|Story Plot Ideas]] — Ý tưởng diễn biến, plot twist, kịch bản phân cảnh, arc truyện.
+  * [[canon/References/power_system/power_system_ideas|Power System Ideas]] — Ý tưởng cơ chế năng lượng, võ kỹ, vũ khí, cái giá sức mạnh.
+  * [[canon/References/world/world_ideas|World Ideas]] — Ý tưởng địa danh mới, thành phố di động, tàn tích, phe phái và lịch sử thế giới.
 * [[00_Index/Timeline|Timeline]] — Biên niên sử toàn diện: Lịch sử cổ đại, tiền truyện 4 năm điều tức, dòng thời gian 3 Hồi & 8 Arc.
 
 ### 1. Hệ Thống Sức Mạnh (Power System)
