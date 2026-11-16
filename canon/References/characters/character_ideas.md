@@ -19,9 +19,22 @@ Khi nảy ra ý tưởng về một nhân vật mới hoặc một chi tiết đ
 
 ---
 
-## 📌 DANH SÁCH Ý TƯỞNG NHÂN VẬT ĐANG ẤP Ủ
+## 📌 DANH SÁCH Ý TƯỞNG NHÂN VẬT ĐANG ẤP Ủ (BẢN NHÁP REVIEW)
 
-*(Thêm ý tưởng mới của bạn vào bên dưới dòng này)*
+### Hồ sơ Đội Cảm Tử Silva *(Đã chốt và cập nhật vào Canon chính tại `scavenger_squad.md` & `main_actors/edor_vance.md`)*
+* [[Voss|Kaelen Voss — Đội trưởng thực dụng & Cú sốc cái chết đột ngột]]
+* [[Edor|Edor Vance — Sử Gia Lãng Du (Cựu Đấu Sĩ / Tanker Bảo Hộ 0 Mana)]]
+* [[Rita|Rita Vance — Trinh Sát Tàn Tích Silva (Thính Giác Cộng Hưởng)]]
+* [[Marco|Marco Thorne — Tay Nỏ Trinh Sát & Kẻ Phản Bội Cầu Sinh]]
+
+### Ma trận liên kết nhanh để Review
+| Nhân vật | Năng lực / Vai trò | Mối liên kết cốt lõi với đồng đội | Số phận sau Giải phóng Silva & Nhà tù Grimoire |
+| :--- | :--- | :--- | :--- |
+| **Kaelen Voss** | Đoản kiếm + Khiên gỗ; Chỉ huy thực dụng | Bỏ quan hệ cha-con với Rita. Là neo tâm lý ổn định để cái chết đột ngột của ông tát thẳng vào ảo tưởng của Trường Sinh. | **Hy sinh đột ngột giữa Arc 1.** Giáp vỡ được Edor rèn thành ốp cổ tay cho Rita. |
+| **Edor Vance** | **Tanker 0 Mana** (Khiên Runes sau khi Voss chết, Tản lực, Kẹt nhiệt) | Thầy thực chiến của Trường Sinh; hiểu triết lý thép cùng Rita; chứng kiến nhiều bi kịch nhất. | **Đồng hành cùng Trường Sinh** vượt ngục Grimoire nhờ lỗ hổng "0 Mana". |
+| **Rita Vance** | **Thính giác cộng hưởng** (Mana thụ động nghe nứt cấu trúc; sợ dội âm) | Cô nhi 5 năm; chăm sóc âm thầm cho Edor & Caelia; phát hiện nhịp tim bất thường của Marco. | **Ở lại Silva** giữ chiến hào & tái thiết, nhận ốp cổ tay làm từ giáp của Voss. |
+| **Marco Thorne** | Nỏ cơ khí lò xo thép; Trinh sát điểm cao | Sợ máu, sợ chết; phản bội chặn đường chạy trốn vì muốn mua vé sống từ quý tộc (không lặp motif con tin của Caelia). | Bị chính Grimoire quây bắt nhốt chung vào nhà tù; sống trong sự ghẻ lạnh của tàn dư Silva. |
+| **Caelia Solavane** | Tạp dịch / Vũ điệu thiêng Cổ tộc Solavane | Nạn nhân bị ép làm nội gián cho Lich vì mẹ; tương phản trực diện với sự phản bội tự nguyện của Marco. | Hy sinh thể xác cuối Arc 1 cứu Trường Sinh; linh hồn gắn kết đồng hành cùng Main. |
 
 ---
 

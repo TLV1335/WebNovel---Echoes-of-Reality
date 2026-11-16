@@ -49,10 +49,18 @@ Hệ thống nhân vật của tác phẩm **Vọng Âm Thực Tại** được 
 
 ---
 
+### 6. Đồng Hành Trọng Tâm (Primordia — Thuộc cả Tuyến Chính & Đội Cảm Tử)
+* **[Edor Vance (Sử Gia Lãng Du)](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/main_actors/edor_vance.md)**
+  * *Danh tính:* Người Lùn (65 tuổi), cựu đấu sĩ giác đấu huyền thoại mất sạch kinh mạch Mana sau vụ nổ ngược quá khứ; thành viên Đội Cảm Tử Silva đồng thời là chiến hữu Tanker đồng hành dài hạn cùng Trường Sinh ở Primordia.
+  * *Đặc trưng:* 0 Mana, mang khiên hợp kim khắc cổ ngữ Runes ghi lịch sử tàn tích (sau khi Voss hy sinh), PTSD khựng 0.5 giây ngước nhìn khán đài sau mỗi cú đỡ đòn bạo liệt; cơ chế Tản lực & Kẹt nhiệt (Overheat).
+  * *Triết lý sống:* *"Sắt thép không biết nói dối như bọn quý tộc. Cứ đập vào nó, nó sẽ vang lên âm thanh thật nhất."*
+
+---
+
 ### Tuyến Nhân Vật Phụ & Phe Phái Arc 1
 * Quản lý riêng tại thư mục: **[canon/characters/supporting/](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/)**
   * **Trái Đất:** [exorcist_squad.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/exorcist_squad.md) — Nhóm bạn trừ tà Dầu Tiếng / TP.HCM.
-  * **Đội Nhặt Rác & Trinh Sát Silva:** [scavenger_squad.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/scavenger_squad.md) — Kaelen Voss (Đội trưởng), Marko Thorne (Tay nỏ/Gián điệp quý tộc), Edor Vance (Người già tri thức), Rita Vance (Trinh sát nhỏ).
+  * **Đội Nhặt Rác & Cảm Tử Silva:** [scavenger_squad.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/scavenger_squad.md) — Kaelen Voss (Đội trưởng thực dụng — hy sinh đột ngột giữa Arc 1), Marko Thorne (Tay nỏ — phản bội cầu sinh), Edor Vance (Tanker 0 Mana — kiêm Tuyến Chính), Rita Vance (Trinh sát Thính giác cộng hưởng — ở lại giữ chiến hào Silva).
   * **Phe Kháng Chiến Silva:** [resistance_front.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/resistance_front.md) — Aegon Vance (Thủ lĩnh - Thức tỉnh Aura), Mira (Cung thủ chiến lược), Bran (Cựu linh mục hậu cần/y tế).
   * **Phe Thượng Tầng Quý Tộc Silva:** [silva_lords.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/silva_lords.md) — Lãnh chúa Valerius Đệ Nhị, Silas Voss (Pháp sư trưởng nham hiểm), Hầu tước Cassian (Định kiến cực đoan), Bá tước Moros (Ích kỷ vô cảm), Tướng quân Balthazar (Hằn học bạo lực).
   * **Phe Thứ 3 (The Ghosts):** [the_ghosts.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/the_ghosts.md) — Elara Solavane (Mẹ Caelia - Thủ lĩnh Ghost) và những cựu binh nhiễm độc mana hóa điên.

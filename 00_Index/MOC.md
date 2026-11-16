@@ -81,12 +81,13 @@
   * [[canon/characters/main_actors/hirra|Hirra]] — Hirra đồng hành: Mảnh vỡ thần linh Trái Đất, bộ lọc mana, đốm sáng -> hình hài mèo. — Nam chính: "Lỗ Hổng" 1/8 tỷ, nắm đấm Haki vũ trang, 2 dạng thể xác (skinny fat 1m70 vs 1m80 tạc tượng).
   * [[canon/characters/main_actors/caelia_solavane|Caelia Solavane (Li-a)]] — Nữ chính 1 (Primordia): Vũ công Solavane, linh hồn xanh lá gắn kết, người chữa lành Hồi 3.
   * [[canon/characters/main_actors/ha_linh_an|Hạ Linh An (An An)]] — Nữ chính 2 (Trái Đất): Nàng thiên nga vượt qua biến cố mụn cóc, học chung lớp 12, bộ óc giải mã cỗ máy Hồi 3.
-* **Tuyến Phản Diện Chiều Sâu:**
+* **Tuyến Đồng Hành Trọng Tâm & Phản Diện Chiều Sâu:**
+  * [[canon/characters/main_actors/edor_vance|Edor Vance (Sử Gia Lãng Du)]] — Người Lùn 0 Mana, Tanker bảo hộ đồng hành Primordia (kiêm thành viên Đội Cảm Tử Silva).
   * [[canon/characters/main_actors/valerius_aurelius|Đại Giáo Chủ Valerius Aurelius]] — Lãnh tụ Thánh quốc Primordia, 142 thế hệ đòi nợ máu, "thà làm ác quỷ để bảo vệ con dân".
   * [[canon/characters/main_actors/arthur_pendelton|Giáo Sư Arthur Pendelton]] — Kẻ Khâu Vá Thực Tại, người đứng đầu Thế Lực Thứ Ba, cưỡng ép hợp nhất để cứu tương lai 3000 năm.
 * **Tuyến Nhân Vật Phụ & Phe Phái Arc 1:**
   * [[canon/characters/supporting/exorcist_squad|Nhóm Bạn Trừ Tà Trái Đất]] — Những người bạn đồng hành chí cốt tại Dầu Tiếng / Bình Dương / TP.HCM, quân sư tình trường vụng về.
-  * [[canon/characters/supporting/scavenger_squad|Đội Nhặt Rác & Trinh Sát Silva]] — Kaelen Voss, Marko Thorne, Edor Vance, Rita Vance.
+  * [[canon/characters/supporting/scavenger_squad|Đội Nhặt Rác & Cảm Tử Silva]] — Kaelen Voss (hy sinh đột ngột), Marko Thorne (phản bội cầu sinh), Edor Vance (kiêm Tuyến Chính), Rita Vance (Thính giác cộng hưởng).
   * [[canon/characters/supporting/resistance_front|Phe Kháng Chiến Silva]] — Thủ lĩnh Aegon Vance, chiến lược gia Mira, cựu linh mục Bran.
   * [[canon/characters/supporting/silva_lords|Phe Quý Tộc Silva]] — Lãnh chúa Valerius Đệ Nhị, Silas Voss, Cassian, Moros, Balthazar.
   * [[canon/characters/supporting/the_ghosts|Phe The Ghosts]] — Thủ lĩnh Elara Solavane (Mẹ Caelia) & Cựu binh nhiễm độc mana.
