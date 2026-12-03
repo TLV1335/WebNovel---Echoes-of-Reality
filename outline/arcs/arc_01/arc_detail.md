@@ -21,27 +21,29 @@
 
 ---
 
-### GIAI ĐOẠN 2: KHU ỔN ĐỊNH, GẶP GỠ CAELIA & BỨC TRANH ĐỜI THƯỜNG (Chương 11 – 20)
-* **Chương 11 – 13: Bầu không khí ấm áp giữa lòng tận thế & Thủ Lĩnh Kháng Chiến**
+### GIAI ĐOẠN 2: KHU ỔN ĐỊNH, VÙNG NGUY HIỂM & KHÁNG CHIẾN (Chương 11 – 21)
+* **Chương 11 – 14: Bầu không khí ấm áp giữa lòng tận thế & Áp lực Quý tộc**
   * "Khu Ổn Định" không hề u ám hoàn toàn mà có khu chợ nhỏ, quán súp nóng, tiếng trẻ con cười đùa; con người cố gắng sống tử tế và lạc quan dù bị giam cầm 5 năm.
-  * Giới thiệu **Thủ Lĩnh Kháng Chiến** — một đại kiếm sĩ mang trong mình Thánh Kiếm cổ truyền, thực lực ngang ngửa Đại pháp sư Lich, là chỗ dựa tinh thần cho toàn bộ thành phố.
-* **Chương 14 – 17: Gặp gỡ Caelia Solavane & Những khoảnh khắc dịu dàng**
-  * Gặp Caelia: Cô trà trộn làm chân sai vặt yếu đuối, bị vài kẻ cục súc hắt hủi, sai bảo.
-  * Trường Sinh đối đãi với Caelia bằng sự tôn trọng bình đẳng: giúp cô xách nước, chia sẻ củ khoai nướng, ngồi trò chuyện trong góc nhỏ ngắm sao trời.
-  * Caelia lần đầu tiên được một người "nhìn thấy" thật sự; cô vô thức bước vài nhịp múa Solavane nhẹ nhàng; Trường Sinh thật thà khen đẹp khiến má cô ửng hồng.
-* **Chương 18 – 20: Mũi dao trong bóng tối & Dằn vặt của Caelia**
-  * Hé lộ góc khuất: Caelia bị Đại pháp sư Lich uy hiếp bằng tính mạng của mẹ, ép cô lấy cắp sơ đồ phòng thủ của Khu Ổn Định.
-  * Caelia khóc thầm trong đêm, tâm can giằng xé dữ dội giữa bổn phận cứu mẹ và tình cảm chớm nở với Trường Sinh.
+  * Trường Sinh làm tạp dịch cùng Caelia, đối xử với cô bình đẳng (chia đồ ăn, nhặt xô giúp, nghe cô dạy chữ Grimoire, kể chuyện Trái Đất); Caelia vô thức bước vài nhịp múa Solavane nhẹ nhàng.
+  * Phe Quý tộc nội thành xuất hiện gây áp lực, trưng dụng/ép đội cảm tử nhận nhiệm vụ thám thính vùng nguy hiểm để thu hồi *Lõi Tụ Năng*.
+* **Chương 15 – 17: Vành Đai Lọc Sương, Ăn Mòn & Bi kịch Kaelen Voss**
+  * Đội cảm tử tiến vào *Vành Đai Lọc Sương / Hầm Mục Nát*: lớp *Kén Nấm Đá (Mana Crust)* làm bật vũ khí thường của Voss và Edor. Trường Sinh buộc phải dồn lực phá vỡ giáp quái/kén đá, từ từ lộ đặc tính **Ăn Mòn** và **Anti-heal** (kháng hồi phục trên vết thương), đánh đổi bằng vết **bỏng rách mu bàn tay**.
+  * Trong 15–20 giây ngồi xả hơi băng bó tay, dư chấn nổ + bụi Mana gây dội âm khiến màng nhĩ Rita chậm nửa nhịp $\rightarrow$ quái vật tập kích đoạt mạng **Kaelen Voss đột ngột, tức tưởi** (không diễn văn anh hùng).
+  * **Edor Vance (0-Mana)** tới ứng cứu và cảnh báo thực chiến dựa trên vết bỏng/vết ăn rã: ông tỏ ra nghi ngờ vì đặc tính này quá hiếm gặp, hé lộ sơ bộ về bản chất thứ **mana hoang dã** (chưa có tên chính thức trong POV), rồi vác lại tấm khiên hợp kim Runes thay vị trí chốt hậu của Voss.
+* **Chương 18 – 21: Kết nối Kháng chiến, Dằn vặt của Caelia & Interlude**
+  * Edor đưa Trường Sinh sang phe Kháng chiến để **Aegon Vance** (đại kiếm sĩ mang Thánh Kiếm) rèn giũa tư tưởng lẫn kỹ năng thực chiến, đồng thời dặn cậu **giấu kín đặc tính Ăn Mòn & Anti-heal** trước mắt trinh sát/lính Quý tộc.
+  * Giữ cầu nối hậu cần/tiếp tế để Trường Sinh và Caelia vẫn chạm mặt hằng ngày; hé lộ góc khuất Caelia bị Lich uy hiếp bằng tính mạng của mẹ để ép lấy cắp sơ đồ phòng thủ Khu Ổn Định.
+  * Chèn 2–3 Interlude ngắn (10–15% dung lượng): góc nhìn phe Quý tộc, Đại Pháp sư Lich và hint về thủ lĩnh phe **The Ghosts** (chỉ tả cử chỉ xoay cổ tay đồng bộ với điệu múa của Caelia, tuyệt đối không nêu tên Elara Solavane).
 
 ---
 
-### GIAI ĐOẠN 3: TRẬN ĐÁNH THỬ LỬA & TIẾNG GỌI "HÃY CỨU TÔI" (Chương 21 – 30)
-* **Chương 21 – 24: Trận chiến sinh tử với Tướng Lĩnh Xác Sống**
+### GIAI ĐOẠN 3: TRẬN ĐÁNH THỬ LỬA & TIẾNG GỌI "HÃY CỨU TÔI" (Chương 22 – 30)
+* **Chương 22 – 24: Trận chiến sinh tử với Tướng Lĩnh Xác Sống**
   * Một đợt tấn công trinh sát của quân đoàn Lich; Trường Sinh đụng độ một Tướng Lĩnh Xác Sống cực mạnh.
-  * Trận cận chiến nghẹt thở: Trường Sinh bị đánh thừa sống thiếu chết, gãy xương sườn. Trong ranh giới sinh tử, cậu phối hợp với Linh Vật, dồn toàn bộ Mana "Vô" nén vào nắm đấm phá nát khiên giáp, đấm nát đầu tên tướng lĩnh. Cậu trưởng thành vượt bậc về kỹ năng chiến đấu.
+  * Trận cận chiến nghẹt thở: Trường Sinh bị đánh thừa sống thiếu chết, gãy xương sườn. Trong ranh giới sinh tử, cậu phối hợp với Linh Vật, dồn toàn bộ Mana "Vô" (kèm Ăn Mòn & Anti-heal) nén vào nắm đấm phá nát khiên giáp, đấm nát đầu tên tướng lĩnh. Cậu trưởng thành vượt bậc về kỹ năng chiến đấu.
 * **Chương 25 – 27: Cái bẫy sập xuống & Sự thật tàn khốc về người mẹ**
-  * Sơ đồ bị rò rỉ, đại quân xác sống phá vỡ cổng ngoài Khu Ổn Định.
-  * Caelia quỳ xin Lich thả mẹ mình; Lich cười man rợ ném ra chiếc vòng tay vấy máu — mẹ cô đã qua đời từ nhiều năm trước, tất cả chỉ là ảo ảnh thao túng!
+  * Sơ đồ bị rò rỉ, đại quân xác sống phá vỡ cổng ngoài Khu Ổn Định (Marko phản bội cầu sinh giữa lúc hỗn loạn).
+  * Caelia quỳ xin Lich thả mẹ mình; Lich cười man rợ ném ra chiếc vòng tay vấy máu, tuyên bố bà đã chết trong ngục từ lâu — tất cả chỉ là chiêu bài ảo ảnh thao túng để ép cô làm nội gián! *(Thực chất mẹ cô — Elara Solavane — đã thoát vào vùng tối lập phe The Ghosts, nhưng Caelia không hề hay biết cho đến Hồi 3).*
   * Nhóm sống sót căm phẫn nguyền rủa Caelia; phe Lich vứt bỏ cô như con tốt thí. Caelia sụp đổ hoàn toàn, đứng trên mép tường thành muốn gieo mình xuống biển zombie để tạ tội.
 * **Chương 28 – 30: Cao trào bùng nổ — *"Có, tôi muốn sống!"***
   * Trường Sinh tả xung hữu đột lao qua bầy quái vật, vươn tay tóm lấy Caelia.

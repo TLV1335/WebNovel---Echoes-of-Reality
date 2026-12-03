@@ -34,20 +34,20 @@ graph TD
     C --> D[GIAI ĐOẠN 4: HUYẾT CHIẾN LICH & HY SINH <br> Ngày 23 - Ngày 28 | Ch. 31-40]
 ```
 
-### 1. GIAI ĐOẠN 2: THÍCH NGHI CĂN CỨ & BẢN CHẤT CỦA CAELIA (Chương 9 – 20)
+### 1. GIAI ĐOẠN 2: THÍCH NGHI CĂN CỨ, VÙNG NGUY HIỂM & KHÁNG CHIẾN (Chương 9 – 21)
 * **Thời gian trong truyện:** Ngày 4 đến Ngày 15 (Khoảng 11 ngày).
-* **Địa điểm:** Căn cứ ngầm Nhà Ga Trung Tâm Silva & Các bãi phế liệu ngoại vi.
+* **Địa điểm:** Căn cứ ngầm Nhà Ga Trung Tâm Silva, Vành Đai Lọc Sương & Căn cứ Kháng Chiến.
 * **Mốc sự kiện chính:**
-  * **Ngày 4 – 7 (Ch. 9–12):** Trường Sinh được phân công làm tạp dịch cùng Caelia (rửa đồ sắt, lọc củi than, gọt nấm độc). Trường Sinh đối xử với Caelia như một con người bình đẳng (chia phần bánh mì khô, đỡ giùm thùng kim loại nặng). Caelia bắt đầu bối rối trước sự tử tế lạ lẫm của cậu.
-  * **Ngày 8 – 11 (Ch. 13–16):** Đội nhặt rác bị bầy chó săn ma tinh phục kích; Trường Sinh lén ra tay dùng cú đấm "Vô" giải nguy từ phía sau màn khói nhưng bị Caelia vô tình bắt gặp. Caelia giữ bí mật cho cậu, tạo thành thỏa ước ngầm giữa hai người ngoài rìa.
-  * **Ngày 12 – 15 (Ch. 17–20):** Caelia dạy Trường Sinh ngôn ngữ chữ viết Grimoire và cách nhận diện ma tinh; Trường Sinh kể cho Caelia nghe về một thế giới có xe chạy bằng bốn bánh, có tivi và ánh mặt trời không đỏ quạch (Caelia xem như truyện cổ tích đẹp nhất từng nghe).
+  * **Ngày 4 – 7 (Ch. 9–14):** Trường Sinh làm tạp dịch cùng Caelia, đối xử bình đẳng (chia bánh mì, đỡ xô, nghe dạy chữ Grimoire, kể chuyện Trái Đất). Phe Quý tộc bắt đầu xuất hiện gây áp lực, ép đội cảm tử nhận nhiệm vụ thám thính vùng nguy hiểm.
+  * **Ngày 8 – 11 (Ch. 15–17):** Nhiệm vụ *Vành Đai Lọc Sương* — lớp *Kén Nấm Đá* làm bật vũ khí thường; Trường Sinh bộc phát đặc tính **Ăn Mòn** & **Anti-heal** (bỏng rách mu bàn tay). Bụi mana gây dội âm lên tai Rita khiến **Kaelen Voss chết đột ngột**. Edor (0-Mana) nghi ngờ đặc tính hiếm gặp của Trường Sinh, hé lộ sơ bộ về thứ **mana hoang dã** (chưa có tên) và vác lại khiên Runes thay Voss.
+  * **Ngày 12 – 15 (Ch. 18–21):** Edor đưa Trường Sinh sang phe Kháng chiến gặp Aegon Vance rèn kỹ năng và dặn giấu kín đặc tính Ăn Mòn trước mắt Quý tộc; Caelia giữ vai trò tiếp tế để duy trì tương tác hằng ngày; chèn Interlude ngắn về Quý tộc, Lich và hint thủ lĩnh phe The Ghosts (chỉ tả cử chỉ cổ tay múa).
 
-### 2. GIAI ĐOẠN 3: ĐỐI MẶT SỰ THẬT & TIẾNG KÊU XÉ LÒNG (Chương 21 – 30)
+### 2. GIAI ĐOẠN 3: ĐỐI MẶT SỰ THẬT & TIẾNG KÊU XÉ LÒNG (Chương 22 – 30)
 * **Thời gian trong truyện:** Ngày 16 đến Ngày 22 (Khoảng 7 ngày).
 * **Địa điểm:** Hầm mật liên lạc Lich & Khu phế tích Đấu trường cổ Silva.
 * **Mốc sự kiện chính:**
-  * **Ngày 16 – 18 (Ch. 21–24):** Căn cứ Kháng Chiến liên tiếp bị quái vật của Đại Pháp sư Lich đánh trúng các kho lương thực bí mật. Nội bộ nghi ngờ có kẻ phản bội; mũi dùi hướng về Trường Sinh vì là kẻ mới đến. Caelia đứng ra bảo lãnh nhưng thần sắc ngày càng suy sụp, hoảng loạn.
-  * **Ngày 19 – 20 (Ch. 25–27):** Trường Sinh bí mật bám theo Caelia trong đêm; bàng hoàng phát hiện cô bị một sứ giả linh hồn của Lich uy hiếp bằng chiếc vòng cổ chứa linh hồn thoi thóp của mẹ cô. Caelia đau đớn thú nhận toàn bộ sự thật, van xin Trường Sinh hãy giết cô trước khi cô làm hại cả căn cứ.
+  * **Ngày 16 – 18 (Ch. 22–24):** Trận chiến sinh tử với Tướng Lĩnh Xác Sống; Trường Sinh gãy xương sườn nhưng phối hợp cùng Hirra dồn Ăn Mòn & Anti-heal đập nát khiên giáp đối thủ. Đồng thời căn cứ liên tiếp bị đánh trúng kho lương; mũi dùi nghi ngờ kẻ phản bội hướng về Trường Sinh, Caelia đứng ra bảo lãnh nhưng thần sắc ngày càng hoảng loạn.
+  * **Ngày 19 – 20 (Ch. 25–27):** Sơ đồ phòng thủ bị rò rỉ (kết hợp Marko phản bội cầu sinh); Caelia quỳ xin Lich thả mẹ nhưng bị Lich ném ra chiếc vòng tay vấy máu, tuyên bố mẹ cô đã chết từ lâu (thực chất là ảo ảnh thao túng; bà Elara đã thoát vào vùng tối lập phe The Ghosts). Caelia sụp đổ hoàn toàn trước sự ruồng bỏ của cả hai phe.
   * **Ngày 21 – 22 (Ch. 28–30):** Trường Sinh không rút kiếm, không báo cáo cho căn cứ. Cậu nhìn thẳng vào đôi mắt tuyệt vọng của cô và hỏi một câu định mệnh: *"Cô có muốn sống không?"*. Caelia quỳ sụp xuống bùn đất, bật khóc nức nở sau bao năm kìm nén: *"Tôi muốn sống... Làm ơn hãy cứu tôi!"*. Một kế hoạch mai phục phản gián được vạch ra.
 
 ### 3. GIAI ĐOẠN 4: HUYẾT CHIẾN DIỆT LICH, CAELIA HY SINH & TRỞ VỀ (Chương 31 – 40)
