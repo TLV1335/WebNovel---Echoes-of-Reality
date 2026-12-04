@@ -1,3 +1,12 @@
+---
+type: place
+world: Primordia
+arc: "Arc 1"
+status: sealed
+last_updated_chapter: 013
+summary: "Siêu đô thị tháp đá Silva bị phong tỏa 5 năm dưới mái vòm đỏ tía (1 năm bị bỏ rơi)."
+---
+
 # ĐỊA DANH PRIMORDIA: SIÊU ĐÔ THỊ SILVA (ARC 1)
 
 ---

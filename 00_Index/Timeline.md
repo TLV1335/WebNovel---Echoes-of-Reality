@@ -74,9 +74,18 @@
 | Chương | Tiêu đề | Thời điểm trong truyện (Date in story) | Bối cảnh | Sự kiện chính | Trạng thái |
 | :---: | :--- | :--- | :--- | :--- | :---: |
 | **001** | Khi Thực Tại Chập Chờn | 17h00 chiều cuối tháng 5 (Bế giảng lớp 11) | Trường THPT Dầu Tiếng & Đường cao su Minh Tân | Tan học trong mưa, glitch không gian, cỗ máy nổ tung kéo Trường Sinh xuyên không | Hoàn thành |
-| **002** | Bầu Trời Màu Tro Tàn | Ngày 1 tại Primordia (Sáng sớm) | Quảng trường phế tích siêu đô thị Primordia | Thức dậy giữa đống gạch vụn, phát hiện bầu trời mái vòm đỏ tía, chiếc bật lửa của ông nội | Hoàn thành |
+| **002** | Bầu Trời Màu Tro Tàn | Ngày 1 tại Primordia (Sáng sớm) | Quảng trường phế tích siêu đô thị Primordia | Thức dậy giữa đống gạch vụn, phát hiện bầu trời mái vòm đỏ tía, chiếc bật lửa | Hoàn thành |
 | **003** | Tiếng Cào Trong Bóng Tối | Ngày 1 tại Primordia (Trưa - Chiều) | TTTM đổ nát & Cống ngầm | Chạm trán zombie tinh thể tím, bản năng né tránh thực dụng, cơn đau thắt nội tạng | Hoàn thành |
-| **004** | Cơn Cắn Xé Của Trời Đất | Ngày 1 tại Primordia (Đêm) | Hầm cống ngầm | Mana Primordia bài trừ kinh mạch tàn khốc, ý chí sinh tồn không chịu khuất phục | Kế hoạch |
+| **004** | Cơn Cắn Xé Của Trời Đất | Ngày 1 tại Primordia (Chiều muộn) | Hầm cống ngầm | Sốc mana Primordia tàn khốc, vận dụng bài thở Dầu Tiếng đánh thức Hirra | Hoàn thành |
+| **005** | Khoảng Trống Và Ánh Sáng | Ngày 1 tại Primordia (Đêm khuya) | Lòng cống ngầm Silva | Xác lập Hạch Mana Vô, tương tác với Hirra, đấm nát chuột cống | Hoàn thành |
+| **006** | Thoát Khỏi Đáy Cống | Ngày 2 tại Primordia (Rạng sáng) | Ngã ba cống & Hầm tháp đá | Lần đầu bọc mana Vô vào nắm đấm hạ quái bốn chân, leo lên tháp đá | Hoàn thành |
+| **007** | Tàn Tích Chữ P Và Bóng Người Dưới Phố Hoang | Ngày 2 - 3 tại Primordia | Hầm tháp đá & Phòng thí nghiệm P. | Dưỡng thương rèn thở, nhặt linh kiện chữ P., bắt gặp đoàn người sống sót | Hoàn thành |
+| **008** | Mũi Tên Cảnh Cáo Và Hầm Trú Ẩn Cũ | Ngày 3 tại Primordia (Chiều muộn) | Hẻm ngã tư & Hầm tháp đá cũ | Chạm trán đội nhặt rác, bầy Tử Linh tràn tới, dẫn cả nhóm vào hầm lánh nạn | Hoàn thành |
+| **009** | Đốm Lửa Trong Hầm Tối Và Bí Thuật Người Lùn | Ngày 3 - 4 (Đêm khuya) | Căn hầm tháp đá cũ | Chia sẻ nước ngầm, Edor hỏi kỹ thuật nội thể, Kaelen phát hiện quái vật rình cửa | Hoàn thành |
+| **010** | Nổ Rách Cửa Hầm Và Đôi Bao Tay Sắt | Ngày 4 tại Primordia (Rạng sáng) | Cửa hầm & Cống ngầm Silva | Edor đưa bao tay sắt, dụ chuột cống, hạ quái vật và kết nạp Trường Sinh | Hoàn thành |
+| **011** | Bầu Trời Màu Trận Pháp Và Bóng Tối Dưới Lòng Đất | Ngày 4 tại Primordia (Sáng) | Đường cống dẫn về Nhà Ga Trung Tâm | Sơ cứu, lập bí danh Lucien Varetti, nghe chân tướng kết giới Grimoire | Hoàn thành |
+| **012** | Thẻ Gỗ Lưu Dân Và Đôi Mắt Hổ Phách | Ngày 4 tại Primordia (Chiều) | Trạm kiểm dịch & Đại sảnh Nhà Ga | Vượt kiểm dịch ma tinh nhờ thể chất Vô, nhận thẻ LUCIEN, chạm mặt Caelia | Hoàn thành |
+| **013** | Mùi Sương Và Lưỡi Dao Ghim Bàn | Ngày 5 tại Primordia (Sáng - Trưa) | Đại sảnh Nhà Ga Trung Tâm | Làm quen Bran, chứng kiến Lãnh chúa Valerius Đệ Nhị đối đầu ngầm Kháng chiến | Hoàn thành |
 
 ---
 

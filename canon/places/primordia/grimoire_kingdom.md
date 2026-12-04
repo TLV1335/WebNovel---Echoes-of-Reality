@@ -1,3 +1,12 @@
+---
+type: place
+world: Primordia
+arc: "Arc 1, Arc 2.5"
+status: active
+last_updated_chapter: 011
+summary: "Vương quốc phép thuật trung cổ quản lý Silva, sở hữu Nhà tù Cô lập Hoàng gia ở Arc 2.5."
+---
+
 # ĐỊA DANH PRIMORDIA: VƯƠNG QUỐC PHÉP THUẬT GRIMOIRE
 
 ---

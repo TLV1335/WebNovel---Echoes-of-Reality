@@ -1,3 +1,12 @@
+---
+type: place
+world: Primordia
+arc: "Arc 3B"
+status: unvisited
+last_updated_chapter: 000
+summary: "Hòn đảo nổi cô lập của Vương quốc Người Cá giữa biển khơi Primordia."
+---
+
 # ĐỊA DANH PRIMORDIA: ĐẢO NGƯỜI CÁ (ARC 3B)
 
 ---

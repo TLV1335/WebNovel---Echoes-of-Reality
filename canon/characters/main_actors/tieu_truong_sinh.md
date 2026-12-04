@@ -1,3 +1,13 @@
+---
+type: character
+name: "Tiêu Trường Sinh / Lucien Varetti"
+status: alive
+location: "Silva (Nhà Ga Trung Tâm)"
+faction: "Đội Cảm Tử / Tự do"
+last_updated_chapter: 013
+summary: "Nam chính 17 tuổi Trái Đất sở hữu Hạch Mana Vô (1/8 tỷ), dùng bí danh Lucien Varetti tại Silva."
+---
+
 # Hồ Sơ Nhân Vật: Tiêu Trường Sinh / Lucien Varetti
 
 ---

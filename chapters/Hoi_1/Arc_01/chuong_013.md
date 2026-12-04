@@ -1,3 +1,13 @@
+---
+chapter: 013
+title: "Mùi Sương Và Lưỡi Dao Ghim Bàn"
+date_in_story: "Ngày 5 tại Primordia (Sáng - Trưa)"
+location: "Đại sảnh Nhà Ga Trung Tâm (Khu Ổn Định)"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Làm quen Bran ở khu bếp tiếp tế và chứng kiến Lãnh chúa Valerius Đệ Nhị xuống hầm đối đầu ngầm với Kháng chiến."
+---
+
 # Chương 13: Mùi Sương Và Lưỡi Dao Ghim Bàn
 
 Tiếng còi hơi nước rít xong hồi cuối, hơi nóng còn đọng lại thành từng vệt mờ trên vòm thép ẩm ướt.

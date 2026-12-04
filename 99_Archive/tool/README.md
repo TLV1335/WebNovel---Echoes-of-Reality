@@ -31,7 +31,18 @@
   python3 99_Archive/tool/novel_audit.py "chapters/Hoi_1/Arc_01/_drafts/chapter_013.md"
   ```
 
-### 3. `jcode_query.sh` — Trợ lý nén ngữ cảnh qua `jcode` + `omniroute`
+### 3. `yaml_sync.py` — Lọc Metadata & Sinh Chỉ Mục 0-Token
+* **Chức năng:** Lọc nhanh nhân vật, địa danh, chương chính thức theo trường YAML (`status`, `location`, `faction`, `world`, `last_updated_chapter`) với **0 token**, áp YAML cho chương mới và tự động tạo lại bảng tra cứu 1 dòng tại [00_Index/Entity_Index.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/00_Index/Entity_Index.md).
+* **Cách dùng:**
+  ```bash
+  # Lọc nhân vật đang ở Silva (0 token)
+  python3 99_Archive/tool/yaml_sync.py filter --type character --where location=Silva
+
+  # Cập nhật lại bảng 00_Index/Entity_Index.md sau khi thêm/sửa YAML
+  python3 99_Archive/tool/yaml_sync.py index
+  ```
+
+### 4. `jcode_query.sh` — Trợ lý nén ngữ cảnh qua `jcode` + `omniroute`
 * **Chức năng:** Gọi `jcode` bằng model nhanh (`auto/best-fast`) kèm cơ chế **tự động chuyển sang model liền kề** (`auto/best-reasoning` $\rightarrow$ `auto/best-coding`) nếu gặp lỗi quá tải. Ép `jcode` trả về tối đa 5 gạch đầu dòng (< 150 chữ), không đọc `_drafts/` theo mặc định.
 * **Cách dùng:**
   ```bash

@@ -1,3 +1,13 @@
+---
+chapter: 012
+title: "Thẻ Gỗ Lưu Dân Và Đôi Mắt Hổ Phách"
+date_in_story: "Ngày 4 tại Primordia (Chiều)"
+location: "Trạm kiểm soát & Đại sảnh Nhà Ga Trung Tâm"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Vượt kiểm dịch ma tinh nhờ thể chất Vô, nhận thẻ gỗ LUCIEN và chạm mặt Caelia tại góc giếng nước."
+---
+
 `# CHƯƠNG 12: THẺ GỖ LƯU DÂN VÀ ĐÔI MẮT HỔ PHÁCH
 
 Khúc quanh cống ngầm kết thúc bằng một bức tường bao cát xếp cao ngang ngực. Phía trên gờ bao cát, những vòng dây kẽm gai hoen rỉ cuộn tròn ken đặc lấy nhau, bít kín lòng đường hào hoa cương dẫn lên cao.

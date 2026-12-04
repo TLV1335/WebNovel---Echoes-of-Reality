@@ -6,6 +6,7 @@
 ---
 
 ## 🧭 I. ĐIỀU HÀNH & NGỮ CẢNH HỆ THỐNG
+* [[00_Index/Entity_Index|Entity & Chapter Metadata Index]] — Chỉ mục tóm tắt 1 dòng tự động (YAML Frontmatter) cho toàn bộ Nhân vật, Địa danh và Chương chính thức.
 * [[context/master_context|Master Context]] — Ngữ cảnh cốt lõi toàn cục: Tác phẩm, bối cảnh Việt Nam (Dầu Tiếng - Bình Dương), nguyên tắc không hệ thống, lộ trình 8 Arc.
 * [[logs/decisions.log|Decisions Log]] — Nhật ký quyết định thiết lập: Bỏ game/hệ thống, timeline cuối lớp 11 -> lớp 12, địa danh Việt Nam, nắm đấm Haki vũ trang, bộ 4 câu hỏi kiểm tra.
 * [[logs/intake|Intake Log]] — Toàn văn 15 câu hỏi phỏng vấn tác giả: Nguồn gốc lore, triết lý niềm tin, phản diện, điều CẤM & BẮT BUỘC.
@@ -124,7 +125,14 @@
   * [[chapters/Hoi_1/Arc_01/chuong_004|Chương 4: Cơn Cắn Xé Của Trời Đất]] — Cơn sốc phản vệ khí tức lạ dưới cống ngầm Silva, bật lửa Zippo & bài thở điều tức Dầu Tiếng, hốc rỗng trơ trụi và đốm sáng bí ẩn trôi ra khỏi lồng ngực.
   * [[chapters/Hoi_1/Arc_01/chuong_005|Chương 5: Khoảng Trống Và Ánh Sáng]] — Thức tỉnh dưới cống ngầm, chạm trán xúc giác với đốm sáng bí ẩn, thử lửa Zippo tìm hướng gió, phản xạ đấm nát đầu quái chuột và mối nguy quái vật bò trần vòm.
   * [[chapters/Hoi_1/Arc_01/chuong_006|Chương 6: Thoát Khỏi Đáy Cống]] — Đối đầu quái vật bốn chân, cú đấm đầu thất bại, dồn vào đường cụt, nén hơi điều tức bẻ gãy chân quái vật, thoát lên hầm tháp đá uống nước sạch và bí ẩn bộ hài cốt.
-  * *Chương 7+: Xem kế hoạch trong Chapter Contracts Arc 1.*
+  * [[chapters/Hoi_1/Arc_01/chuong_007|Chương 7: Tàn Tích Chữ P Và Bóng Người Dưới Phố Hoang]] — Dưỡng thương rèn thở, nhặt linh kiện bánh răng pha lê chữ P. và bắt gặp đoàn người sống sót vũ trang.
+  * [[chapters/Hoi_1/Arc_01/chuong_008|Chương 8: Mũi Tên Cảnh Cáo Và Hầm Trú Ẩn Cũ]] — Bị đội nhặt rác của Kaelen bao vây; bầy Tử Linh tràn tới khiến cậu dẫn cả nhóm vào hầm tháp đá lánh nạn.
+  * [[chapters/Hoi_1/Arc_01/chuong_009|Chương 9: Đốm Lửa Trong Hầm Tối Và Bí Thuật Người Lùn]] — Chia sẻ nước ngầm gắn kết đội, Edor gặng hỏi kỹ thuật đánh nội thể và Kaelen phát hiện quái vật rình ngoài cửa.
+  * [[chapters/Hoi_1/Arc_01/chuong_010|Chương 10: Nổ Rách Cửa Hầm Và Đôi Bao Tay Sắt]] — Quái vật phá hầm; Edor đưa bao tay sắt, cả đội phối hợp dụ chuột cống, hạ quái vật và kết nạp Trường Sinh.
+  * [[chapters/Hoi_1/Arc_01/chuong_011|Chương 11: Bầu Trời Màu Trận Pháp Và Bóng Tối Dưới Lòng Đất]] — Sơ cứu vết thương, lập bí danh Lucien Varetti, nghe chân tướng kết giới Grimoire và tiến tới trạm gác Khu Ổn Định.
+  * [[chapters/Hoi_1/Arc_01/chuong_012|Chương 12: Thẻ Gỗ Lưu Dân Và Đôi Mắt Hổ Phách]] — Vượt kiểm dịch ma tinh nhờ thể chất Vô, nhận thẻ gỗ LUCIEN và chạm mặt Caelia tại góc giếng nước.
+  * [[chapters/Hoi_1/Arc_01/chuong_013|Chương 13: Mùi Sương Và Lưỡi Dao Ghim Bàn]] — Làm quen Bran ở khu bếp tiếp tế và chứng kiến Lãnh chúa Valerius Đệ Nhị xuống hầm đối đầu ngầm với Kháng chiến.
+  * *Chương 14+: Xem kế hoạch trong Chapter Contracts Arc 1 hoặc `00_Index/Entity_Index.md`.*
 
 ---
 

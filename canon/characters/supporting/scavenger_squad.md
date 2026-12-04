@@ -1,3 +1,13 @@
+---
+type: character_group
+name: "Đội Nhặt Rác & Cảm Tử Silva"
+status: active
+location: "Silva (Nhà Ga Trung Tâm)"
+faction: "Đội Cảm Tử Silva"
+last_updated_chapter: 013
+summary: "Nhóm trinh sát số 4 gồm Kaelen Voss, Marko Thorne, Edor Vance, Rita và Caelia."
+---
+
 # HỒ SƠ ĐỘI NHẶT RÁC & CẢM TỬ TIỀN TUYẾN SILVA
 
 > **Vị trí tài liệu:** [canon/characters/supporting/scavenger_squad.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/scavenger_squad.md)  

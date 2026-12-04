@@ -1,3 +1,13 @@
+---
+type: character
+name: "Edor Vance"
+status: alive
+location: "Silva (Nhà Ga Trung Tâm)"
+faction: "Đội Cảm Tử Silva"
+last_updated_chapter: 013
+summary: "Người Lùn 65 tuổi 0-Mana, cựu đấu sĩ kiêm sử gia lãng du, thầy cận chiến đầu tiên của Trường Sinh."
+---
+
 # Hồ Sơ Nhân Vật: Edor Vance — Sử Gia Lãng Du (Tanker Bảo Hộ 0 Mana)
 
 > **Phân loại:** Tuyến Nhân Vật Trọng Tâm / Đồng Hành Dài Hạn (Primordia) & Thành Viên Đội Cảm Tử Silva  

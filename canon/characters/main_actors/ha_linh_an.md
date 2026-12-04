@@ -1,3 +1,13 @@
+---
+type: character
+name: "Hạ Linh An"
+status: alive
+location: "TP.HCM (Trái Đất)"
+faction: "Đồng hành Trái Đất"
+last_updated_chapter: 001
+summary: "Nữ chính Trái Đất đang chịu lời nguyền già nua, thiên tài toán học giải mã rò rỉ mana ở Arc 2."
+---
+
 # Hồ Sơ Nhân Vật: Hạ Linh An (Vợ 2 — Người Trái Đất)
 
 ---

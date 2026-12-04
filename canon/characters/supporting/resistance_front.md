@@ -1,3 +1,13 @@
+---
+type: character_group
+name: "Phe Kháng Chiến Silva"
+status: active
+location: "Silva (Nhà Ga Trung Tâm)"
+faction: "Kháng Chiến Silva"
+last_updated_chapter: 013
+summary: "Lực lượng bảo vệ dân tị nạn tại Nhà Ga: Thủ lĩnh Aegon Vance, phó tướng Mira và cựu linh mục Bran."
+---
+
 # HỒ SƠ PHE KHÁNG CHIẾN SILVA (PHE CHÍNH NGHĨA)
 
 > **Vị trí tài liệu:** [canon/characters/supporting/resistance_front.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/resistance_front.md)  

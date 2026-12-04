@@ -1,3 +1,12 @@
+---
+type: place
+world: Primordia
+arc: "Arc 5, Arc 6, Arc 7"
+status: unvisited
+last_updated_chapter: 000
+summary: "Đế chế thần quyền của Đại Giáo Chủ Valerius Aurelius, trung tâm chiến tuyến Hồi 2-3."
+---
+
 # ĐỊA DANH PRIMORDIA: THÁNH QUỐC AURELIUS (HỒI 2 & HỒI 3)
 
 ---

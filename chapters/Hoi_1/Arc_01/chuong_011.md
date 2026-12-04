@@ -1,3 +1,13 @@
+---
+chapter: 011
+title: "Bầu Trời Màu Trận Pháp Và Bóng Tối Dưới Lòng Đất"
+date_in_story: "Ngày 4 tại Primordia (Sáng)"
+location: "Đường cống ngầm dẫn về Nhà Ga Trung Tâm"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Sơ cứu vết thương, lập bí danh Lucien Varetti, nghe chân tướng kết giới Grimoire và tiến tới trạm gác Khu Ổn Định."
+---
+
 # CHƯƠNG 11: BẦU TRỜI MÀU TRẬN PHÁP VÀ BÓNG TỐI DƯỚI LÒNG ĐẤT
 
 Tiếng nước rỉ tí tách từ vòm cống đá hoa cương rơi xuống mặt rãnh, gõ vào nền đá những âm thanh đều đặn, buốt lạnh.

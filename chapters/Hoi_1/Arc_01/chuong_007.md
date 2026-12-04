@@ -1,3 +1,13 @@
+---
+chapter: 007
+title: "Tàn Tích Chữ P Và Bóng Người Dưới Phố Hoang"
+date_in_story: "Ngày 2 - Ngày 3 tại Primordia"
+location: "Hầm tháp đá & Phòng thí nghiệm ngầm chữ P."
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Dưỡng thương rèn thở, nhặt linh kiện bánh răng pha lê chữ P. và bắt gặp đoàn người sống sót vũ trang."
+---
+
 # CHƯƠNG 7: TÀN TÍCH CHỮ P VÀ BÓNG NGƯỜI DƯỚI PHỐ HOANG
 
 Hai ngày tiếp theo, thế giới của Tiêu Trường Sinh thu nhỏ lại vừa bằng diện tích của căn hầm dưới chân tháp đá.

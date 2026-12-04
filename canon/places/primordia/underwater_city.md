@@ -1,3 +1,12 @@
+---
+type: place
+world: Primordia
+arc: "Arc 3A"
+status: unvisited
+last_updated_chapter: 000
+summary: "Phế tích thành phố cổ đại dưới đáy đại dương, nơi tập đoàn Trái Đất lén khoan hút mana."
+---
+
 # ĐỊA DANH PRIMORDIA: THÀNH PHỐ ĐÁY BIỂN (ARC 3A)
 
 ---

@@ -1,3 +1,12 @@
+---
+type: place
+world: Earth
+arc: "Arc 2"
+status: active
+last_updated_chapter: 000
+summary: "Không gian đô thị hiện đại nơi nhóm bạn trừ tà hoạt động và diễn ra hợp đồng giải nguyền Linh An."
+---
+
 # ĐỊA DANH TRÁI ĐẤT: THỦ DẦU MỘT & TP. HỒ CHÍ MINH
 
 ---

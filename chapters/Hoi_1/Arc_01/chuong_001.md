@@ -1,3 +1,13 @@
+---
+chapter: 001
+title: "Khi Thực Tại Chập Chờn"
+date_in_story: "Chiều cuối tháng 5 (Bế giảng lớp 11)"
+location: "Dầu Tiếng, Bình Dương (Trái Đất)"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Tan học dưới mưa, hiện tượng glitch không gian và vụ nổ từ Primordia kéo Trường Sinh xuyên không."
+---
+
 # CHƯƠNG 1: KHI THỰC TẠI CHẬP CHỜN
 
 Năm giờ chiều, tiếng trống bế giảng năm học lớp mười một dứt hẳn thì cơn mưa giông trái mùa trút xuống thị trấn.

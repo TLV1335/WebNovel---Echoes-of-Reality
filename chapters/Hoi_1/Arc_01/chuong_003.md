@@ -1,3 +1,13 @@
+---
+chapter: 003
+title: "Tiếng Cào Trong Bóng Tối"
+date_in_story: "Ngày 1 tại Primordia (Trưa - Chiều)"
+location: "Trung tâm thương mại đổ nát & Cống ngầm Silva"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Chạm trán zombie ma tinh tím đầu tiên, né tránh chạy xuống cống ngầm và lên cơn đau thắt nội tạng."
+---
+
 
 # CHƯƠNG 3: TIẾNG CÀO TRONG BÓNG TỐI
 

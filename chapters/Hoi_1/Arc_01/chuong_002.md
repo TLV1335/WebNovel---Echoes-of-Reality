@@ -1,3 +1,13 @@
+---
+chapter: 002
+title: "Bầu Trời Màu Tro Tàn"
+date_in_story: "Ngày 1 tại Primordia (Sáng sớm)"
+location: "Quảng trường phế tích Silva"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Tỉnh dậy giữa phế tích dưới mái vòm kết giới đỏ tía, giữ bật lửa kim loại và nghe tiếng động lạ."
+---
+
 # CHƯƠNG 2: BẦU TRỜI MÀU TRO TÀN
 
 Cơn đau buốt từ cẳng tay trái giật ngược lên vai đánh thức Tiêu Trường Sinh.

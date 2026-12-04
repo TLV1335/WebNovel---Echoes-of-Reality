@@ -1,3 +1,13 @@
+---
+type: character_group
+name: "Hội Đồng Quý Tộc Silva"
+status: active
+location: "Silva (Khu Nội Thành)"
+faction: "Thượng Tầng Silva"
+last_updated_chapter: 013
+summary: "Gồm Lãnh chúa Valerius Đệ Nhị, Pháp sư trưởng Silas Voss, Hầu tước Cassian, Bá tước Moros và Tướng Balthazar."
+---
+
 # HỒ SƠ PHE THƯỢNG TẦNG SILVA: HỘI ĐỒNG QUÝ TỘC & LÃNH CHÚA
 
 > **Vị trí tài liệu:** [canon/characters/supporting/silva_lords.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/silva_lords.md)  

@@ -1,3 +1,13 @@
+---
+type: character
+name: "Arthur Pendelton"
+status: unknown
+location: "Chưa rõ (Ký hiệu P.)"
+faction: "Thế Lực Thứ Ba"
+last_updated_chapter: 007
+summary: "Nhà khoa học tạo cỗ máy hợp nhất thực tại (chủ nhân linh kiện P.), chưa lộ tên trong chính truyện."
+---
+
 # Hồ Sơ Nhân Vật: Giáo Sư Arthur Pendelton (Phản Diện 2 — Nhà Khoa Học Điên)
 
 ---

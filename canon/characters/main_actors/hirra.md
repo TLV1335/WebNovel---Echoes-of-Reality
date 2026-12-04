@@ -1,3 +1,13 @@
+---
+type: character
+name: Hirra
+status: soul_bound
+location: "Trong hốc rỗng Tiêu Trường Sinh"
+faction: "Đồng hành Trường Sinh"
+last_updated_chapter: 013
+summary: "Mảnh vỡ sinh linh gắn kết với hốc rỗng Trường Sinh, lọc mana độc và dẫn truyền bộc kình Vô."
+---
+
 # Hồ Sơ Nhân Vật: Hirra (Linh Vật Đồng Hành Của Tiêu Trường Sinh)
 
 ---

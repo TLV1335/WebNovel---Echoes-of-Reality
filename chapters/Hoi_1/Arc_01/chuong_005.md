@@ -1,3 +1,13 @@
+---
+chapter: 005
+title: "Khoảng Trống Và Ánh Sáng"
+date_in_story: "Ngày 1 tại Primordia (Đêm khuya)"
+location: "Lòng cống ngầm Silva"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Xác lập Hạch Mana Vô, tương tác xúc giác với Hirra, đấm nát chuột cống và bị quái vật bốn chân rình rập."
+---
+
 # CHƯƠNG 5: KHOẢNG TRỐNG VÀ ÁNH SÁNG
 
 Cái lạnh buốt kéo Trường Sinh trở về từ cơn mê man.

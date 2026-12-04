@@ -1,3 +1,13 @@
+---
+type: character
+name: "Valerius Aurelius"
+status: alive
+location: "Thánh Quốc Aurelius"
+faction: "Thánh Quốc Aurelius"
+last_updated_chapter: 000
+summary: "Đại Giáo Chủ thế hệ 142 của Thánh Quốc, lãnh đạo thánh chiến đòi nợ máu ở Hồi 2-3."
+---
+
 # Hồ Sơ Nhân Vật: Đại Giáo Chủ Valerius Aurelius (Phản Diện 1 — Thượng Tầng Primordia)
 
 > **GHI CHÚ:** Hồ sơ nhân vật được xây dựng dựa trên định hướng cốt truyện của Tác giả và được đánh dấu `[AGENT ĐỀ XUẤT]` cho các chi tiết hoàn thiện nội tâm, khớp nối chặt chẽ với Theme tác phẩm.

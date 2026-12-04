@@ -1,3 +1,12 @@
+---
+type: place
+world: Primordia
+arc: "Arc 3"
+status: unvisited
+last_updated_chapter: 000
+summary: "Liên bang pháo đài di động bánh xích chạy hơi nước ma pháp trên sa mạc Gai sắt."
+---
+
 # ĐỊA DANH PRIMORDIA: LIÊN BANG PHÁO ĐÀI STEAMPUNK (ARC 3)
 
 ---

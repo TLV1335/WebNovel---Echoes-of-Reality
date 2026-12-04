@@ -1,3 +1,13 @@
+---
+chapter: 010
+title: "Nổ Rách Cửa Hầm Và Đôi Bao Tay Sắt"
+date_in_story: "Ngày 4 tại Primordia (Rạng sáng)"
+location: "Cửa hầm tháp đá & Cống ngầm Silva"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Quái vật phá hầm; Edor đưa bao tay sắt, cả đội phối hợp dụ chuột cống, hạ quái vật và kết nạp Trường Sinh."
+---
+
 # CHƯƠNG 10: NỔ RÁCH CỬA HẦM VÀ ĐÔI BAO TAY SẮT
 
 Hơi thở lạnh toát sặc mùi tanh nồng phả rát rạt vào gáy Kaelen.

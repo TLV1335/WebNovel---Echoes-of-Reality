@@ -1,3 +1,12 @@
+---
+type: place
+world: Earth
+arc: "Arc 1, Arc 2, Arc 4"
+status: active
+last_updated_chapter: 001
+summary: "Quê nhà Trường Sinh (xã Minh Tân, THPT Dầu Tiếng, rừng cao su), điểm khởi đầu xuyên không."
+---
+
 # ĐỊA DANH TRÁI ĐẤT: DẦU TIẾNG, BÌNH DƯƠNG (VIỆT NAM)
 
 ---

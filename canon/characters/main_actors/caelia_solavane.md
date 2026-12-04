@@ -1,3 +1,13 @@
+---
+type: character
+name: "Caelia Solavane (Li-a)"
+status: alive
+location: "Silva (Nhà Ga Trung Tâm)"
+faction: "Cổ tộc Solavane / Nội gián bị ép"
+last_updated_chapter: 013
+summary: "Vũ công 19 tuổi hậu duệ Solavane giả làm chân sai vặt ở Silva, bị Lich khống chế nhưng giấu kín."
+---
+
 # Hồ Sơ Nhân Vật: Caelia Solavane (Vợ 1 — Người Primordia)
 
 ---

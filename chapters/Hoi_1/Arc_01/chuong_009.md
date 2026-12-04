@@ -1,3 +1,13 @@
+---
+chapter: 009
+title: "Đốm Lửa Trong Hầm Tối Và Bí Thuật Người Lùn"
+date_in_story: "Ngày 3 - Ngày 4 (Đêm khuya)"
+location: "Căn hầm tháp đá cũ"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Chia sẻ nước ngầm gắn kết đội, Edor gặng hỏi kỹ thuật đánh nội thể và Kaelen phát hiện quái vật rình ngoài cửa."
+---
+
 # CHƯƠNG 9: ĐỐM LỬA TRONG HẦM TỐI VÀ BÍ THUẬT NGƯỜI LÙN
 
 Ánh lửa nhỏ từ chiếc bật lửa Zippo rung rinh theo từng nhịp thở dồn dập.

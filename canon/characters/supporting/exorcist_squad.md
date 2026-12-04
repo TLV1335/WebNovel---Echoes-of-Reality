@@ -1,3 +1,13 @@
+---
+type: character_group
+name: "Nhóm Bạn Trừ Tà Trái Đất"
+status: active
+location: "Bình Dương / TP.HCM (Trái Đất)"
+faction: "Nhóm Trừ Tà Tự Do"
+last_updated_chapter: 000
+summary: "Nhóm bạn thân trừ tà phong thủy của Trường Sinh ở Trái Đất, xuất hiện chính từ Arc 2."
+---
+
 # Tuyến Nhân Vật Phụ: Nhóm Bạn Trừ Tà Trái Đất
 
 ---

@@ -1,3 +1,13 @@
+---
+chapter: 006
+title: "Thoát Khỏi Đáy Cống"
+date_in_story: "Ngày 2 tại Primordia (Rạng sáng)"
+location: "Ngã ba cống ngầm & Hầm chân tháp đá cổ"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Lần đầu bọc mana Vô vào nắm đấm hạ quái vật bốn chân, leo lên hầm tháp đá tìm thấy nước sạch và kiếm gãy."
+---
+
 # CHƯƠNG 6: THOÁT KHỎI ĐÁY CỐNG
 
 Hai đốm mắt màu tím sẫm hình quả trám trên trần vòm cống ngầm không hề chớp.

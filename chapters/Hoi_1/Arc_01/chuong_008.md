@@ -1,3 +1,13 @@
+---
+chapter: 008
+title: "Mũi Tên Cảnh Cáo Và Hầm Trú Ẩn Cũ"
+date_in_story: "Ngày 3 tại Primordia (Chiều muộn)"
+location: "Hẻm ngã tư Silva & Căn hầm tháp đá cũ"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Bị đội nhặt rác của Kaelen bao vây; bầy Tử Linh tràn tới khiến cậu dẫn cả nhóm vào hầm tháp đá lánh nạn."
+---
+
 # CHƯƠNG 8: MŨI TÊN CẢNH CÁO VÀ HẦM TRÚ ẨN CŨ
 
 Gió lùa qua khe hẹp giữa hai khối nhà sụp đổ, rít lên từng hồi căm căm như tiếng huýt sáo của kim loại gỉ.

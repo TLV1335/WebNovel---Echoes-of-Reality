@@ -1,3 +1,13 @@
+---
+type: character_group
+name: "Phe The Ghosts"
+status: hidden
+location: "Vùng phế tích ngoài vành đai Silva"
+faction: "The Ghosts"
+last_updated_chapter: 000
+summary: "Nhóm cựu binh nhiễm độc mana do Elara Solavane (mẹ Caelia) dẫn dắt ở vùng rìa Silva."
+---
+
 # HỒ SƠ PHE THỨ 3: THE GHOSTS (NHỮNG KẺ ĐIÊN NHIỄM ĐỘC MANA)
 
 > **Vị trí tài liệu:** [canon/characters/supporting/the_ghosts.md](file:///mnt/E/Study/Syllabus/Orther/Something%20Special/Novel/canon/characters/supporting/the_ghosts.md)  

@@ -1,3 +1,13 @@
+---
+chapter: 004
+title: "Cơn Cắn Xé Của Trời Đất"
+date_in_story: "Ngày 1 tại Primordia (Chiều muộn)"
+location: "Đoạn cống ngầm khô ráo Silva"
+pov: "Tiêu Trường Sinh"
+status: published
+summary: "Sốc phản vệ mana Primordia cận kề cái chết; vận dụng bài thở Dầu Tiếng đánh thức đốm sáng Hirra."
+---
+
 # CHƯƠNG 4: CƠN CẮN XÉ CỦA TRỜI ĐẤT
 
 Trường Sinh nằm ép mình trên gờ đá hoa cương trơn nhẫy, lưng dán chặt vào vách tường cống ngầm rỉ nước.
