@@ -7,6 +7,7 @@
 
 ## 👥 I. TỔNG QUAN CHỦNG TỘC
 * [[canon/races/master_races|Master Races]] — Bảng so sánh 8 đại chủng tộc, quan hệ chủng tộc, định kiến xã hội và tương tác với Nguyên Mana / Trái Đất.
+* [[canon/races/naming|Naming Conventions]] — Quy tắc đặt tên, ngữ âm, tiền tố/hậu tố và danh hiệu theo từng chủng tộc.
 
 ---
 

@@ -1,0 +1,26 @@
+# QUY TẮC ĐẶT TÊN THEO CHỦNG TỘC (NAMING CONVENTIONS)
+
+> **Tài liệu tham chiếu:** [[canon/races/master_races|Master Races]] | [[00_Index/Races|Chỉ Mục Chủng Tộc]]  
+> **Mục đích:** Chuẩn hóa âm sắc, cấu trúc tiền tố/hậu tố và cách đặt họ/danh hiệu để đồng bộ tên nhân vật mới trên toàn bộ lục địa Primordia.
+
+---
+
+## 📖 BẢNG HỆ THỐNG ĐẶT TÊN
+
+| Chủng tộc | Hồ sơ liên kết | Đặc trưng ngữ âm & Cấu trúc | Tiền tố / Hậu tố phổ biến | Ví dụ mẫu (Nam / Nữ / Danh hiệu) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Tiên tộc** *(High Elf / Wood Elf)* | [[canon/races/elf\|Elf]] | Mềm mại, thanh thoát, ngân vang như tiếng hát. Nhiều nguyên âm đôi (`ae`, `ia`, `ie`, `ea`) và phụ âm lướt (`l`, `s`, `th`, `v`, `r`). Gần như không dùng âm tắc nặng. | **Đầu:** `Aer-`, `El-`, `Gal-`, `Syl-`, `Tha-`, `Val-`<br>**Đuôi:** `-iel`, `-ion`, `-dil`, `-wen`, `-las`, `-thir` | **Nam:** Aelarion, Thrandil, Sylvanas, Elrohir<br>**Nữ:** Galadriel, Arwen, Sylphie, Elowen<br>**Họ:** Ánh Trăng (*Moonwhisper*), Lá Bạc (*Silverleaf*) |
+| **Hắc Tiên tộc** *(Dark Elf / Drow)* | [[canon/races/elf\|Elf]] *(Nhánh phụ)* | Sắc lẹm, lạnh lẽo và có chút rít (giống tiếng rắn hoặc lưỡi dao). Dùng nhiều âm `Z`, `X`, `V`, `Dr`, `Sz`, `Zh` kết hợp với các âm tiết ngắt quãng bằng dấu nháy (`'`). | **Đầu:** `Mal-`, `Vha-`, `Zar-`, `Drz-`, `Xil-`, `Sz-`<br>**Đuôi:** `-zz`, `-lyn`, `-ryn`, `-ra`, `-th`, `-nar` | **Nam:** Drizzt, Malakor, Vhaerun, Zalthar<br>**Nữ:** Viconia, Malice, Xilra, Zhalyn<br>**Gia tộc:** Do'Urden, Baenre, Xorlarrin |
+| **Orc** | [[canon/races/orc\|Orc]] | Thô ráp, cộc lốc, nặng nề. Thường chỉ có 1–2 âm tiết, nhiều phụ âm cổ họng (`Gr`, `Kr`, `Grom`, `Zug`, `Thr`, `Mak`, `Ug`) và nguyên âm trầm (`o`, `u`, `a`). Thường ghép thêm chiến tích làm họ. | **Đầu:** `Grom-`, `Thr-`, `Kr-`, `Mok-`, `Ug-`, `Az-`<br>**Đuôi:** `-ash`, `-ok`, `-gul`, `-nar`, `-gor`, `-mak` | **Nam:** Grommash, Thrall, Durotan, Ugluk<br>**Nữ:** Draka, Garona, Griselda, Ghorza<br>**Danh hiệu:** Hủy Diệt (*Hellscream*), Nghiền Sọ (*Skullcrusher*) |
+| **Goblin** | [[canon/races/master_races\|Master Races]] *(Mở rộng)* | Ngắn ngủn (1–2 âm tiết), âm sắc chói, lanh lảnh và mang tính châm biếm. Nhiều âm `Z`, `G`, `K`, `P`, `B`, `Sn`, `Sk` nghe như tiếng kim loại va chạm hoặc tiếng cười khúc khích. | **Đầu:** `Sn-`, `Sk-`, `Gri-`, `Niz-`, `Pip-`, `Bog-`<br>**Đuôi:** `-ix`, `-ik`, `-at`, `-gob`, `-zz`, `-nak` | **Tên gọi:** Snag, Griphook, Nott, Ziggs, Skarsnik<br>**Biệt danh:** Mũi Khoằm, Tay Dài, Tham Vàng *(thường không có họ)* |
+| **Rồng** *(Dragon)* | [[canon/races/dragonborn\|Dragonborn]] *(Cổ huyết)* | Cổ xưa, uy nghiêm, kéo dài và mang âm hưởng sấm sét hoặc tiếng gầm. Rất nhiều âm `R`, `X`, `V`, `Dr`, `Ign`, `Pyr`, `Thar` với cấu trúc 3–4 âm tiết dõng dạc. | **Đầu:** `Ign-`, `Bah-`, `Tiam-`, `Ald-`, `Verm-`, `Pyr-`<br>**Đuôi:** `-ax`, `-or`, `-thrax`, `-gon`, `-vyr`, `-muth` | **Tên cổ ngữ:** Ignisthrax, Alduin, Vermithrax, Bahamut<br>**Danh hiệu:** Kẻ Nuốt Mặt Trời, Chúa Tể Tro Tàn |
+| **Tộc Thú** *(Beastkin)* | [[canon/races/beastfolk\|Beastfolk]] | Không có hệ thống tên cổ riêng. Thường đặt tên cực ngắn (1–2 âm tiết) giống tiếng hú/gầm của loài vật đó, hoặc dùng từ chỉ tính chất tự nhiên / đặc điểm lông, vuốt theo tiếng người. | **Âm ngắn:** `R-`, `K-`, `G-`, `F-`, `Z-`<br>**Ghép nghĩa:** Móng, Nanh, Đuôi, Gió, Bóng, Rừng | **Tên ngắn:** Fang, Claw, Rex, Kiba, Lyra, Rengar<br>**Tên ghép:** Vuốt Bạc (*Silverclaw*), Đuôi Đỏ (*Redtail*) |
+| **Loài Người** *(Human - Trung Cổ)* | [[canon/races/human\|Human]] | Phân hóa theo tầng lớp:<br>• **Quý tộc:** Tên dài, âm cổ điển châu Âu kèm tên vùng đất (`de / von / of...`).<br>• **Dân thường:** Tên ngắn 1–2 âm tiết, lấy nghề nghiệp hoặc đặc điểm làm họ. | **Tên:** `Ald-`, `Ed-`, `Wil-`, `Rob-`, `Kat-`, `El-`<br>**Họ dân thường:** `Smith` (Thợ rèn), `Miller` (Thợ xay), `Hill`, `Wood` | **Quý tộc:** Arthur Pendragon, Eleanor xứ Aquitaine<br>**Dân thường:** Cedric Smith, Martha Baker, Roland |
+| **Người Cá** *(Merfolk / Siren)* | [[canon/races/merfolk\|Merfolk]] | Ướt át, trôi chảy, gợi tiếng sóng vỗ và bọt nước. Rất nhiều âm `L`, `M`, `N`, `S`, `Sh`, `Ph`, `Coral`, `Aqua` và các nguyên âm mở (`a`, `o`, `u`). | **Đầu:** `Ner-`, `Mar-`, `Cor-`, `Ond-`, `Thal-`, `Aqu-`<br>**Đuôi:** `-ina`, `-eus`, `-ia`, `-on`, `-is`, `-la` | **Nam:** Nereus, Triton, Corvus, Thalasson<br>**Nữ:** Nerina, Ondine, Marina, Coralie |
+| **Ma Tộc** *(Horned Fiend / Tiefling / Asura)* | [[canon/races/master_races\|Master Races]] *(Mở rộng)* | Âm sắc trầm đục, ma mị và quyền lực (gốc Latinh/Do Thái cổ), nhiều âm `Az`, `Bel`, `Mal`, `Luc`, `Mor`, `Zael`. *(Gợi ý tên tộc: Ác Ma Tộc / Quỷ Sừng)*. | **Đầu:** `Az-`, `Mal-`, `Bel-`, `Mor-`, `Lil-`, `Zael-`<br>**Đuôi:** `-iel`, `-oth`, `-or`, `-us`, `-ith`, `-ael` | **Nam:** Azazel, Malphas, Belial, Zaelor<br>**Nữ:** Lilith, Morrigan, Azura, Carmilla<br>**Tên Đức Hạnh (Tiefling):** Kiêu Hãnh (*Pride*), Tro Tàn (*Ash*), Tội Lỗi (*Sin*) |
+
+---
+
+## 🔗 LIÊN KẾT NHANH CHỦNG TỘC PRIMORDIA
+* [[canon/races/dwarf|Dwarf (Người Lùn)]] *(Chưa có bảng ngữ âm riêng — thường mang âm cứng chắc kiểu Bắc Âu/đất đá như `Edor`, `Thorin`, `Bardin`)*
+* [[canon/races/undead|Undead (Vong Linh Tộc)]] *(Giữ nguyên tên chủng tộc gốc trước khi bị tha hóa)*

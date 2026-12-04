@@ -17,6 +17,12 @@
 - **Lý do / Tác giả sửa:** Đặc thù của khu vực này là người mới dạt tới thường là kẻ bị đày hoặc tội phạm lẩn trốn, đa phần không phải hạng hiền lành. Lính gác bắt buộc phải có thái độ dè chừng, cảnh giác cao độ.
 - **Cách phòng tránh:** Khi viết cảnh tiếp xúc với lực lượng canh phòng/quần chúng bản địa, luôn đặt tâm lý nhân vật vào đúng hoàn cảnh sinh tồn khắc nghiệt của bối cảnh.
 
+### [2026-12] Lưu ý phân tách tên gọi giữa Lời kể ("Trường Sinh") và Lời thoại ("Lucien")
+- **Vấn đề nhận diện:** Từ Chương 11 trở đi, nam chính dùng tên giả **Lucien Varetti** khi giao tiếp với người Primordia, nhưng trong lời kể của tác giả vẫn đang gọi bằng tên thật **Trường Sinh**.
+- **Quy tắc xử lý khi viết:**
+  - **Lời thoại của nhân vật Primordia & giấy tờ/thẻ lưu dân:** Tuyệt đối chỉ dùng **"Lucien"** / **"Lucien Varetti"** (cấm để lọt "Trường Sinh").
+  - **Lời kể (Narration) & nội tâm:** Giữ thống nhất cách gọi **Trường Sinh** (hoặc dùng đại từ *"cậu"* ở các đoạn chuyển sát lời thoại gọi *"Lucien"* để tránh cảm giác khựng tên cho người đọc).
+
 ---
 
 ## 2. Lỗi Văn phong, Từ cấm & Hành vi cấm
@@ -30,6 +36,11 @@
 - **Sai sót:** Cho nhân vật thực hiện hành động nhổ nước bọt để thể hiện thái độ thô kệch/khinh khỉnh.
 - **Lý do / Tác giả sửa:** Tác giả nhắc hạn chế tối đa hành động nhổ nước bọt vì gây phản cảm và lặp khuôn.
 - **Cách phòng tránh:** Thay bằng cử chỉ khác tự nhiên hơn (nhếch mép, hất cằm, liếc xéo, gõ ngón tay...). Luôn quét từ khóa `nhổ nước bọt`, `nhổ toẹt` trước khi chốt chương.
+
+### [2026-12] Hạn chế dùng từ "nửa nhịp" trong cảnh đời thường & lời thoại
+- **Sai sót:** Đưa cụm *"nửa nhịp"* vào hội thoại sinh hoạt bình thường (ví dụ: *"Chậm thêm nửa nhịp nữa..."*, *"Cái bụng đói làm đầu óc chậm đi nửa nhịp đấy"*).
+- **Lý do / Tác giả sửa:** Cụm *"nửa nhịp"* chỉ hợp với cảnh chiến đấu/hành động căng thẳng cần đo phản xạ; đưa vào đời sống thường ngày và lời nói cửa miệng nghe bị gượng và sáo kiểu AI.
+- **Cách phòng tránh:** Trong đời thường và đối thoại tự nhiên, thay bằng cách nói đời thực (*"một chút"*, *"một lát"*, *"một tích tắc"*, *"kịp"*...). Chỉ giữ *"nửa nhịp"* khi thật sự cần tả độ trễ phản xạ trong giao tranh.
 
 ---
 

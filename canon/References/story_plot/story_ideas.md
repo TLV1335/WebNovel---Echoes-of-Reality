@@ -26,6 +26,8 @@ Khi nảy ra ý tưởng về một diễn biến, một nút thắt hoặc mộ
 
 ## 📌 DANH SÁCH Ý TƯỞNG MỚI ĐANG ẤP Ủ
 
+* **Arc 1 Silva (Ch. 13+ — Nhiệm vụ vùng nguy hiểm, Ăn Mòn, Kaelen Voss, Edor & Kháng chiến):** 👉 [[canon/References/story_plot/arc_1_silva_healing_and_kaelen_ideas|Ý Tưởng Triển Khai Arc 1 Silva: Chặng Chữa Lành & Kháng Chiến]]
+
 *(Thêm ý tưởng cốt truyện mới của bạn vào bên dưới dòng này)*
 
 ---
