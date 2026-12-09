@@ -7,7 +7,7 @@
 
 ## 📌 1. ĐIỀU PHỐI ARC & TIMELINE
 * **Hồi & Arc hiện tại:** [[canon/places/primordia/ruined_metropolis_arc_1|Hồi 1 — Arc 01: Siêu Đô Thị Silva (Vương Quốc Grimoire)]]
-* **Tiến độ phân cảnh:** Đã xuất bản chính thức Chương 014 (`chuong_014.md`) / Lucien chuẩn bị cùng Edor (nhận vải quấn cổ tay), nhận khăn lọc bụi và lời dặn từ Caelia, rồi cùng Đội Nhặt Rác tiến vào ranh giới Vành Đai Phía Bắc (Ngày 6). Bụi tinh thể làm tai Rita nhiễu loạn; cả đội chạm bức tường kết tủa xám trước cửa trạm trung chuyển (kiếm Voss và búa Edor đều bật ngược), tiếng cào kim loại vang lên từ màn sương và Voss yêu cầu Lucien thử phá cửa. Chuẩn bị lên Beat Chương 15.
+* **Tiến độ phân cảnh:** Đã xuất bản chính thức Chương 015 (`chuong_015.md`) và hoàn thành bản nháp Chương 016 (`_drafts/chapter_016.md`) / Lucien đấm vỡ lớp vỏ kết tủa xám ở cửa trạm trung chuyển (lộ Ăn Mòn và bị bỏng rách mu bàn tay); cả đội đụng độ và hạ một tên Ghost hệ Mộc sau khi nắm đấm của Lucien làm khiên vỏ cây của hắn mục rữa và mất khả năng mọc lại gai (Anti-heal). Ở bản nháp Chương 16, sau khi lấy Lõi Tụ Năng và nảy sinh ảo tưởng phiêu lưu, đội bị con quái móng dài từ cuối Ch. 14 tập kích — Kaelen Voss hy sinh đột ngột.
 * **Mốc Timeline:** [[00_Index/Timeline#1-hồi-1-khởi-nguyên-vết-thương--lựa-chọn-đầu-tiên-chương-1--90|Hè Lớp 11 lên 12 (Ngày 6 tại Silva — Giai đoạn đầu lưu lạc Primordia)]]
 
 ---

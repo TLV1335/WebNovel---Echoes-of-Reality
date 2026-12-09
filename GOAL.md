@@ -12,7 +12,9 @@
 ### Nhiệm vụ cụ thể
 - [x] Đồng bộ `chapters/session_state/session_state.md`, `HANDOFF.md` theo tiến độ Chương 13 (2.877 từ).
 - [x] Chốt Beat Chương 14, viết và xuất bản chính thức `chapters/Hoi_1/Arc_01/chuong_014.md`.
-- [ ] Lên Beat & viết Chương 15 (phá lớp vỏ đá, đụng độ Ghost hệ Mộc lộ đặc tính Ăn Mòn & Anti-heal).
+- [x] Lên Beat, viết và xuất bản chính thức `chapters/Hoi_1/Arc_01/chuong_015.md`.
+- [x] Viết bản nháp `chapters/Hoi_1/Arc_01/_drafts/chapter_016.md` (cái chết của Kaelen Voss).
+- [ ] Tác giả duyệt chốt Chương 16 và lên Beat Chương 17 (trầm tư sau mất mát, Edor vác khiên Runes & nối sang Kháng chiến).
 
 ---
 

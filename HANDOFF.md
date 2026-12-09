@@ -8,7 +8,8 @@
 
 ### 1. Đã hoàn thành
 - **Xuất bản & Commit Chương 13:** `chapters/Hoi_1/Arc_01/chuong_013.md` (2.877 từ) — hoàn thiện cảnh đời thường Khu Ổn Định, tương tác Bran/Caelia và màn xuất hiện áp lực của Lãnh chúa Valerius Đệ Nhị.
-- **Xuất bản Chương 14:** `chapters/Hoi_1/Arc_01/chuong_014.md` — chuẩn bị đêm ở Nhà Ga, nhận khăn lọc bụi từ Caelia, tiến vào ranh giới Vành Đai Phía Bắc và chạm tường kết tủa xám.
+- **Xuất bản Chương 15:** `chapters/Hoi_1/Arc_01/chuong_015.md` — phá vỡ mảng kết tủa xám (bỏng rách mu bàn tay), giao tranh căng thẳng với Ghost hệ Mộc và lộ đặc tính **Ăn Mòn + Anti-heal** khi khiến khiên vỏ cây mục nát.
+- **Hoàn thành bản nháp Chương 16:** `chapters/Hoi_1/Arc_01/_drafts/chapter_016.md` (chờ tác giả duyệt chốt thành chương chính) — Edor cảnh báo về năng lượng hoang dã, ảo tưởng phiêu lưu của Lucien và cú sốc Kaelen Voss bị quái móng dài đâm xuyên chết ngay trước mặt.
 - **Đồng bộ kế hoạch Arc 1 (`7fe4988`):** Cập nhật nhịp Ch. 13–21, lộ dần đặc tính **Ăn Mòn & Anti-heal**, vai trò nghi ngờ/cảnh báo của Edor và hướng xử lý mẹ Caelia (Elara Solavane) trong `arc_detail.md` & `arc_1.md`.
 - **Cập nhật `session_state.md` & `lessons.md`:** Đồng bộ đầy đủ trạng thái nhân vật tính đến hết Chương 14 và ghi chú tránh phủ định thừa, tránh lặp cử chỉ *"hất cằm"*.
 
