@@ -4,23 +4,26 @@
 
 ---
 
+## 2026-12-09
+
+### 1. Đã hoàn thành
+- **Xuất bản & Commit Chương 13:** `chapters/Hoi_1/Arc_01/chuong_013.md` (2.877 từ) — hoàn thiện cảnh đời thường Khu Ổn Định, tương tác Bran/Caelia và màn xuất hiện áp lực của Lãnh chúa Valerius Đệ Nhị.
+- **Xuất bản Chương 14:** `chapters/Hoi_1/Arc_01/chuong_014.md` — chuẩn bị đêm ở Nhà Ga, nhận khăn lọc bụi từ Caelia, tiến vào ranh giới Vành Đai Phía Bắc và chạm tường kết tủa xám.
+- **Đồng bộ kế hoạch Arc 1 (`7fe4988`):** Cập nhật nhịp Ch. 13–21, lộ dần đặc tính **Ăn Mòn & Anti-heal**, vai trò nghi ngờ/cảnh báo của Edor và hướng xử lý mẹ Caelia (Elara Solavane) trong `arc_detail.md` & `arc_1.md`.
+- **Cập nhật `session_state.md` & `lessons.md`:** Đồng bộ đầy đủ trạng thái nhân vật tính đến hết Chương 14 và ghi chú tránh phủ định thừa, tránh lặp cử chỉ *"hất cằm"*.
+
+### 2. Trạng thái hiện tại
+- **Bản thảo chính thức:** Đã xong tới `chapters/Hoi_1/Arc_01/chuong_014.md`.
+- **Đang triển khai:** Chuẩn bị lên Beat **Chương 15** (phá lớp vỏ đá, đụng độ Ghost hệ Mộc lộ Ăn Mòn & Anti-heal).
+
+### 3. Bước tiếp theo
+1. Lên Beat Chương 15 và viết bản thảo vào `chapters/Hoi_1/Arc_01/_drafts/chapter_015.md`.
+2. Sang Chương 16–17: Nghỉ ngắn bàn về vết thương không hồi phục và bi kịch Kaelen Voss.
+
+---
+
 ## 2026-11-27
 
 ### 1. Đã hoàn thành
-- **Đồng bộ Canon & Outline (Commit `2711f42`):**
-  - Đưa hồ sơ `edor_vance.md` và `scavenger_squad.md` lên Canon chính.
-  - Tích hợp 2 thiết lập mới tại References: `canon/References/power_system/earth_power_tiers.md` và `canon/References/world/temporal_rules_and_convergence.md` (lệch pha $30:1 \rightarrow 1:1$, lão hóa ngầm, lời tiên tri Norns).
-  - Bổ sung kế hoạch Arc nhỏ 2.5: Nhà Tù Vương Quốc Grimoire (`outline/arcs/arc_02_grimoire_prison.md`, Chương 81 – 90) và đồng bộ vào `00_Index/Timeline.md`, `00_Index/MOC.md`, `outline/timeline/master_timeline.md`, `outline/timeline/arc_2.md`.
-- **Thiết lập quy trình tiết kiệm token (`jcode` + `omniroute`):**
-  - Khởi tạo `GOAL.md`, `HANDOFF.md`, `lessons.md`.
-  - Cập nhật quy tắc tự kiểm điểm và danh sách tác vụ giao cho `jcode` trong `.agents/rules/`.
-
-### 2. Trạng thái hiện tại
-- **Bản thảo chính thức:** Đã xuất bản tới `chapters/Hoi_1/Arc_01/chuong_011.md` (3.148 từ).
-- **Bản nháp đang mở:** `chapters/Hoi_1/Arc_01/_drafts/chapter_012.md` (cảnh trạm kiểm soát Khu Ổn Định — Nhà Ga Trung Tâm).
-- **Công cụ hỗ trợ:** Tác giả đã cấu hình sẵn `jcode` và `omniroute` để chạy luân phiên các mô hình miễn phí cho các tác vụ đọc/quét nặng.
-
-### 3. Bước tiếp theo
-1. Chạy `jcode` kiểm tra `chapters/Hoi_1/Arc_01/_drafts/chapter_012.md` (đếm từ, soi AI cliché, kiểm tra từ cấm và đối chiếu Beat Chương 12 trong `outline/arcs/arc_01/chapter_contracts.md`).
-2. Chốt hoàn chỉnh và xuất bản `chuong_012.md`, sau đó cập nhật `chapters/session_state/session_state.md`.
-3. Chạy `jcode` tóm tắt diễn biến & trạng thái nhân vật từ Ch. 1 – Ch. 12 trước khi phác thảo Beat Chương 13.
+- **Đồng bộ Canon & Outline (Commit `2711f42`):** Tích hợp `edor_vance.md`, `scavenger_squad.md`, `earth_power_tiers.md`, `temporal_rules_and_convergence.md` và `arc_02_grimoire_prison.md`.
+- **Thiết lập quy trình tiết kiệm token (`jcode` + `omniroute`):** Khởi tạo `GOAL.md`, `HANDOFF.md`, `lessons.md` và cập nhật `.agents/rules/`.

@@ -42,6 +42,12 @@
 - **Lý do / Tác giả sửa:** Cụm *"nửa nhịp"* chỉ hợp với cảnh chiến đấu/hành động căng thẳng cần đo phản xạ; đưa vào đời sống thường ngày và lời nói cửa miệng nghe bị gượng và sáo kiểu AI.
 - **Cách phòng tránh:** Trong đời thường và đối thoại tự nhiên, thay bằng cách nói đời thực (*"một chút"*, *"một lát"*, *"một tích tắc"*, *"kịp"*...). Chỉ giữ *"nửa nhịp"* khi thật sự cần tả độ trễ phản xạ trong giao tranh.
 
+### [2026-12] Tránh phủ định thừa ("không dùng X mà chỉ dùng Y") & Lặp cử chỉ ("hất cằm")
+- **Sai sót (Chương 14):**
+  - Viết *"Ông ta không dùng đá mài loại lớn mà chỉ cầm một mẩu đá mịn..."* — vế phủ định *"không dùng đá mài loại lớn"* thừa thãi, không mang lại thông tin gì.
+  - Lạm dụng cử chỉ *"hất cằm"* lặp đi lặp lại trong cùng một chương.
+- **Cách phòng tránh:** Tả thẳng hành động nhân vật đang làm, bỏ vế so sánh/phủ định vô nghĩa; luân phiên đa dạng cử chỉ chỉ hướng/ra hiệu (đảo mắt, nghiêng đầu, chỉ mũi kiếm, gõ ngón tay, nhướng mày...) thay vì cứ dùng *"hất cằm"*.
+
 ---
 
 ## 3. Kinh nghiệm phối hợp công cụ (`jcode` + `omniroute`)

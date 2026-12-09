@@ -7,20 +7,20 @@
 
 ## 📌 1. ĐIỀU PHỐI ARC & TIMELINE
 * **Hồi & Arc hiện tại:** [[canon/places/primordia/ruined_metropolis_arc_1|Hồi 1 — Arc 01: Siêu Đô Thị Silva (Vương Quốc Grimoire)]]
-* **Tiến độ phân cảnh:** Đã xuất bản chính thức Chương 011 (`chuong_011.md` - 3.148 từ) / Nhóm dừng chân sơ cứu trong cống ngầm đá hoa cương; Trường Sinh thiết lập bí danh Lucien Varetti với Marko; Edor và Kaelen giải thích về tên thành phố Silva, trận pháp phong tỏa đỏ tía và 1 năm bị vương quốc bỏ rơi hoàn toàn; cả đội đẩy xe thồ tiếp cận trạm kiểm soát lối vào Khu Ổn Định (Nhà Ga Trung Tâm). Chuẩn bị viết Chương 12 (Trạm kiểm dịch ma tinh và thẻ lưu trú).
-* **Mốc Timeline:** [[00_Index/Timeline#1-hồi-1-khởi-nguyên-vết-thương--lựa-chọn-đầu-tiên-chương-1--85|Hè Lớp 11 lên 12 (Giai đoạn đầu lưu lạc Primordia)]]
+* **Tiến độ phân cảnh:** Đã xuất bản chính thức Chương 014 (`chuong_014.md`) / Lucien chuẩn bị cùng Edor (nhận vải quấn cổ tay), nhận khăn lọc bụi và lời dặn từ Caelia, rồi cùng Đội Nhặt Rác tiến vào ranh giới Vành Đai Phía Bắc (Ngày 6). Bụi tinh thể làm tai Rita nhiễu loạn; cả đội chạm bức tường kết tủa xám trước cửa trạm trung chuyển (kiếm Voss và búa Edor đều bật ngược), tiếng cào kim loại vang lên từ màn sương và Voss yêu cầu Lucien thử phá cửa. Chuẩn bị lên Beat Chương 15.
+* **Mốc Timeline:** [[00_Index/Timeline#1-hồi-1-khởi-nguyên-vết-thương--lựa-chọn-đầu-tiên-chương-1--90|Hè Lớp 11 lên 12 (Ngày 6 tại Silva — Giai đoạn đầu lưu lạc Primordia)]]
 
 ---
 
 ## 👥 2. LIÊN KẾT NHÂN VẬT TRONG ARC / PHÂN CẢNH
-* **[[canon/characters/main_actors/tieu_truong_sinh|Tiêu Trường Sinh (Nam chính)]]**
-  * *Tình trạng:* Cuối Chương 11 — Hai cánh tay và các khớp ngón tay tê buốt sưng tấy sau đòn nén mana cự ly sát nút; hiểu rõ về thành phố Silva và trận pháp phong tỏa một chiều; cùng Marko đẩy xe thồ tiến vào Nhà Ga Trung Tâm.
+* **[[canon/characters/main_actors/tieu_truong_sinh|Tiêu Trường Sinh / Lucien Varetti (Nam chính)]]**
+  * *Tình trạng:* Cuối Chương 14 — Đeo thẻ gỗ lưu dân tên Lucien, quấn vải bố ở cổ tay dưới đôi găng thép của Edor, buộc khăn ẩm lọc bụi bạc hà dại của Caelia ngang mũi miệng. Đứng trước bức tường kết tủa xám ở Vành Đai Phía Bắc, chuẩn bị ra tay phá lớp vỏ đá.
 * **[[canon/characters/main_actors/hirra|Hirra (Linh vật đồng hành)]]**
-  * *Tình trạng:* Ẩn mình nơi hõm cổ, tỏa hơi ấm dịu nhẹ xoa dịu buồng phổi và tâm lý hoang mang của Trường Sinh.
+  * *Tình trạng:* Ẩn mình nơi hõm cổ, giữ ấm và ổn định nhịp thở cho Lucien giữa làn bụi tím.
 * **[[canon/characters/main_actors/caelia_solavane|Caelia Solavane (Nữ chính 1)]]**
-  * *Tình trạng:* Co ro ôm gối sau xe thồ, ngón tay bấu chặt mép váy rách; mắt hổ phách lay động thoáng bất an khi nghe nhắc đến Lich và sự bỏ rơi; tiếp tục im lặng theo sau đoàn.
+  * *Tình trạng:* Ở lại Khu Ổn Định; đêm trước khi xuất phát đã lén đưa Lucien khăn lọc bụi tẩm bạc hà dại và dặn không hít sâu bụi xám hay gõ mạnh vào mảng đá sùi bọt.
 * **Đội Nhặt Rác (Kaelen Voss, Marko Thorne, Edor Vance, Rita Vance)**
-  * *Tình trạng:* Edor được Rita rửa cồn và quấn băng vai; Kaelen nắn lại giáp sắt móp méo; Marko tra lại tên nỏ; cả nhóm đẩy xe thồ tiếp cận ánh đuốc trạm gác Nhà Ga Trung Tâm.
+  * *Tình trạng:* Cả 4 người đang đứng trước cửa trạm trung chuyển tại Vành Đai Phía Bắc; tai phải Rita đang ong ong vì bụi tinh thể; kiếm Voss và búa Edor vừa bị lớp vỏ đá bật ngược; có tiếng cào kim loại đang tiến lại gần từ trong màn sương.
 
 ---
 

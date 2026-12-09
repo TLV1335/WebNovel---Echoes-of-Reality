@@ -4,6 +4,18 @@
 
 ---
 
+## 2026-12-09
+
+### Mục tiêu chính
+- Chuyển trạng thái dự án sang **Chương 14** (Chuẩn bị xuất phát & tiếp cận ranh giới Vành Đai Phía Bắc).
+
+### Nhiệm vụ cụ thể
+- [x] Đồng bộ `chapters/session_state/session_state.md`, `HANDOFF.md` theo tiến độ Chương 13 (2.877 từ).
+- [x] Chốt Beat Chương 14, viết và xuất bản chính thức `chapters/Hoi_1/Arc_01/chuong_014.md`.
+- [ ] Lên Beat & viết Chương 15 (phá lớp vỏ đá, đụng độ Ghost hệ Mộc lộ đặc tính Ăn Mòn & Anti-heal).
+
+---
+
 ## 2026-11-27
 
 ### Mục tiêu chính
