@@ -48,6 +48,21 @@
   - Lạm dụng cử chỉ *"hất cằm"* lặp đi lặp lại trong cùng một chương.
 - **Cách phòng tránh:** Tả thẳng hành động nhân vật đang làm, bỏ vế so sánh/phủ định vô nghĩa; luân phiên đa dạng cử chỉ chỉ hướng/ra hiệu (đảo mắt, nghiêng đầu, chỉ mũi kiếm, gõ ngón tay, nhướng mày...) thay vì cứ dùng *"hất cằm"*.
 
+### [2026-12] Ranh giới công nghệ hai thế giới (Trái Đất vs Primordia)
+- **Trái Đất:** Hiện đại (thế kỷ 21, có smartphone, mạng, công nghệ cao).
+- **Primordia:** Cận đại / Steampunk tiền hiện đại (đèn măng-sông, đường ống đồng, nỏ cơ khí, tàu hơi nước bánh xích — trình độ kỹ thuật dưới năm 1900, tuyệt đối không lọt khái niệm hay đồ dùng hiện đại vào).
+
+### [2026-12] Không dùng in đậm (`**...**`) trong văn xuôi tiểu thuyết
+- **Sai sót:** Dùng `**in đậm**` để nhấn mạnh thuật ngữ hoặc chi tiết hành động trong bản thảo chương (ví dụ `**Lõi Tụ Năng**`, `**khiên vỏ cây**`, `**móng vuốt dài**`).
+- **Cách phòng tránh:** Văn xuôi tiểu thuyết chỉ dùng chữ thường, dấu câu và tối đa *in nghiêng* cho âm thanh/nội tâm; tuyệt đối không dùng `**in đậm**` trong nội dung chương.
+
+### [2026-12] Thống nhất tên gọi năng lượng hoang dã: "Prima"
+- **Quyết định Canon (từ Chương 17):** Thứ năng lượng nguyên thủy hoang dã chưa thuần hóa mà Lucien dùng trực tiếp (mang tính ăn mòn & anti-heal) được các nhân vật tại Primordia (Edor Vance...) gọi là **Prima** (tách biệt với ma pháp 4 hệ đã qua câu chú lọc của pháp sư).
+
+### [2026-12] Hạn chế lặp lại địa danh "Dầu Tiếng" khi đang ở Primordia
+- **Sai sót:** Nhét tên thị trấn *"Dầu Tiếng"* quá nhiều lần vào suy nghĩ của nam chính lúc đang ở Primordia.
+- **Cách phòng tránh:** Khi nhân vật hồi tưởng về cuộc sống cũ tại Trái Đất, dùng cách gọi tự nhiên (*"ở nhà"*, *"hồi còn đi học"*, *"bên kia"*, *"quê nhà"*...), chỉ nhắc tên riêng *"Dầu Tiếng"* khi thật sự cần định vị không gian cụ thể.
+
 ---
 
 ## 3. Kinh nghiệm phối hợp công cụ (`jcode` + `omniroute`)

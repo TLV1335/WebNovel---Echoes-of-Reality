@@ -4,6 +4,19 @@
 
 ---
 
+## 2026-12-12
+
+### 1. Đã hoàn thành
+- **Xuất bản Chương 16:** `chapters/Hoi_1/Arc_01/chuong_016.md` (2.932 từ) — Edor cảnh báo về năng lượng hoang dã, đoạn cắt góc nhìn ù đặc tai của Rita, cái chết đột ngột của Kaelen Voss trước mặt Lucien và cuộc tháo chạy với 1 bao Lõi Tụ Năng do Marko chộp theo.
+- **Cập nhật Rules & `lessons.md`:** Bổ sung quy tắc cấm `**in đậm**` trong văn xuôi chương và ranh giới công nghệ hai thế giới (Trái Đất Hiện đại vs Primordia Cận đại).
+- **Đồng bộ `session_state.md` & `GOAL.md`.**
+
+### 2. Trạng thái hiện tại
+- **Bản thảo chính thức:** Đã xong tới `chapters/Hoi_1/Arc_01/chuong_016.md`.
+- **Đang triển khai:** Chờ tác giả duyệt Beat **Chương 17** (về lại Khu Ổn Định báo tử, trầm tư sau mất mát, Edor vác lại khiên Runes và dẫn Lucien sang phe Kháng chiến gặp Aegon Vance).
+
+---
+
 ## 2026-12-09
 
 ### 1. Đã hoàn thành
